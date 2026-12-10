@@ -58,6 +58,9 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset
 .cap h2{font-size:20px;margin-bottom:6px;text-shadow:0 1px 3px #000}
 .cap p{font-size:15px;margin:0;color:#e6e6e6}
 .playing .play,.playing .ext{display:none}
+.playing.paused .play{display:grid}
+/* The playing Short must not swallow swipes: touches go to the card (scroll the feed), a tap pauses. */
+.stage .media iframe{pointer-events:none}
 .playing .cap{opacity:0;transition:opacity .4s 2.5s}
 #sound{position:fixed;z-index:3;right:max(16px,env(safe-area-inset-right));top:calc(env(safe-area-inset-top) + 58px);min-height:36px;padding:0 14px;border-radius:18px;border:1px solid var(--line);background:#000b;color:var(--ink);font:600 14px Archivo,sans-serif;cursor:pointer}
 @media (prefers-reduced-motion:reduce){#feed{scroll-behavior:auto}}
@@ -99,7 +102,10 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset
     const days = [...new Set(list.map(c => c.date))].sort().reverse();
     return days.flatMap(d => {
       const day = list.filter(c => c.date === d);
-      const s = day.filter(c => c.short), l = day.filter(c => c.type === 'video' && !c.short), t = day.filter(c => c.type !== 'video');
+      // Freshest uploads first; videos without an upload date keep their order after those.
+      const fresh = (a, b) => (b.published || '').localeCompare(a.published || '');
+      const s = day.filter(c => c.short).sort(fresh);
+      const l = day.filter(c => c.type === 'video' && !c.short).sort(fresh), t = day.filter(c => c.type !== 'video');
       const o = [];
       while (l.length || t.length) { if (l.length) o.push(l.shift()); if (t.length) o.push(t.shift()); }
       const out = [];
@@ -113,7 +119,8 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset
   const ytCmd = (f, func) => f.contentWindow?.postMessage(JSON.stringify({ event: 'command', func, args: [] }), '*');
   function embed(c, muted) {
     const f = el('iframe');
-    f.src = `https://www.youtube-nocookie.com/embed/${c.id}?autoplay=1&playsinline=1&rel=0&enablejsapi=1&loop=1&playlist=${c.id}&mute=${muted ? 1 : 0}`;
+    // Shorts play without YouTube's controls, like TikTok; longer videos keep them for seeking.
+    f.src = `https://www.youtube-nocookie.com/embed/${c.id}?autoplay=1&playsinline=1&rel=0&enablejsapi=1&loop=1&playlist=${c.id}&mute=${muted ? 1 : 0}&controls=${c.short ? 0 : 1}&iv_load_policy=3`;
     f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; f.title = c.title;
     // Autoplay must start muted; turn sound on once the player is ready if you asked for it.
     if (muted) f.onload = () => setTimeout(() => sound && ytCmd(f, 'unMute'), 600);
@@ -135,9 +142,14 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset
     if (INLINE) {
       m.type = 'button';
       m.onclick = () => {
-        if (m.querySelector('iframe')) return;
+        const card = m.closest('.card'), f = m.querySelector('iframe');
+        if (f) {  // tap on a playing Short: pause or resume
+          const paused = card.classList.toggle('paused');
+          ytCmd(f, paused ? 'pauseVideo' : 'playVideo');
+          return;
+        }
         m.append(embed(c, !sound));
-        m.closest('.card').classList.add('playing');
+        card.classList.add('playing');
       };
     } else {
       m.href = url; m.target = '_blank'; m.rel = 'noopener';
@@ -200,7 +212,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset
     if (e.intersectionRatio >= 0.75 && INLINE && e.target._card && !m.querySelector('iframe')) {
       m.append(embed(e.target._card, true)); e.target.classList.add('playing');
     } else if (e.intersectionRatio < 0.4) {
-      m?.querySelector('iframe')?.remove(); e.target.classList.remove('playing');
+      m?.querySelector('iframe')?.remove(); e.target.classList.remove('playing', 'paused');
     }
   }), { threshold: [0, 0.4, 0.75] });
   if (INLINE) {
