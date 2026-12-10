@@ -1103,5 +1103,131 @@
 "answer": 1,
 "explain": "Depth ∝ √t, and √100 = 10.",
 "date": "2026-12-10"
+},
+{
+"date": "2026-12-10",
+"type": "news",
+"tag": "World",
+"title": "The Fed raises rates despite Trump, US inflation still 3.7%",
+"key": "4.00–4.25%",
+"body": "The US Federal Reserve voted unanimously to raise its rate to 4.00-4.25% and signalled more rises in 2027. Chair Kevin Warsh says the economy is near full employment. A day later, November inflation came in at 3.7%, down from 3.8% but far above the 2% target. (Reported by BBC and Al Jazeera/AFP/Reuters.)",
+"url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo"
+},
+{
+"date": "2026-12-10",
+"type": "news",
+"tag": "World",
+"title": "Hackers steal data of 1.7 million Changi airport passengers",
+"key": "1.7M",
+"body": "Attackers got into a cloud system that hosts support systems at Singapore's Changi Airport, detected on 6 December. Booking data including passport details leaked; no card data, and flights were not affected. Passengers are warned about scam calls and emails. (Reported by BBC and others.)",
+"url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o"
+},
+{
+"date": "2026-12-10",
+"type": "news",
+"tag": "World",
+"title": "Far-right AfD takes power in a German state for the first time",
+"body": "Ulrich Siegmund of the AfD was sworn in on 8 December as minister-president of Saxony-Anhalt, a state of about two million people. It's the first far-right state government since World War II, and protests followed. Intelligence services classify the state AfD branch as confirmed right-wing extremist.",
+"url": "https://www.aljazeera.com/news/2026/12/10/germanys-far-right-afd-now-has-a-state-government-whats-next"
+},
+{
+"date": "2026-12-10",
+"type": "news",
+"tag": "World",
+"title": "Colombia's president says a drone targeted his helicopter",
+"body": "A drone fell a few blocks from President Abelardo de la Espriella's helipad in Pasto, near the Ecuador border, killing a woman. He blames a Farc splinter group and is sending 300 units of military police. Drone attacks by armed groups have been rising in the region. (Reported by BBC and others.)",
+"url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo"
+},
+{
+"date": "2026-12-10",
+"type": "news",
+"tag": "Field",
+"title": "SK hynix picks Malaysia for a big memory packaging plant",
+"key": "2028",
+"body": "SK hynix's board approved a back-end plant in Malaysia (packaging, test and module assembly) on a site of about 330,000 m², possibly in Penang. Operations should start in 2028, ready for the wafer output of its new Yongin fabs. It's its first back-end plant outside the US and China. (Also reported by DIGITIMES.)",
+"url": "https://www.thelec.net/news/articleView.html?idxno=16330"
+},
+{
+"date": "2026-12-10",
+"type": "news",
+"tag": "Field",
+"title": "Japan's NEDO project shows low-temperature 3D bonding on 300 mm wafers",
+"body": "NEDO and the research association RaaS have developed the basics for direct-bonded 3D chip stacking on 12-inch wafers: equipment, materials, dicing and test devices. Low-temperature bonding protects the chips already on the wafer.",
+"url": "https://www.digitimes.com/news/a20261210VL228/nedo-3d-12-inch-semiconductors-development.html"
+},
+{
+"date": "2026-12-10",
+"type": "news",
+"tag": "Business",
+"title": "Taiwan weighs export curbs on advanced chips to China",
+"body": "Taiwan is considering widening its export controls on China from chip-making equipment to advanced chips and related products. That could disrupt memory orders that Samsung and SK Hynix get from Taiwanese AI-server makers.",
+"url": "https://www.digitimes.com/news/a20261210VL216/samsung-sk-hynix-taiwan-licensing-equipment.html"
+},
+{
+"date": "2026-12-10",
+"type": "news",
+"tag": "Business",
+"title": "US blacklists seven Asian firms over AI-chip diversion",
+"key": "7 firms",
+"body": "The US put Megaspeed International and six other Southeast Asian companies on its blacklist, over fears that advanced computing hardware was passed on to unauthorised customers. The rules go beyond AI accelerators to other products. (Also covered by Reuters and Ars Technica in the Nvidia smuggling case.)",
+"url": "https://www.eenewseurope.com/en/us-blacklists-megaspeed/"
+},
+{
+"date": "2026-12-10",
+"type": "news",
+"tag": "Field",
+"title": "Rotterdam's Nearfield Instruments teams up with IBM on 3D transistor metrology",
+"body": "Nearfield Instruments and IBM signed a joint development agreement on measurement technology for sub-nanometre CMOS characterisation and scaling. Nearfield builds fast atomic-force-microscopy-based tools for fabs.",
+"url": "https://bits-chips.com/article/nearfield-and-ibm-team-up-on-metrology-for-3d-transistor-scaling/"
+},
+{
+"date": "2026-12-10",
+"type": "news",
+"tag": "Business",
+"title": "Dutch photonics sector asks the government to back a high-volume fab",
+"body": "The Dutch integrated-photonics industry is calling on the government to support a high-volume production facility, so that chips designed here can also be made here at scale.",
+"url": "https://bits-chips.com/article/dutch-photonics-sector-calls-for-government-backing-of-high-volume-fab/"
+},
+{
+"date": "2026-12-10",
+"type": "news",
+"tag": "Business",
+"title": "Photonic-computing startup Ceres raises $65M",
+"key": "$65M",
+"body": "OptiCore has renamed itself Ceres and raised $65M for photonic compute chips, which do part of the maths with light instead of electrons. It claims technical advantages over earlier photonic approaches.",
+"url": "https://www.eetimes.com/opticore-rebrands-as-ceres-raises-65m-for-photonic-compute-chips/"
+},
+{
+"date": "2026-12-10",
+"type": "news",
+"tag": "Business",
+"title": "Black Forest Labs buys ETH robotics spin-out Mimic",
+"body": "Black Forest Labs, the German startup behind the Flux image and video models, bought Zurich's Mimic Robotics in a nine-figure deal to expand into physical AI. (Reported by Tech.eu and Sifted.)",
+"url": "https://tech.eu/2026/12/10/black-forest-labs-buys-mimic-robotics-in-a-nine-figure-deal/"
+},
+{
+"date": "2026-12-10",
+"type": "news",
+"tag": "Tech & AI",
+"title": "Anthropic blocks Claude from research on breaking encryption",
+"body": "Anthropic changed its usage policy: Claude will no longer help develop new or better ways to break cryptography. It says recent models had started finding weaknesses in cryptography, so it added safeguards.",
+"url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+},
+{
+"date": "2026-12-10",
+"type": "news",
+"tag": "Tech & AI",
+"title": "Google rolls out its Gemini agent for work worldwide",
+"body": "The Gemini agent can do tasks inside Google Workspace and connected services such as Slack, using your work data. Users can also build small specialised agents, called Minis, for themselves or their team.",
+"url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+},
+{
+"date": "2026-12-10",
+"type": "news",
+"tag": "Tech & AI",
+"title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
+"key": "25 years",
+"body": "Mars Odyssey, launched in 2001, has used up its fuel and ended its record-setting mission. It was the longest-serving spacecraft at Mars and relayed data for the rovers on the surface.",
+"url": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/"
 }
 ]

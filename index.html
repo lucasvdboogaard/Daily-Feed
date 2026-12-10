@@ -125,14 +125,31 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset
 
   let sound = false;
   const soundBtn = document.getElementById('sound');
-  const ytCmd = (f, func) => f.contentWindow?.postMessage(JSON.stringify({ event: 'command', func, args: [] }), '*');
+  const ytPost = (f, msg) => f.contentWindow?.postMessage(JSON.stringify(msg), '*');
+  const ytCmd = (f, func, args = []) => ytPost(f, { event: 'command', func, args });
+  const noCaptions = f => { ytCmd(f, 'unloadModule', ['captions']); ytCmd(f, 'unloadModule', ['cc']); };
+  // The player reports its state (1 playing, 3 buffering) once we say we're listening.
+  addEventListener('message', e => {
+    if (!/^https:\/\/www\.youtube(-nocookie)?\.com$/.test(e.origin)) return;
+    const f = [...document.querySelectorAll('iframe')].find(x => x.contentWindow === e.source); if (!f) return;
+    let d; try { d = JSON.parse(e.data); } catch { return; }
+    const st = d.event === 'onStateChange' ? d.info : d.info?.playerState;
+    if (typeof st === 'number') { if (st === 1 && f._state !== 1) noCaptions(f); f._state = st; }
+    if (d.event === 'onReady') noCaptions(f);
+  });
   function embed(c, muted) {
     const f = el('iframe');
     // Shorts play without YouTube's controls, like TikTok; longer videos keep them for seeking.
-    f.src = `https://www.youtube-nocookie.com/embed/${c.id}?autoplay=1&playsinline=1&rel=0&enablejsapi=1&loop=1&playlist=${c.id}&mute=${muted ? 1 : 0}&controls=${c.short ? 0 : 1}&iv_load_policy=3`;
+    f.src = `https://www.youtube-nocookie.com/embed/${c.id}?autoplay=1&playsinline=1&rel=0&enablejsapi=1&loop=1&playlist=${c.id}&mute=${muted ? 1 : 0}&controls=${c.short ? 0 : 1}&iv_load_policy=3&cc_load_policy=0&origin=${encodeURIComponent(location.origin)}`;
     f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; f.title = c.title;
-    // Autoplay must start muted; turn sound on once the player is ready if you asked for it.
-    if (muted) f.onload = () => setTimeout(() => sound && ytCmd(f, 'unMute'), 600);
+    f.onload = () => {
+      ytPost(f, { event: 'listening', id: c.id, channel: 'widget' });
+      [700, 2000].forEach(t => setTimeout(() => noCaptions(f), t));
+      // If the browser refuses to start with sound, play muted rather than stand still.
+      if (!muted) setTimeout(() => {
+        if (f.isConnected && f._state !== 1 && f._state !== 3 && !f.closest('.paused')) { ytCmd(f, 'mute'); ytCmd(f, 'playVideo'); }
+      }, 3500);
+    };
     return f;
   }
 
@@ -226,7 +243,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset
   const stopper = new IntersectionObserver(es => es.forEach(e => {
     const m = e.target.querySelector('.media');
     if (e.intersectionRatio >= 0.75 && INLINE && e.target._card && !m.querySelector('iframe')) {
-      m.append(embed(e.target._card, true)); e.target.classList.add('playing');
+      m.append(embed(e.target._card, !sound)); e.target.classList.add('playing');
     } else if (e.intersectionRatio < 0.4) {
       m?.querySelector('iframe')?.remove(); e.target.classList.remove('playing', 'paused');
     }
@@ -236,7 +253,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset
     soundBtn.onclick = () => {
       sound = !sound;
       soundBtn.textContent = sound ? 'Sound on' : 'Sound off'; soundBtn.setAttribute('aria-pressed', sound);
-      document.querySelectorAll('.playing iframe').forEach(f => ytCmd(f, sound ? 'unMute' : 'mute'));
+      document.querySelectorAll('.playing iframe').forEach(f => { ytCmd(f, sound ? 'unMute' : 'mute'); ytCmd(f, 'playVideo'); });
     };
   }
   const counter = new IntersectionObserver(es => es.forEach(e => {
