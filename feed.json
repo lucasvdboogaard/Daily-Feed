@@ -687,5 +687,218 @@
 "9"
 ],
 "answer": 1
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Lab",
+"id": "uLWwbqxkJIg",
+"title": "This $6,000 3D metal printer has better surface finishes than $200,000 industrial printers!",
+"channel": "Strange Parts",
+"short": true,
+"body": "A $6k metal printer claiming finishes that beat $200k machines. Worth a sceptical look."
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Lab",
+"id": "ZCc5v-7Sl1I",
+"title": "This Metal 3d Printer costs less than $6,000!",
+"channel": "Strange Parts",
+"short": true,
+"body": "Metal AM under $6,000. Is the desktop metal-printing era actually here?"
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Design",
+"id": "8y0x8iKlFJg",
+"title": "48,000 numbers per second",
+"channel": "Mechanical Stan",
+"short": true,
+"body": "48 kHz sampling in one short: the numbers behind your data acquisition."
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Design",
+"id": "pNx2k3rN5uM",
+"title": "Drilling FAST with High Pressure Coolant",
+"channel": "TITANS of CNC MACHINING",
+"short": true,
+"body": "High-pressure coolant clears chips so the drill can keep pushing."
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Tech & AI",
+"id": "1ySB4cX5W3Y",
+"title": "Making AI part of our everyday toolkit",
+"channel": "ASML",
+"short": true,
+"body": "ASML on putting AI into everyday engineering work."
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Design",
+"id": "w4LBtRlMMSc",
+"title": "TH-350NCG 4-axis CNC Milling #cncmilling #manufacturing #machining",
+"channel": "Fictiv",
+"short": true,
+"body": "A fourth axis means fewer setups and fewer re-clamping errors."
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Design",
+"id": "_0Adhmk18_U",
+"title": "The 1965 shortcut behind every FFT",
+"channel": "Mechanical Stan",
+"short": true,
+"body": "The 1965 trick that makes every vibration spectrum you plot possible."
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Design",
+"id": "pY8zf6XTbJg",
+"title": "The Secret to Perfect Tool Balance",
+"channel": "TITANS of CNC MACHINING",
+"short": true,
+"body": "An unbalanced tool at high RPM shows up as chatter and poor finish."
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Design",
+"id": "1qkx8oB9_1k",
+"title": "Listen: hum in, hum out",
+"channel": "Mechanical Stan",
+"short": true,
+"body": "Hear what filtering does to a signal. Useful before your first noisy sensor."
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Design",
+"id": "j82juvyyfxw",
+"title": "Paid for the whole cutting edge so I'm gonna use the whole cutting edge #cncmachine #carbide",
+"channel": "Fictiv",
+"short": true,
+"body": "Use the full flute length and spread wear across the whole carbide edge."
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Tech & AI",
+"id": "jsUBuQz76xc",
+"title": "The tiny metal strip that DOOMED Concorde",
+"channel": "Real Engineering",
+"short": true,
+"body": "One small strip of metal on a runway, and the end of Concorde."
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Design",
+"id": "pJP7CpHJIcc",
+"title": "What Can a CNC Machine This Big Cut?",
+"channel": "TITANS of CNC MACHINING",
+"short": false,
+"body": "A huge CNC machine and the kinds of parts it is built to cut."
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Lab",
+"id": "W0xK2jxiIx4",
+"title": "Metal 3D Printing Just Got 30x Cheaper",
+"channel": "Strange Parts",
+"short": false,
+"body": "The longer version: what a 30× cheaper metal printer can and can't do."
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Lab",
+"id": "4g--iv20YgI",
+"title": "Sound so Loud you can See it - The Slow Mo Guys",
+"channel": "The Slow Mo Guys",
+"short": false,
+"body": "High-speed footage of pressure waves you can see. Good intuition for pulses."
+},
+{
+"date": "2026-12-10",
+"type": "news",
+"tag": "World",
+"title": "Rotterdam hydrogen leak: cabinet weighs foreign sabotage",
+"body": "Justice minister Van Weel says the cabinet is seriously considering whether another country, such as Russia, was behind Sunday's hydrogen pipeline fire on the Maasvlakte. Police and prosecutors found signs the leak may have been deliberate, and digging has been ruled out as the cause. The 32 km pipeline to Shell Pernis is the first stage of the Dutch national hydrogen network.",
+"url": "https://www.dutchnews.nl/2026/12/cabinet-considers-foreign-sabotage-in-rotterdam-hydrogen-leak/"
+},
+{
+"date": "2026-12-10",
+"type": "news",
+"tag": "World",
+"title": "EU agrees: no nitrogen permit needed to expand the Dutch power grid",
+"body": "The EU has accepted a Dutch proposal to drop the nitrogen permit for grid expansion. The cabinet will bring in the rule within three months and expects hundreds of grid projects to move three months to a year faster. It is part of the EU Grids Package and still needs formal approval from the European Parliament and the Council.",
+"url": "https://nos.nl/l/2643164"
+},
+{
+"date": "2026-12-10",
+"type": "news",
+"tag": "Field",
+"title": "Chip equipment sales hit a record $48.8B in Q3",
+"body": "SEMI reports $48.84 billion in global semiconductor equipment sales for Q3 2026, up 21% on the quarter and 45% on the year. It is the third record quarter in a row. China is the largest market at $16.95 billion, and Europe grew fastest year on year (+153%, to $1.32 billion).",
+"url": "https://www.thelec.net/news/articleView.html?idxno=16333"
+},
+{
+"date": "2026-12-10",
+"type": "news",
+"tag": "Field",
+"title": "Intel: 14A defect density dropping 'like a rock'",
+"body": "Intel's CFO told an investor conference that 14A defect density is falling faster than for any node since 22 nm. Prospective foundry customers are evaluating the 0.9 PDK. That usually takes 6-9 months, which puts volume-order decisions around mid-2027.",
+"url": "https://bits-chips.com/article/intel-14a-defect-density-dropping-like-a-rock/"
+},
+{
+"date": "2026-12-10",
+"type": "news",
+"tag": "Field",
+"title": "Nikon pushes panel-size lithography for AI chip packaging",
+"body": "Nikon reports strong customer interest in its digital (maskless) lithography for advanced packaging, as chipmakers move to larger panels for big AI packages. A new model, the DSP-110, is due in April 2027.",
+"url": "https://www.digitimes.com/news/a20261210VL230/nikon-packaging-equipment-ai-chip-panel.html"
+},
+{
+"date": "2026-12-10",
+"type": "news",
+"tag": "Field",
+"title": "Johns Hopkins prints 27 µm walls with a multi-channel nozzle",
+"body": "Researchers developed line-extrusion 3D printing (LE3DP), which pushes material through nozzles with 1 to 8 internal channels. It makes walls as thin as 27 µm and cuts roughness and waviness by up to 78%. The work appeared in Additive Manufacturing.",
+"url": "https://3dprintingindustry.com/news/johns-hopkins-develops-3d-printing-method-for-27-micron-walls-290187/"
+},
+{
+"date": "2026-12-10",
+"type": "news",
+"tag": "Business",
+"title": "Rapidus shows a chiplet with eight HBM stacks",
+"body": "At SEMICON Japan 2026, Rapidus showed a chiplet prototype that combines two logic dies with eight HBM memory stacks. It is building packaging capability alongside its planned 2 nm foundry.",
+"url": "https://www.digitimes.com/news/a20261210VL232/rapidus-hbm-packaging-chips-production.html"
+},
+{
+"date": "2026-12-10",
+"type": "news",
+"tag": "Tech & AI",
+"title": "Nvidia brings AI into chipmaking with Rapidus, Advantest and TEL",
+"body": "Nvidia is extending its AI push into semiconductor manufacturing through partnerships with Rapidus, Advantest and Tokyo Electron. The goals are shorter chip development cycles, faster testing and better inspection of advanced packages.",
+"url": "https://www.digitimes.com/news/a20261210VL224/nvidia-advantest-rapidus-manufacturing-testing.html"
+},
+{
+"date": "2026-12-10",
+"type": "prediction",
+"tag": "Field",
+"title": "Intel names at least one external 14A foundry customer by 30 September 2027",
+"body": "Customers are evaluating the 0.9 PDK now, and evaluations take 6-9 months, so decisions land around mid-2027. Intel says defect density is falling faster than at any node since 22 nm and its CFO is confident of external wins. The risk is that Intel only names customers if they agree, so a win could stay unannounced.",
+"confidence": 55,
+"wrong_if": "By 30 September 2027 neither Intel nor a customer has publicly confirmed an external 14A design win or wafer agreement."
 }
 ]
