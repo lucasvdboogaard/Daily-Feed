@@ -86,7 +86,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset
   const h = location.hostname;
   const INLINE = h === 'localhost' || !h.includes('.') || /^(127\.|10\.|192\.168\.|172\.(1[6-9]|2\d|3[01])\.)|\.ts\.net$|\.local$|\.github\.io$/.test(h);
   const FILTERS = {
-    all: () => true,
+    all: c => c.type === 'video' && c.short,  // For you: Shorts only, like TikTok
     video: c => c.type === 'video',
     news: c => c.type === 'news',
     prediction: c => c.type === 'prediction',
@@ -245,7 +245,13 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset
     if (d && !e.target.closest('input,textarea')) { e.preventDefault(); feed.scrollBy({ top: d * feed.clientHeight }); }
   });
 
-  fetch('feed.json', { cache: 'no-store' })
+  // A home-screen app resumes instead of reloading, so reload when it comes back after a while.
+  const loadedAt = Date.now();
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible' && Date.now() - loadedAt > 10 * 60 * 1000) location.reload();
+  });
+
+  fetch(`feed.json?t=${Date.now()}`, { cache: 'no-store' })
     .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(d => {
       cards = Array.isArray(d) ? d : [];
