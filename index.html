@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Engineering feed</title>
+<meta name="claude:search" content="A vertical, full-screen scrolling feed of short engineering videos (mostly Shorts), news, predictions and quiz cards, one card per swipe like TikTok or a short-video app. Topics are printing technology, chip packaging and mechanical design. Dark screen with large type, red accents and tappable quiz answers.">
+<link rel="manifest" href="manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0e0e0e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<style>
+/* VOICE: quick, confident, like a good lecturer who respects your time.
+   IDEA: a departure board for engineering: one big item per screen, swipe to the next.
+   PICTURE: the video thumbnail fills the top of each card; text cards get one huge headline.
+   COLOUR and TYPE: night #0e0e0e, white, signal red #e4002b, one grey; Archivo wide 800 + Archivo.
+   LAYOUT: full-height snap cards, chip bar on top, strict left edge, content max 640px. */
+:root{color-scheme:dark;--bg:#0e0e0e;--ink:#f4f4f4;--dim:#9b9b9b;--line:#2a2a2a;--red:#e4002b;--panel:#181818}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow:hidden}
+#bar{position:fixed;inset:0 0 auto;z-index:2;display:flex;gap:8px;align-items:center;overflow-x:auto;scrollbar-width:none;
+  padding:calc(env(safe-area-inset-top) + 10px) max(16px,env(safe-area-inset-right)) 10px max(16px,env(safe-area-inset-left));
+  background:linear-gradient(var(--bg) 60%,transparent)}
+#bar button{flex:none;min-height:36px;padding:0 14px;border-radius:18px;border:1px solid var(--line);background:var(--panel);color:var(--dim);font:600 14px Archivo,sans-serif;cursor:pointer}
+#bar button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#pos{position:fixed;z-index:2;left:max(16px,env(safe-area-inset-left));top:calc(env(safe-area-inset-top) + 66px);text-shadow:0 1px 3px #000;font-size:13px;color:var(--dim);font-variant-numeric:tabular-nums}
+#feed{height:100dvh;overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain}
+.card{height:100dvh;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;justify-content:center;
+  padding:calc(env(safe-area-inset-top) + 64px) max(20px,calc(50vw - 320px)) calc(env(safe-area-inset-bottom) + 28px)}
+.media{position:relative;display:block;width:100%;aspect-ratio:16/9;max-height:52dvh;margin-bottom:20px;background:#000;border-radius:6px;overflow:hidden;border:0;padding:0;cursor:pointer;color:inherit}
+.media img{width:100%;height:100%;object-fit:cover;display:block}
+.media iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.play{position:absolute;left:50%;top:50%;width:68px;height:68px;margin:-34px 0 0 -34px;border-radius:50%;background:var(--red);display:grid;place-items:center;box-shadow:0 6px 24px #0008}
+.play::after{content:"";margin-left:5px;border-style:solid;border-width:13px 0 13px 21px;border-color:transparent transparent transparent #fff}
+.ext{position:absolute;right:10px;bottom:10px;padding:4px 10px;border-radius:12px;background:#000c;font-size:13px}
+.meta{font-size:13px;color:var(--dim);margin-bottom:6px}
+.meta b{color:var(--red);font-weight:700}
+h2{font:800 clamp(26px,6.5vw,40px)/1.08 Archivo,sans-serif;font-stretch:112%;margin:0 0 12px;text-wrap:balance}
+.video h2{font-size:clamp(20px,5vw,28px)}
+p{margin:0 0 12px;max-width:62ch}
+.why{border-left:3px solid var(--red);padding-left:12px;color:#d9d9d9}
+a.src{color:var(--ink);font-weight:600;text-underline-offset:3px}
+.opt{display:block;width:100%;min-height:48px;margin:8px 0;padding:12px 14px;text-align:left;font:16px Archivo,sans-serif;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:6px;cursor:pointer}
+.opt.right{background:#123d22;border-color:#2fa35a}.opt.wrong{background:#4a1418;border-color:var(--red)}
+.verdict{min-height:1.5em;font-weight:600}
+.meter{height:10px;background:var(--panel);border-radius:5px;overflow:hidden;margin:6px 0 14px;max-width:420px}
+.meter i{display:block;height:100%;background:var(--red)}
+.big{font:800 clamp(40px,12vw,64px)/1 Archivo,sans-serif;font-stretch:125%}
+button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.empty{color:var(--dim)}
+.card.vshort{padding:0;align-items:center}
+.stage{position:relative;height:100%;width:min(100%,calc(100dvh * 9 / 16));background:#000}
+.stage .media{position:absolute;inset:0;width:100%;height:100%;max-height:none;margin:0;aspect-ratio:auto;border-radius:0}
+.cap{position:absolute;left:0;right:0;bottom:0;padding:48px 72px calc(env(safe-area-inset-bottom) + 34px) 16px;background:linear-gradient(transparent,#000d 45%);pointer-events:none}
+.cap h2{font-size:20px;margin-bottom:6px;text-shadow:0 1px 3px #000}
+.cap p{font-size:15px;margin:0;color:#e6e6e6}
+.playing .play,.playing .ext{display:none}
+.playing .cap{opacity:0;transition:opacity .4s 2.5s}
+#sound{position:fixed;z-index:3;right:max(16px,env(safe-area-inset-right));top:calc(env(safe-area-inset-top) + 58px);min-height:36px;padding:0 14px;border-radius:18px;border:1px solid var(--line);background:#000b;color:var(--ink);font:600 14px Archivo,sans-serif;cursor:pointer}
+@media (prefers-reduced-motion:reduce){#feed{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav id="bar" aria-label="Filter the feed">
+  <button data-f="all" aria-pressed="true">For you</button>
+  <button data-f="video" aria-pressed="false">Videos</button>
+  <button data-f="news" aria-pressed="false">News</button>
+  <button data-f="prediction" aria-pressed="false">Predictions</button>
+  <button data-f="Fonontech" aria-pressed="false">Fonontech</button>
+  <button data-f="learn" aria-pressed="false">Learn</button>
+  <span id="pos" aria-live="polite"></span>
+</nav>
+<button id="sound" type="button" hidden aria-pressed="false">Sound off</button>
+<main id="feed"><section class="card"><p class="empty">Loading the feed…</p></section></main>
+<script>
+{
+  const feed = document.getElementById('feed'), pos = document.getElementById('pos');
+  const ID = /^[A-Za-z0-9_-]{11}$/;
+  // Videos play inside the feed on your own computer and on GitHub Pages; the Claude app blocks YouTube embeds.
+  const h = location.hostname;
+  const INLINE = h === 'localhost' || !h.includes('.') || /^(127\.|10\.|192\.168\.|172\.(1[6-9]|2\d|3[01])\.)|\.ts\.net$|\.local$|\.github\.io$/.test(h);
+  const FILTERS = {
+    all: () => true,
+    video: c => c.type === 'video',
+    news: c => c.type === 'news',
+    prediction: c => c.type === 'prediction',
+    Fonontech: c => c.tag === 'Fonontech',
+    learn: c => (c.type === 'concept' || c.type === 'quiz') && c.tag !== 'Fonontech'
+  };
+  let cards = [];
+
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+
+  // Newest day first; within a day three Shorts, then one other card (a longer video or a text card, taking turns).
+  function order(list) {
+    const days = [...new Set(list.map(c => c.date))].sort().reverse();
+    return days.flatMap(d => {
+      const day = list.filter(c => c.date === d);
+      const s = day.filter(c => c.short), l = day.filter(c => c.type === 'video' && !c.short), t = day.filter(c => c.type !== 'video');
+      const o = [];
+      while (l.length || t.length) { if (l.length) o.push(l.shift()); if (t.length) o.push(t.shift()); }
+      const out = [];
+      while (s.length || o.length) { out.push(...s.splice(0, 3)); if (o.length) out.push(o.shift()); }
+      return out;
+    });
+  }
+
+  let sound = false;
+  const soundBtn = document.getElementById('sound');
+  const ytCmd = (f, func) => f.contentWindow?.postMessage(JSON.stringify({ event: 'command', func, args: [] }), '*');
+  function embed(c, muted) {
+    const f = el('iframe');
+    f.src = `https://www.youtube-nocookie.com/embed/${c.id}?autoplay=1&playsinline=1&rel=0&enablejsapi=1&loop=1&playlist=${c.id}&mute=${muted ? 1 : 0}`;
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; f.title = c.title;
+    // Autoplay must start muted; turn sound on once the player is ready if you asked for it.
+    if (muted) f.onload = () => setTimeout(() => sound && ytCmd(f, 'unMute'), 600);
+    return f;
+  }
+
+  function thumb(c) {
+    const img = el('img'); img.alt = ''; img.loading = 'lazy'; img.src = `thumbs/${c.id}.jpg`;
+    // The public site has no thumbs folder, so fall back to YouTube's own thumbnail, then to none.
+    img.onerror = () => { if (img.src.includes('ytimg')) img.remove(); else img.src = `https://i.ytimg.com/vi/${c.id}/hqdefault.jpg`; };
+    return img;
+  }
+
+  function videoMedia(c) {
+    const url = c.short ? `https://www.youtube.com/shorts/${c.id}` : `https://www.youtube.com/watch?v=${c.id}`;
+    const m = el(INLINE ? 'button' : 'a', 'media');
+    m.append(thumb(c), el('span', 'play'));
+    m.setAttribute('aria-label', `Play video: ${c.title}`);
+    if (INLINE) {
+      m.type = 'button';
+      m.onclick = () => {
+        if (m.querySelector('iframe')) return;
+        m.append(embed(c, !sound));
+        m.closest('.card').classList.add('playing');
+      };
+    } else {
+      m.href = url; m.target = '_blank'; m.rel = 'noopener';
+      m.append(el('span', 'ext', 'Opens YouTube'));
+    }
+    return m;
+  }
+
+  function render(c) {
+    if (c.type === 'video' && c.short && ID.test(c.id || '')) {
+      const s = el('section', 'card vshort'), stage = el('div', 'stage'), cap = el('div', 'cap');
+      s.dataset.id = c.id;
+      const meta = el('div', 'meta', c.channel || ''); meta.prepend(el('b', null, `${c.tag} · `));
+      cap.append(meta, el('h2', null, c.title));
+      if (c.body) cap.append(el('p', null, c.body));
+      stage.append(videoMedia(c), cap); s.append(stage);
+      s._card = c;
+      return s;
+    }
+    const s = el('section', `card ${c.type}`);
+    if (c.type === 'video' && ID.test(c.id || '')) {
+      s.append(videoMedia(c), el('div', 'meta', c.channel || ''));
+      s.querySelector('.meta').prepend(el('b', null, `${c.tag} · `));
+    } else {
+      const label = { news: 'News', prediction: 'Prediction', quiz: 'Quiz', concept: 'Learn' }[c.type] || c.type;
+      const meta = el('div', 'meta'); meta.append(el('b', null, label), ` · ${c.tag} · ${c.date}`); s.append(meta);
+    }
+    s.append(el('h2', null, c.title));
+    if (c.type === 'prediction') {
+      const n = Math.max(0, Math.min(100, Number(c.confidence) || 0));
+      s.append(el('div', 'big', `${n}%`), el('div', 'meta', 'How sure I am'));
+      const m = el('div', 'meter'), i = el('i'); i.style.width = n + '%'; m.append(i); s.append(m);
+    }
+    if (c.body) s.append(el('p', null, c.body));
+    if (c.type === 'quiz' && Array.isArray(c.options)) {
+      const verdict = el('p', 'verdict'); verdict.setAttribute('aria-live', 'polite');
+      c.options.forEach((o, i) => {
+        const b = el('button', 'opt', o); b.type = 'button';
+        b.onclick = () => {
+          b.classList.add(i === c.answer ? 'right' : 'wrong');
+          verdict.textContent = i === c.answer ? 'Correct.' : `Not quite: "${c.options[c.answer]}"`;
+        };
+        s.append(b);
+      });
+      s.append(verdict);
+    }
+    if (c.why) s.append(el('p', 'why', c.why));
+    if (c.wrong_if) s.append(el('p', 'why', `I'm wrong if: ${c.wrong_if}`));
+    if (c.type === 'prediction') s.append(el('p', 'meta', 'Claude’s forecast from today’s news, not a fact.'));
+    if (c.url && /^https?:\/\//.test(c.url)) {
+      const a = el('a', 'src', c.type === 'news' ? 'Read the source' : 'Source'); a.href = c.url; a.target = '_blank'; a.rel = 'noopener';
+      s.append(a);
+    }
+    return s;
+  }
+
+  // Shorts start by themselves when they fill the screen; any video stops when you swipe away.
+  const stopper = new IntersectionObserver(es => es.forEach(e => {
+    const m = e.target.querySelector('.media');
+    if (e.intersectionRatio >= 0.75 && INLINE && e.target._card && !m.querySelector('iframe')) {
+      m.append(embed(e.target._card, true)); e.target.classList.add('playing');
+    } else if (e.intersectionRatio < 0.4) {
+      m?.querySelector('iframe')?.remove(); e.target.classList.remove('playing');
+    }
+  }), { threshold: [0, 0.4, 0.75] });
+  if (INLINE) {
+    soundBtn.hidden = false;
+    soundBtn.onclick = () => {
+      sound = !sound;
+      soundBtn.textContent = sound ? 'Sound on' : 'Sound off'; soundBtn.setAttribute('aria-pressed', sound);
+      document.querySelectorAll('.playing iframe').forEach(f => ytCmd(f, sound ? 'unMute' : 'mute'));
+    };
+  }
+  const counter = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) pos.textContent = `${[...feed.children].indexOf(e.target) + 1} / ${feed.children.length}`;
+  }), { threshold: 0.6 });
+
+  function show(f) {
+    const list = order(cards.filter(FILTERS[f]));
+    feed.replaceChildren(...list.map(render));
+    if (!list.length) feed.append(Object.assign(el('section', 'card'), { innerHTML: '<p class="empty">Nothing here yet. The morning update adds new cards.</p>' }));
+    [...feed.children].forEach(s => { stopper.observe(s); counter.observe(s); });
+    feed.scrollTop = 0;
+  }
+
+  document.getElementById('bar').addEventListener('click', e => {
+    const b = e.target.closest('button[data-f]'); if (!b) return;
+    document.querySelectorAll('#bar button').forEach(x => x.setAttribute('aria-pressed', x === b));
+    show(b.dataset.f);
+  });
+  document.addEventListener('keydown', e => {
+    const d = { ArrowDown: 1, j: 1, ArrowUp: -1, k: -1 }[e.key];
+    if (d && !e.target.closest('input,textarea')) { e.preventDefault(); feed.scrollBy({ top: d * feed.clientHeight }); }
+  });
+
+  fetch('feed.json', { cache: 'no-store' })
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(d => {
+      cards = Array.isArray(d) ? d : [];
+      // Hide filters with nothing in them, e.g. Fonontech on the public site.
+      document.querySelectorAll('#bar button[data-f]').forEach(b => { b.hidden = !cards.some(FILTERS[b.dataset.f]); });
+      show('all');
+    })
+    .catch(() => { feed.firstElementChild.firstElementChild.textContent = 'Could not load feed.json.'; });
+}
+</script>
+</body>
+</html>
