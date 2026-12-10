@@ -2,15 +2,6 @@
 {
 "date": "2026-12-10",
 "type": "video",
-"tag": "Design",
-"id": "eD0CGqJYlNs",
-"title": "Kinematic Mount For Circular Optics #holmarc #machine #optomechanics #physics #mounts #mirror #lens",
-"channel": "holmarcproducts",
-"short": true
-},
-{
-"date": "2026-12-10",
-"type": "video",
 "tag": "Tech & AI",
 "id": "85hyRm2bJMY",
 "title": "What does the reticle stage do in a High NA EUV lithography machine? | ASML",
@@ -31,164 +22,6 @@
 {
 "date": "2026-12-10",
 "type": "video",
-"tag": "Lab",
-"id": "OxlR-lCyFFA",
-"title": "5 Million Frames per Second! #slowmotion",
-"channel": "Ballistic High-Speed",
-"short": true
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Printing",
-"id": "wu4jrL6GLnk",
-"title": "Microfluidic Experiment at 20,000 FPS Captured by High-Speed Camera",
-"channel": "SinceVision",
-"short": true,
-"body": "Droplets forming in a microchannel at 20,000 fps. The same physics as print nozzles: surface tension against flow."
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Lab",
-"id": "AZsoHXe77-c",
-"title": "Introduction to Particle Contamination Monitoring in the Semiconductor Fab Environment",
-"channel": "Particle Measuring Systems (PMS)",
-"short": true
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Lab",
-"id": "kxFp6fI-d-Q",
-"title": "He Built A Computer RAM In a Backyard Shed 😳 #viral #shorts",
-"channel": "Ken Fecto",
-"short": true,
-"body": "Chip-making in a backyard shed. Great for seeing what each process step needs physically."
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "MFBMK4GYLP4",
-"title": "3D Printed Spherical Flexure Joint",
-"channel": "Trevor Austin",
-"short": true,
-"body": "Another printed spherical flexure. Compare its range of motion with a ball joint."
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "yGv_djjGGc0",
-"title": "Experimental characterization of silicon flexure mechanical watch oscillator",
-"channel": "Instant-Lab",
-"short": true,
-"body": "A silicon flexure oscillator for a mechanical watch. Precision flexures at their finest."
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "uAPi-GdeHQ8",
-"title": "3D Printed Flexure Gripper #Shorts",
-"channel": "Kady 3D Printing",
-"short": true,
-"body": "A gripper with no joints: the flexures are the mechanism."
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "TyL7jb0DzuE",
-"title": "3D print compliant based flexure hinge #shorts #3dprinting #mechanism",
-"channel": "XP Maker Lab",
-"short": true,
-"body": "A 3D-printed flexure hinge. Try one in PLA or PETG for your next quick rig."
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "UWKDo9sfg7I",
-"title": "Triple crossed flexure pivot (TRIVOT) compliant mechanism",
-"channel": "Etienne Thalmann",
-"short": true,
-"body": "Three crossed flexures: a pivot whose centre hardly shifts. EPFL research you can watch work."
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "2eCEb0u7gzU",
-"title": "Compliant Mechanism Spherical Flexure Joint",
-"channel": "Mike's Quest Log",
-"short": true,
-"body": "A spherical joint made only of bending material: no play, no friction, no lubrication."
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "8D5UOKsjDOQ",
-"title": "CNC Machining an Aluminum 3D Printed Part",
-"channel": "Fictiv",
-"short": true,
-"body": "A 3D-printed part finished on a CNC: print near-net shape, machine only the critical faces. Handy for test rigs."
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "AoOcwUbXaSA",
-"title": "Roughing a Large Block of P20 Steel with an EMUGE-FRANKEN TOP-Cut End Mill",
-"channel": "EMUGE- FRANKEN USA ",
-"short": true,
-"body": "Heavy roughing in P20 tool steel. This is what material removal rate looks like."
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "geJbZu2hBL8",
-"title": "Super Efficient Wheel Stub CNC Turning",
-"channel": "Fictiv",
-"short": true,
-"body": "A production turning cycle. Count the tool changes; every one costs money on your part."
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "TAZt49yY5Dc",
-"title": "Inside Diameter CNC Turning",
-"channel": "Fictiv",
-"short": true,
-"body": "Turning an inside diameter. Watch the boring bar: long and thin means chatter, so keep bores short."
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "fCQp97Bck0s",
-"title": "Retractable click pen mechanism explained #engineering #howitworks #physics",
-"channel": "Vern's Desk",
-"short": true,
-"body": "A rotating cam and a spring make a bistable mechanism you click every day."
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "7GxMcM6mQ_A",
-"title": "The Scotch Yoke Mechanism Explained! ⚙️ #Shorts #Engineering #mechatronics",
-"channel": "Dr. Khalid Tantawi UTC Mechatronics",
-"short": true,
-"body": "Rotation in, perfect sine-wave sliding out. Used in valve actuators and shakers."
-},
-{
-"date": "2026-12-10",
-"type": "video",
 "tag": "Printing",
 "id": "1FfVXOew_lU",
 "title": "Your printer boils ink to fire it — how a thermal inkjet works",
@@ -199,176 +32,10 @@
 "date": "2026-12-10",
 "type": "video",
 "tag": "Packaging",
-"id": "tp_Yv0cyvFw",
-"title": "Wirebonding Overview Animation",
-"channel": "Semitracks Inc.",
-"short": false
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Packaging",
-"id": "mQP9J4iYYtA",
-"title": "Wire Bonding, 4000 fps",
-"channel": "hispeedcam",
-"body": "A bonder in slow motion. Count how long one bond takes and multiply by the thousands of I/Os on a modern chip: that is the bottleneck.",
-"short": true
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Packaging",
-"id": "iOnpHBVkzTs",
-"title": "How Chip Packaging Evolved: From Wire Bond to Flip-Chip",
-"channel": "Prof Mahesh Panchagnula",
-"body": "A short one: the whole packaging story from wires to bumps.",
-"short": true
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "XG6QSWUgltw",
-"title": "The most expensive design mistake in CNC machining...",
-"channel": "Protolabs",
-"short": false
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Packaging",
 "id": "OlRLuajAgIc",
 "title": "Why Hybrid Bonding is the Future of Packaging",
 "channel": "High Yield",
 "body": "Direct copper-to-copper bonds, no solder. This is where the very high-end interconnect market is going, so it's useful context for where printing does and doesn't fit.",
-"short": false
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "0bzvvhrKfXM",
-"title": "Kinematic Coupling",
-"channel": "alexplace2001",
-"body": "Three balls in three V-grooves: six contacts, six degrees of freedom, and a part that reseats repeatably. It's the classic trick for test rigs and print plates.",
-"short": false
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Printing",
-"id": "ia28AAljABk",
-"title": "Inkjet Ejection in Striking Close-up!",
-"channel": "David Weatherly",
-"body": "High-speed footage of a drop leaving a nozzle. Notice the tail and the satellite drops, the defects every printing process fights.",
-"short": false
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "P5GT9ZSRYl0",
-"title": "What is GD&T in 10 Minutes",
-"channel": "Straight To The Point Engineering",
-"body": "This is ASME (US). In the Netherlands you'll mostly see ISO GPS, but the symbols and the ideas are nearly the same.",
-"short": false
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "tXcjXWzC8ws",
-"title": "Flexures - Parallel guiding flexures",
-"channel": "Jitendra Khatait",
-"short": false
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Packaging",
-"id": "srGqlAvXEk4",
-"title": "F&S BONDTEC - Process: Ball-Wedge-Bonding",
-"channel": "F&S BONDTEC | Wire Bonder & Bond Tester",
-"body": "The ball-wedge process explained by a bonder manufacturer, including how the ball is formed at the capillary tip.",
-"short": false
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "1vBexpP0dHs",
-"title": "5 Cost Saving Design Tips for CNC Machining",
-"channel": "Xometry",
-"body": "Five quick wins: radii, depths, tolerances, materials, finishes. Your prototype budget will thank you.",
-"short": false
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "AIp5cINDZcY",
-"title": "CNC Machining Design Tips: Avoid Deep Cavities",
-"channel": "RAPID DIRECT",
-"body": "Rule of thumb: keep pocket depth under about 4× the tool diameter, or it gets slow and expensive.",
-"short": true
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Packaging",
-"id": "Qm6YzWfNC4s",
-"title": "Flip-Chip Underfill: Pushing Boundaries in Semicon Packaging in cooperation with Fraunhofer IZM",
-"channel": "Fraunhofer IZM",
-"body": "Why the gap under a flip chip gets filled with epoxy: thermal mismatch would otherwise crack the bumps.",
-"short": false
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "1MVxRRZqocA",
-"title": "5 SIMPLE STEPS for Geometric Dimensioning & Tolerancing | GD&T EXPLAINED | Serious Engineering: Ep27",
-"channel": "Star Rapid",
-"body": "A step-by-step way to put GD&T on a drawing: pick datums from how the part is mounted, then control what matters.",
-"short": false
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Printing",
-"id": "8Ow1T7Bfjko",
-"title": "Thermal Inkjet Explained | 7 Ways to Print on Packaging — Part 2",
-"channel": "Auraplex",
-"short": false
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "qx_qqVmjCc0",
-"title": "How to Design Parts for CNC Machining",
-"channel": "Adam Bender",
-"body": "Design-for-machining basics, from someone who designs and makes parts.",
-"short": false
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "5YRkhvCbVdY",
-"title": "Flexures - Part 1",
-"channel": "Jitendra Khatait",
-"body": "The theory behind flexures: stiffness in the directions you want fixed, compliance in the one you want free.",
-"short": false
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "rjt9T75i8SI",
-"title": "CNC machining - Reducing Costs (14 tips)",
-"channel": "Protolabs",
-"body": "Fourteen tips; pick the three you'll use on your next part.",
 "short": false
 },
 {
@@ -385,7 +52,8 @@
 "tag": "Tech & AI",
 "title": "Broadcom AI chip revenue up 245% in a year",
 "body": "Broadcom reported $22.3B of AI semiconductor revenue for its fiscal Q4, up 245% year on year and above its own forecast. It guides $26.0B for next quarter.",
-"url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+"url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm",
+"key": "+245%"
 },
 {
 "date": "2026-12-10",
@@ -425,7 +93,8 @@
 "tag": "Business",
 "title": "Delft's LatentWorlds raises €28M seed for physical AI",
 "body": "The 2025 startup builds data infrastructure for robots and machines that learn from real-world data. Northzone led the round, and the team has grown from 3 to 22 people.",
-"url": "https://www.eu-startups.com/2026/12/dutch-startup-latentworlds-raises-e28-million-for-the-global-deployment-of-physical-ai"
+"url": "https://www.eu-startups.com/2026/12/dutch-startup-latentworlds-raises-e28-million-for-the-global-deployment-of-physical-ai",
+"key": "€28M"
 },
 {
 "date": "2026-12-10",
@@ -433,7 +102,8 @@
 "tag": "Business",
 "title": "ASML tops the Dutch R&D list for the 12th year running",
 "body": "TNO's annual list has ASML spending nearly €3.4B on R&D in the Netherlands, more than the next eleven companies combined. Dutch business R&D as a whole is stuck at 1.69% of GDP, far below the 3% target. Via Always Be Curious #334.",
-"url": "https://www.tno.nl/en/newsroom/2026/12/top-50-largest-investors/"
+"url": "https://www.tno.nl/en/newsroom/2026/12/top-50-largest-investors/",
+"key": "€3.4B"
 },
 {
 "date": "2026-12-10",
@@ -458,7 +128,8 @@
 "title": "Advanced-packaging capacity stays the AI bottleneck through 2027",
 "body": "Broadcom's +245% AI revenue and its higher guidance add to the demand that CoWoS-type capacity can't keep up with. Expect more money to flow into any interconnect process that is faster or cheaper per I/O.",
 "confidence": 75,
-"wrong_if": "AI capex guidance from the big cloud companies falls two quarters in a row, or TSMC says packaging lead times are back to normal."
+"wrong_if": "AI capex guidance from the big cloud companies falls two quarters in a row, or TSMC says packaging lead times are back to normal.",
+"check_by": "31 December 2027"
 },
 {
 "date": "2026-12-10",
@@ -467,7 +138,8 @@
 "title": "The US MATCH Act passes in a weaker form, or not at all, in 2027",
 "body": "Dutch and industry lobbying is heavy, and an outright ban on servicing installed tools would also hurt US-allied fabs. A watered-down version or a delay looks more likely than the bill as written.",
 "confidence": 60,
-"wrong_if": "The bill clears committee unchanged in the first half of 2027."
+"wrong_if": "The bill clears committee unchanged in the first half of 2027.",
+"check_by": "31 December 2027"
 },
 {
 "date": "2026-12-10",
@@ -476,7 +148,8 @@
 "title": "Additive processes win their first high-volume packaging step before 2030",
 "body": "Printing has long been limited to prototypes and niche jobs in electronics. The pressure on cost per interconnect and the many new funded players make a printed step in a high-volume package line plausible this decade.",
 "confidence": 55,
-"wrong_if": "By 2028 none of the printing startups announces a second paying production customer."
+"wrong_if": "By 2028 none of the printing startups announces a second paying production customer.",
+"check_by": "31 December 2029"
 },
 {
 "date": "2026-12-10",
@@ -496,7 +169,8 @@
 "g (small letter)",
 "Neither, the numbers are the hole"
 ],
-"answer": 0
+"answer": 0,
+"explain": "ISO 286: capital letters are holes, small letters are shafts. H means the hole's lower limit sits exactly on the nominal size."
 },
 {
 "date": "2026-12-10",
@@ -509,29 +183,8 @@
 "6",
 "9"
 ],
-"answer": 1
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Lab",
-"id": "uLWwbqxkJIg",
-"title": "This $6,000 3D metal printer has better surface finishes than $200,000 industrial printers!",
-"channel": "Strange Parts",
-"short": true,
-"body": "A $6k metal printer claiming finishes that beat $200k machines. Worth a sceptical look.",
-"published": "2026-12-09T23:13:52+00:00"
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Lab",
-"id": "ZCc5v-7Sl1I",
-"title": "This Metal 3d Printer costs less than $6,000!",
-"channel": "Strange Parts",
-"short": true,
-"body": "Metal AM under $6,000. Is the desktop metal-printing era actually here?",
-"published": "2026-12-09T19:06:15+00:00"
+"answer": 1,
+"explain": "Each ball touches both flanks of its V-groove: 3 × 2 = 6 contacts, which fix exactly the 6 degrees of freedom. No more, no less."
 },
 {
 "date": "2026-12-10",
@@ -548,56 +201,12 @@
 "date": "2026-12-10",
 "type": "video",
 "tag": "Design",
-"id": "pNx2k3rN5uM",
-"title": "Drilling FAST with High Pressure Coolant",
-"channel": "TITANS of CNC MACHINING",
-"short": true,
-"body": "High-pressure coolant clears chips so the drill can keep pushing.",
-"published": "2026-12-09T15:00:13+00:00"
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Tech & AI",
-"id": "1ySB4cX5W3Y",
-"title": "Making AI part of our everyday toolkit",
-"channel": "ASML",
-"short": true,
-"body": "ASML on putting AI into everyday engineering work.",
-"published": "2026-12-09T09:00:40+00:00"
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "w4LBtRlMMSc",
-"title": "TH-350NCG 4-axis CNC Milling #cncmilling #manufacturing #machining",
-"channel": "Fictiv",
-"short": true,
-"body": "A fourth axis means fewer setups and fewer re-clamping errors.",
-"published": "2026-12-09T07:24:16+00:00"
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
 "id": "_0Adhmk18_U",
 "title": "The 1965 shortcut behind every FFT",
 "channel": "Mechanical Stan",
 "short": true,
 "body": "The 1965 trick that makes every vibration spectrum you plot possible.",
 "published": "2026-12-08T23:00:31+00:00"
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "pY8zf6XTbJg",
-"title": "The Secret to Perfect Tool Balance",
-"channel": "TITANS of CNC MACHINING",
-"short": true,
-"body": "An unbalanced tool at high RPM shows up as chatter and poor finish.",
-"published": "2026-12-08T16:00:10+00:00"
 },
 {
 "date": "2026-12-10",
@@ -613,17 +222,6 @@
 {
 "date": "2026-12-10",
 "type": "video",
-"tag": "Design",
-"id": "j82juvyyfxw",
-"title": "Paid for the whole cutting edge so I'm gonna use the whole cutting edge #cncmachine #carbide",
-"channel": "Fictiv",
-"short": true,
-"body": "Use the full flute length and spread wear across the whole carbide edge.",
-"published": "2026-12-04T07:45:24+00:00"
-},
-{
-"date": "2026-12-10",
-"type": "video",
 "tag": "Tech & AI",
 "id": "jsUBuQz76xc",
 "title": "The tiny metal strip that DOOMED Concorde",
@@ -631,28 +229,6 @@
 "short": true,
 "body": "One small strip of metal on a runway, and the end of Concorde.",
 "published": "2026-12-08T18:53:09+00:00"
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "pJP7CpHJIcc",
-"title": "What Can a CNC Machine This Big Cut?",
-"channel": "TITANS of CNC MACHINING",
-"short": false,
-"body": "A huge CNC machine and the kinds of parts it is built to cut.",
-"published": "2026-12-10T15:00:19+00:00"
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Lab",
-"id": "W0xK2jxiIx4",
-"title": "Metal 3D Printing Just Got 30x Cheaper",
-"channel": "Strange Parts",
-"short": false,
-"body": "The longer version: what a 30× cheaper metal printer can and can't do.",
-"published": "2026-12-08T17:01:23+00:00"
 },
 {
 "date": "2026-12-10",
@@ -687,7 +263,8 @@
 "tag": "Field",
 "title": "Chip equipment sales hit a record $48.8B in Q3",
 "body": "SEMI reports $48.84 billion in global semiconductor equipment sales for Q3 2026, up 21% on the quarter and 45% on the year. It is the third record quarter in a row. China is the largest market at $16.95 billion, and Europe grew fastest year on year (+153%, to $1.32 billion).",
-"url": "https://www.thelec.net/news/articleView.html?idxno=16333"
+"url": "https://www.thelec.net/news/articleView.html?idxno=16333",
+"key": "$48.8B"
 },
 {
 "date": "2026-12-10",
@@ -711,7 +288,8 @@
 "tag": "Field",
 "title": "Johns Hopkins prints 27 µm walls with a multi-channel nozzle",
 "body": "Researchers developed line-extrusion 3D printing (LE3DP), which pushes material through nozzles with 1 to 8 internal channels. It makes walls as thin as 27 µm and cuts roughness and waviness by up to 78%. The work appeared in Additive Manufacturing.",
-"url": "https://3dprintingindustry.com/news/johns-hopkins-develops-3d-printing-method-for-27-micron-walls-290187/"
+"url": "https://3dprintingindustry.com/news/johns-hopkins-develops-3d-printing-method-for-27-micron-walls-290187/",
+"key": "27 µm"
 },
 {
 "date": "2026-12-10",
@@ -719,7 +297,8 @@
 "tag": "Business",
 "title": "Rapidus shows a chiplet with eight HBM stacks",
 "body": "At SEMICON Japan 2026, Rapidus showed a chiplet prototype that combines two logic dies with eight HBM memory stacks. It is building packaging capability alongside its planned 2 nm foundry.",
-"url": "https://www.digitimes.com/news/a20261210VL232/rapidus-hbm-packaging-chips-production.html"
+"url": "https://www.digitimes.com/news/a20261210VL232/rapidus-hbm-packaging-chips-production.html",
+"key": "8 HBM stacks"
 },
 {
 "date": "2026-12-10",
@@ -736,57 +315,8 @@
 "title": "Intel names at least one external 14A foundry customer by 30 September 2027",
 "body": "Customers are evaluating the 0.9 PDK now, and evaluations take 6-9 months, so decisions land around mid-2027. Intel says defect density is falling faster than at any node since 22 nm and its CFO is confident of external wins. The risk is that Intel only names customers if they agree, so a win could stay unannounced.",
 "confidence": 55,
-"wrong_if": "By 30 September 2027 neither Intel nor a customer has publicly confirmed an external 14A design win or wafer agreement."
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "ouLranTxKo0",
-"title": "Chain telescopic sliders 1",
-"channel": "thang010146",
-"short": false,
-"published": "2026-12-10T00:40:20+00:00"
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Packaging",
-"id": "FAJcz4HGTSg",
-"title": "What Is a Qubit and How Does It Work? | Intel",
-"channel": "Intel",
-"short": true,
-"published": "2026-12-09T14:00:13+00:00"
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Packaging",
-"id": "oyZpfpCVHwo",
-"title": "Every Detail Matters | A Day in the Life of a TSMC Technician",
-"channel": "TSMC",
-"short": false,
-"published": "2026-12-09T06:30:05+00:00"
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "beYZfK1ePF8",
-"title": "Have you ever seen material removed like this?",
-"channel": "TITANS of CNC MACHINING",
-"short": false,
-"published": "2026-12-08T15:00:03+00:00"
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "wzvKcsE3PL0",
-"title": "Milltronics SL8 CNC Lathe Machining Cable Sheave",
-"channel": "Abom79",
-"short": true,
-"published": "2026-12-08T13:03:25+00:00"
+"wrong_if": "By 30 September 2027 neither Intel nor a customer has publicly confirmed an external 14A design win or wafer agreement.",
+"check_by": "30 September 2027"
 },
 {
 "date": "2026-12-10",
@@ -801,32 +331,12 @@
 {
 "date": "2026-12-10",
 "type": "video",
-"tag": "Design",
-"id": "XA3swptx9n4",
-"title": "Multi Vise Install on CNC Mill",
-"channel": "TITANS of CNC MACHINING",
-"short": true,
-"published": "2026-12-07T15:00:28+00:00"
-},
-{
-"date": "2026-12-10",
-"type": "video",
 "tag": "Packaging",
 "id": "fqZ9olqIEwM",
 "title": "Sodium Ion Batteries are Here. Now What?",
 "channel": "Asianometry",
 "short": false,
 "published": "2026-12-06T23:00:08+00:00"
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "xl1LegnxtqQ",
-"title": "Turning a Cable Sheave",
-"channel": "Abom79",
-"short": false,
-"published": "2026-12-05T20:00:08+00:00"
 },
 {
 "date": "2026-12-10",
@@ -882,16 +392,6 @@
 "date": "2026-12-10",
 "type": "video",
 "tag": "Design",
-"id": "geIc0XUuZ9Y",
-"title": "Industrial 6-axis robot #manufacturing #cncmachine",
-"channel": "Fictiv",
-"short": true,
-"published": "2026-12-02T03:33:25+00:00"
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
 "id": "AbNJtcEoqL8",
 "title": "Runaway Truck Ramps Are Weird",
 "channel": "Practical Engineering",
@@ -921,52 +421,12 @@
 {
 "date": "2026-12-10",
 "type": "video",
-"tag": "Design",
-"id": "BVEP5Onp71Q",
-"title": "External turning with cemented carbide grooving inserts #cncmachine #carbidecutting",
-"channel": "Fictiv",
-"short": true,
-"published": "2026-11-26T07:50:28+00:00"
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "vLPaRau2Cgs",
-"title": "Wave-like motion 1",
-"channel": "thang010146",
-"short": false,
-"published": "2026-11-25T01:54:02+00:00"
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "4xNqxrqcsE8",
-"title": "Wave-like motion 1a",
-"channel": "thang010146",
-"short": false,
-"published": "2026-11-25T01:47:13+00:00"
-},
-{
-"date": "2026-12-10",
-"type": "video",
 "tag": "Lab",
 "id": "45SdxNllwBE",
 "title": "The Assassin's Water Bottle is Really Cool",
 "channel": "Steve Mould",
 "short": true,
 "published": "2026-11-24T18:01:02+00:00"
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "TTMa15iFjM4",
-"title": "The Reality of an Inspector",
-"channel": "GD&T Basics - Engineer Essentials",
-"short": false,
-"published": "2026-11-23T19:15:59+00:00"
 },
 {
 "date": "2026-12-10",
@@ -1001,52 +461,12 @@
 {
 "date": "2026-12-10",
 "type": "video",
-"tag": "Design",
-"id": "u6BVRVCJXls",
-"title": "Machining a Bronze Bushing for Suction Nozzle Completion",
-"channel": "Abom79",
-"short": false,
-"published": "2026-11-21T20:00:06+00:00"
-},
-{
-"date": "2026-12-10",
-"type": "video",
 "tag": "Lab",
 "id": "XecID5GP2sA",
 "title": "Your Digital Thermometer Predicts Your Temperature 10 Minutes Ahead #Shorts",
 "channel": "Hinata & Kotaro's Lab",
 "short": true,
 "published": "2026-11-20T11:00:25+00:00"
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "AAGMgjL_meo",
-"title": "Smooth turning 🧈 #cncmachine #lathework",
-"channel": "Fictiv",
-"short": true,
-"published": "2026-11-20T01:39:16+00:00"
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "FzzqBmK4fVA",
-"title": "Hummingbird wing-flapping mechanism 1",
-"channel": "thang010146",
-"short": false,
-"published": "2026-11-20T01:21:24+00:00"
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "NSEdkOnPFac",
-"title": "Collapsible tent frame",
-"channel": "thang010146",
-"short": false,
-"published": "2026-11-20T01:16:51+00:00"
 },
 {
 "date": "2026-12-10",
@@ -1067,16 +487,6 @@
 "channel": "Branch Education",
 "short": true,
 "published": "2026-11-19T19:20:19+00:00"
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Packaging",
-"id": "BJg4H7LLBZE",
-"title": "What Is Quantum Computing and How Does It Work? | Intel",
-"channel": "Intel",
-"short": false,
-"published": "2026-11-19T11:00:16+00:00"
 },
 {
 "date": "2026-12-10",
@@ -1121,72 +531,12 @@
 {
 "date": "2026-12-10",
 "type": "video",
-"tag": "Lab",
-"id": "Y10q9EQp2NU",
-"title": "How the Chevy Bolt is Made",
-"channel": "Strange Parts",
-"short": false,
-"published": "2026-11-14T19:14:57+00:00"
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "DJCN-tjBceA",
-"title": "This Invention Changes Everything",
-"channel": "Inheritance Machining",
-"short": false,
-"published": "2026-11-13T15:00:21+00:00"
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "enNRvZ5BhjM",
-"title": "I Built An Automated High Speed Camera Robot",
-"channel": "Jeremy Fielding",
-"short": false,
-"published": "2026-11-13T00:25:54+00:00"
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "EIXPB1neUxg",
-"title": "GD&T Design Review: The Turbo Encabulator’s Ambifacient Lunar Waneshaft",
-"channel": "GD&T Basics - Engineer Essentials",
-"short": false,
-"published": "2026-11-11T16:43:35+00:00"
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Design",
-"id": "0Fd5q-gEyH0",
-"title": "Building Desktop Injection Moulding Machines with CNC Machining and Metal 3D Printing",
-"channel": "Protolabs",
-"short": false,
-"published": "2026-11-11T14:59:31+00:00"
-},
-{
-"date": "2026-12-10",
-"type": "video",
 "tag": "Design",
 "id": "n05Yu3UAI_o",
 "title": "My First Mistake as an Engineer",
 "channel": "Practical Engineering",
 "short": false,
 "published": "2026-11-10T14:00:20+00:00"
-},
-{
-"date": "2026-12-10",
-"type": "video",
-"tag": "Lab",
-"id": "8PnRlMXKPmo",
-"title": "How Does a Pink Paint Marker Improve Car Quality?",
-"channel": "Strange Parts",
-"short": true,
-"published": "2026-11-09T16:00:21+00:00"
 },
 {
 "date": "2026-12-10",
@@ -1241,16 +591,6 @@
 {
 "date": "2026-12-10",
 "type": "video",
-"tag": "Packaging",
-"id": "1DVAs2fKCmQ",
-"title": "TSMC Explains Semiconductor Chips in 3 Levels | TSMC × WIRED",
-"channel": "TSMC",
-"short": false,
-"published": "2026-11-04T11:00:20+00:00"
-},
-{
-"date": "2026-12-10",
-"type": "video",
 "tag": "Design",
 "id": "JsRiC6vGb1E",
 "title": "Windows Are Absurd",
@@ -1291,16 +631,6 @@
 {
 "date": "2026-12-10",
 "type": "video",
-"tag": "Design",
-"id": "vVP_SfayB3w",
-"title": "CNC Machining Facility Tour at Protolabs",
-"channel": "Protolabs",
-"short": false,
-"published": "2026-10-30T13:45:03+00:00"
-},
-{
-"date": "2026-12-10",
-"type": "video",
 "tag": "Lab",
 "id": "doZ5e4YVdEs",
 "title": "3D-printed, alcohol-powered, Einstein-Szilard absorption refrigerator",
@@ -1317,5 +647,461 @@
 "channel": "ASML",
 "short": true,
 "published": "2026-10-27T11:00:34+00:00"
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Talks",
+"id": "lF3RKmMJhHI",
+"title": "AI Labs Are Hiding Their Best Models to Build Better Ones",
+"channel": "Dwarkesh Patel",
+"short": true,
+"published": "2026-12-09T16:00:15+00:00"
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Science",
+"id": "2i-S2N7cENw",
+"title": "What produces most of the oxygen on Earth?",
+"channel": "Veritasium",
+"short": true,
+"published": "2026-12-09T14:38:37+00:00"
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Talks",
+"id": "kVrbqGu1NQM",
+"title": "How Ollama Stays Lean While Serving 10 Million Developers",
+"channel": "Y Combinator",
+"short": false,
+"published": "2026-12-08T23:00:12+00:00"
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Talks",
+"id": "vLfVxJVLNcI",
+"title": "Kanishka Narayan, MBA '21, U.K. Minister for AI",
+"channel": "Stanford Graduate School of Business",
+"short": false,
+"published": "2026-12-07T20:08:18+00:00"
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Talks",
+"id": "2EyvKdkSy0M",
+"title": "AI Labs Are Hiding How Powerful Their Models Really Are",
+"channel": "Dwarkesh Patel",
+"short": true,
+"published": "2026-12-07T19:52:08+00:00"
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Science",
+"id": "A_5xGnBny0k",
+"title": "Stealth is so much weirder than I thought...",
+"channel": "Veritasium",
+"short": false,
+"published": "2026-12-07T16:43:48+00:00"
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Talks",
+"id": "IK9YQrcP9K8",
+"title": "The First Bluetooth Connection to Space",
+"channel": "Y Combinator",
+"short": true,
+"published": "2026-12-07T18:56:55+00:00"
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Talks",
+"id": "JPt21ArQ8Ec",
+"title": "Robotics Hype vs. Reality | YC Paper Club",
+"channel": "Y Combinator",
+"short": false,
+"published": "2026-12-07T15:00:29+00:00"
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Science",
+"id": "_ak28Nr7JAU",
+"title": "Could You Have Two Hearts?",
+"channel": "Kurzgesagt – In a Nutshell",
+"short": true,
+"published": "2026-12-07T15:00:03+00:00"
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Talks",
+"id": "msX_xrSKo0Y",
+"title": "Pausing AI now probably won't help alignment - Ege Erdil",
+"channel": "Dwarkesh Patel",
+"short": true,
+"published": "2026-12-06T18:56:48+00:00"
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Science",
+"id": "Knvbgm6NhCk",
+"title": "You've Been Lied To About The Double-Slit Experiment",
+"channel": "The Science Asylum",
+"short": false,
+"published": "2026-12-06T16:57:48+00:00"
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Science",
+"id": "-q7P-lLUGg4",
+"title": "The One Thing That Is Faster Than Light",
+"channel": "Physics Girl",
+"short": true,
+"published": "2026-12-05T21:42:49+00:00"
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Talks",
+"id": "q89YH3uDUY8",
+"title": "The Programming Language That Verified the Riemann Proof - Adam Marblestone",
+"channel": "Dwarkesh Patel",
+"short": true,
+"published": "2026-12-05T21:30:30+00:00"
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Talks",
+"id": "mBu_db35RcI",
+"title": "The two ways we could lose control to AI - Ege Erdil",
+"channel": "Dwarkesh Patel",
+"short": true,
+"published": "2026-12-05T20:01:08+00:00"
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Science",
+"id": "Lz9FwIaCNIE",
+"title": "There Is a Secret World Beneath Your Feet!",
+"channel": "Kurzgesagt – In a Nutshell",
+"short": true,
+"published": "2026-12-05T15:00:14+00:00"
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Talks",
+"id": "FZcj_5EorEU",
+"title": "Building Rockets to Industrialize Space",
+"channel": "Y Combinator",
+"short": true,
+"published": "2026-12-04T23:50:36+00:00"
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Science",
+"id": "Cg6ROOBmBOk",
+"title": "This gemstone contains one of Earth's most dangerous minerals",
+"channel": "Veritasium",
+"short": true,
+"published": "2026-12-04T16:12:15+00:00"
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Science",
+"id": "_Jm620Z6wyo",
+"title": "This AI Company Has No Shame",
+"channel": "Kurzgesagt – In a Nutshell",
+"short": false,
+"published": "2026-12-03T15:00:01+00:00"
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Science",
+"id": "UBs88us0kyY",
+"title": "String Harmonics are WEIRD",
+"channel": "minutephysics",
+"short": false,
+"published": "2026-12-01T17:00:04+00:00"
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Science",
+"id": "or7HNFrK3Lg",
+"title": "Something Is Very Wrong Inside Neptune",
+"channel": "Kurzgesagt – In a Nutshell",
+"short": false,
+"published": "2026-12-01T15:11:25+00:00"
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Science",
+"id": "EAuscabJPAk",
+"title": "Why do astronauts on the International Space Station float?",
+"channel": "Veritasium",
+"short": true,
+"published": "2026-12-01T14:00:19+00:00"
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Science",
+"id": "jDa0PE8k-5o",
+"title": "The three fruits puzzle",
+"channel": "3Blue1Brown",
+"short": true,
+"published": "2026-11-30T21:30:49+00:00"
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Science",
+"id": "3ibo0pnwpr8",
+"title": "I Can Only See It When I Look AWAY",
+"channel": "Vsauce",
+"short": true,
+"published": "2026-11-27T19:23:58+00:00"
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Science",
+"id": "t81DrYDi3As",
+"title": "Can a roll of tape really make X-rays?",
+"channel": "Veritasium",
+"short": true,
+"published": "2026-11-26T15:20:14+00:00"
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Science",
+"id": "3X0UcSRQOY4",
+"title": "Something in Your Kitchen Could Save Millions of Lives!",
+"channel": "Kurzgesagt – In a Nutshell",
+"short": true,
+"published": "2026-11-26T15:00:16+00:00"
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Science",
+"id": "zqzk43bSdDI",
+"title": "We've been asking: “What if AI solved the Riemann Hypothesis?”",
+"channel": "3Blue1Brown",
+"short": false,
+"published": "2026-11-22T02:02:12+00:00"
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Science",
+"id": "qbsb9DpdZ6s",
+"title": "This algorithm changed how I think about compression | Compression is Intelligence, part 3",
+"channel": "3Blue1Brown",
+"short": false,
+"published": "2026-11-17T16:43:16+00:00"
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Science",
+"id": "0IZcjWtWmDA",
+"title": "Encoding the encyclopedia on a rod",
+"channel": "3Blue1Brown",
+"short": true,
+"published": "2026-11-17T16:43:03+00:00"
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Science",
+"id": "475VNPc333o",
+"title": "Physics Girl EXPLAINS - Coandă effect",
+"channel": "Physics Girl",
+"short": true,
+"published": "2026-11-15T19:44:54+00:00"
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Science",
+"id": "UnXbg0DJAvs",
+"title": "5 Ways You Misunderstand Quantum Physics",
+"channel": "The Science Asylum",
+"short": false,
+"published": "2026-11-15T15:33:35+00:00"
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Science",
+"id": "5qYRfCnIITk",
+"title": "We Used To Have No Idea How Sight Worked",
+"channel": "minutephysics",
+"short": false,
+"published": "2026-11-12T17:27:13+00:00"
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Science",
+"id": "Sc93pJH7Zu0",
+"title": "Photons Are Weirder Than You Think",
+"channel": "The Science Asylum",
+"short": false,
+"published": "2026-11-01T16:29:26+00:00"
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Science",
+"id": "QXXqSh5qAuA",
+"title": "What if We Can't Detect Dark Matter?",
+"channel": "minutephysics",
+"short": false,
+"published": "2026-10-29T18:52:56+00:00"
+},
+{
+"date": "2026-12-10",
+"type": "video",
+"tag": "Packaging",
+"id": "CIFWlxQrl88",
+"title": "Why the Soviet GitHub Failed",
+"channel": "Asianometry",
+"short": false,
+"published": "2026-11-22T23:00:22+00:00"
+},
+{
+"type": "prediction",
+"tag": "Business",
+"title": "Another Dutch deep-tech startup raises €20M+ before 31 March 2027",
+"body": "LatentWorlds' €28M seed in Delft and EUCLYD's chips show investors are putting big early cheques into Dutch hardware and physical AI. Brainport and Delft keep producing ASML- and TU-born founders.",
+"confidence": 65,
+"check_by": "31 March 2027",
+"wrong_if": "No Dutch hardware, chip or physical-AI startup announces a round of €20M or more by then.",
+"date": "2026-12-10"
+},
+{
+"type": "prediction",
+"tag": "World",
+"title": "The Dutch government names a foreign state behind the Rotterdam hydrogen fire before 1 July 2027",
+"body": "The cabinet says it is seriously considering sabotage, but public attribution to a state is rare and slow: it needs solid evidence and has diplomatic costs. The more likely outcome is an excavation accident or an open verdict.",
+"confidence": 20,
+"check_by": "1 July 2027",
+"wrong_if": "The government officially says a specific country was behind it.",
+"date": "2026-12-10"
+},
+{
+"type": "concept",
+"tag": "Learn",
+"title": "Bolted joints: it's the preload that holds",
+"rule": "Tighten a bolt to about 70-75% of its proof load. Torque ≈ 0.2 × preload × diameter.",
+"body": "A bolt works like a stiff spring: the preload clamps the parts so the joint doesn't slip or open. Most of the torque you apply is lost to friction (roughly 90%), so the same torque gives very different preload on dry, oiled or plated threads.",
+"example": "M6, class 8.8: proof stress 600 MPa × stress area 20.1 mm² = 12.1 kN. 75% of that is about 9 kN. Torque = 0.2 × 9,000 N × 0.006 m ≈ 11 N·m. Tables say about 10 N·m.",
+"check": "VDI 2230 (bolted joint calculation), ISO 898-1 (bolt property classes), your bolt supplier's torque table.",
+"date": "2026-12-10"
+},
+{
+"type": "quiz",
+"tag": "Learn",
+"title": "You oil a bolt's threads but keep the same tightening torque. What happens?",
+"body": "Tap an answer.",
+"options": [
+"Preload stays the same",
+"Preload goes up, and the bolt may yield",
+"Preload goes down"
+],
+"answer": 1,
+"explain": "Less friction means more of the torque turns into stretch. The torque factor drops from about 0.2 to about 0.15, so the same torque gives about 30% more preload.",
+"date": "2026-12-10"
+},
+{
+"type": "concept",
+"tag": "Learn",
+"title": "Surface roughness: what Ra to put on a drawing",
+"rule": "Ra 3.2 µm for normal milled faces, 1.6 for good fits and sealing faces, 0.8 or finer only for bearing seats and sliding parts.",
+"body": "Ra is the average height deviation of the surface profile. Every step finer usually needs an extra, slower operation (finish pass, grinding, lapping), so a tighter Ra than you need just costs money and lead time.",
+"example": "A bracket: Ra 3.2 everywhere. Its locating bore for an H7 pin: Ra 1.6. A shaft seat for a ball bearing: Ra 0.8.",
+"check": "ISO 21920 (surface texture on drawings, replaces ISO 1302), a machining handbook's Ra-per-process table.",
+"date": "2026-12-10"
+},
+{
+"type": "quiz",
+"tag": "Learn",
+"title": "Which Ra fits a normal milled face on a prototype bracket?",
+"body": "Tap an answer.",
+"options": [
+"Ra 0.2 µm",
+"Ra 3.2 µm",
+"Ra 25 µm"
+],
+"answer": 1,
+"explain": "3.2 is what a normal milling pass gives. 0.2 needs lapping or polishing; 25 is a rough saw cut.",
+"date": "2026-12-10"
+},
+{
+"type": "concept",
+"tag": "Learn",
+"title": "Measurement uncertainty: errors add up as a square root",
+"rule": "Independent errors add in quadrature: total = √(a² + b² + …). And use a gauge at least 10× better than the tolerance you check.",
+"body": "Random, independent error sources partly cancel, so you don't simply add them. One big error dominates: halving a small one barely helps. Correlated errors (the same thermal drift in two parts) do add linearly.",
+"example": "Caliper ±3 µm, temperature effect ±4 µm: total √(9 + 16) = ±5 µm, not ±7. To check a ±20 µm tolerance, your measurement should be about ±2 µm.",
+"check": "The GUM (JCGM 100:2008, free online), NIST Technical Note 1297.",
+"date": "2026-12-10"
+},
+{
+"type": "quiz",
+"tag": "Learn",
+"title": "Two independent errors: ±6 µm and ±8 µm. What is the total?",
+"body": "Tap an answer.",
+"options": [
+"±14 µm",
+"±10 µm",
+"±8 µm"
+],
+"answer": 1,
+"explain": "√(6² + 8²) = √100 = 10. Adding them straight (14) is the worst case, which assumes both errors always peak together.",
+"date": "2026-12-10"
+},
+{
+"type": "concept",
+"tag": "Learn",
+"title": "How far heat gets in a short pulse",
+"rule": "Heat spreads a distance of about √(α·t): the thermal diffusion length. 100× shorter pulse = 10× shallower heating.",
+"body": "α is the material's thermal diffusivity (m²/s). This is why short pulses can heat a thin surface layer hot while the bulk below stays cool, in laser processing, flash sintering and thermal printing.",
+"example": "Silicon, α ≈ 8.8·10⁻⁵ m²/s. A 10 µs pulse: √(8.8·10⁻⁵ × 10⁻⁵) ≈ 30 µm. A 1 ms pulse: ≈ 300 µm. Glass (α ≈ 5·10⁻⁷ m²/s) for 10 µs: only ≈ 2 µm.",
+"check": "Incropera, Fundamentals of Heat and Mass Transfer (transient conduction chapter); diffusivity values in material datasheets.",
+"date": "2026-12-10"
+},
+{
+"type": "quiz",
+"tag": "Learn",
+"title": "You make a heat pulse 100× shorter. How deep does the heat reach?",
+"body": "Tap an answer.",
+"options": [
+"100× less deep",
+"10× less deep",
+"Just as deep, but cooler"
+],
+"answer": 1,
+"explain": "Depth ∝ √t, and √100 = 10.",
+"date": "2026-12-10"
 }
 ]

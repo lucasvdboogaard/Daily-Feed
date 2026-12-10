@@ -51,6 +51,15 @@ a.src{color:var(--ink);font-weight:600;text-underline-offset:3px}
 .big{font:800 clamp(40px,12vw,64px)/1 Archivo,sans-serif;font-stretch:125%}
 button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 .empty{color:var(--dim)}
+/* Text cards: bigger reading type, scroll inside the card when long. */
+.card.news,.card.prediction,.card.concept,.card.quiz{justify-content:flex-start;overflow-y:auto;font-size:18px;padding-top:calc(env(safe-area-inset-top) + 92px)}
+.card.news>:first-child,.card.prediction>:first-child,.card.concept>:first-child,.card.quiz>:first-child{margin-top:auto}
+.card.news>:last-child,.card.prediction>:last-child,.card.concept>:last-child,.card.quiz>:last-child{margin-bottom:auto}
+.key{font:800 clamp(44px,13vw,72px)/1 Archivo,sans-serif;font-stretch:125%;color:var(--red);margin:4px 0 14px}
+.lbl{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--red);margin-bottom:2px}
+.rule{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 16px;font-weight:600;font-size:19px}
+.box{background:var(--panel);border-radius:8px;padding:12px 16px}
+.explain{display:none}.answered .explain{display:block}
 .card.vshort{padding:0;align-items:center}
 .stage{position:relative;height:100%;width:min(100%,calc(100dvh * 9 / 16));background:#000}
 .stage .media{position:absolute;inset:0;width:100%;height:100%;max-height:none;margin:0;aspect-ratio:auto;border-radius:0}
@@ -183,21 +192,28 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset
       s.append(el('div', 'big', `${n}%`), el('div', 'meta', 'How sure I am'));
       const m = el('div', 'meter'), i = el('i'); i.style.width = n + '%'; m.append(i); s.append(m);
     }
+    const block = (cls, label, text) => { const p = el('p', cls); p.append(el('span', 'lbl', label), text); return p; };
+    if (c.key) s.append(el('div', 'key', c.key));
+    if (c.rule) s.append(block('rule', 'Rule of thumb', c.rule));
     if (c.body) s.append(el('p', null, c.body));
+    if (c.example) s.append(block('box', 'Worked example', c.example));
     if (c.type === 'quiz' && Array.isArray(c.options)) {
       const verdict = el('p', 'verdict'); verdict.setAttribute('aria-live', 'polite');
       c.options.forEach((o, i) => {
         const b = el('button', 'opt', o); b.type = 'button';
         b.onclick = () => {
-          b.classList.add(i === c.answer ? 'right' : 'wrong');
+          b.classList.add(i === c.answer ? 'right' : 'wrong'); s.classList.add('answered');
           verdict.textContent = i === c.answer ? 'Correct.' : `Not quite: "${c.options[c.answer]}"`;
         };
         s.append(b);
       });
       s.append(verdict);
+      if (c.explain) s.append(block('box explain', 'Why', c.explain));
     }
-    if (c.why) s.append(el('p', 'why', c.why));
-    if (c.wrong_if) s.append(el('p', 'why', `I'm wrong if: ${c.wrong_if}`));
+    if (c.why) s.append(block('why', c.type === 'news' ? 'Why it matters' : 'Why it’s useful', c.why));
+    if (c.check) s.append(block('why', 'Where to check', c.check));
+    if (c.check_by) s.append(block('why', 'Check on', c.check_by));
+    if (c.wrong_if) s.append(block('why', 'I’m wrong if', c.wrong_if));
     if (c.type === 'prediction') s.append(el('p', 'meta', 'Claude’s forecast from today’s news, not a fact.'));
     if (c.url && /^https?:\/\//.test(c.url)) {
       const a = el('a', 'src', c.type === 'news' ? 'Read the source' : 'Source'); a.href = c.url; a.target = '_blank'; a.rel = 'noopener';
