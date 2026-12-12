@@ -1681,5 +1681,444 @@
 "confidence": 40,
 "check_by": "30 June 2027",
 "wrong_if": "By 30 June 2027 Nvidia has not announced a programme where it keeps ownership of AI systems delivered to any region."
+},
+{
+"date": "2026-12-12",
+"type": "video",
+"tag": "Science",
+"id": "LYhH65bZrD4",
+"title": "The hum is there. Why does the test say zero?",
+"channel": "Mechanical Stan",
+"short": true,
+"published": "2026-12-11T23:00:36+00:00",
+"body": "A signal you can hear, a test that reads zero: a lesson in what a measurement actually checks."
+},
+{
+"date": "2026-12-12",
+"type": "video",
+"tag": "Science",
+"id": "Egr-Qoqf1qY",
+"title": "61 Hz finds nothing: Fourier is a dot product",
+"channel": "Mechanical Stan",
+"short": true,
+"published": "2026-12-10T23:00:21+00:00",
+"body": "The Fourier transform in one idea: it's a dot product with a test wave."
+},
+{
+"date": "2026-12-12",
+"type": "video",
+"tag": "Science",
+"id": "FRxrnyYaNuc",
+"title": "16 ants on a circle",
+"channel": "3Blue1Brown",
+"short": true,
+"published": "2026-12-11T14:39:45+00:00"
+},
+{
+"date": "2026-12-12",
+"type": "video",
+"tag": "Talks",
+"id": "_3gYwLZ-9Ms",
+"title": "Building a Cargo Plane With No Pilot",
+"channel": "Y Combinator",
+"short": true,
+"published": "2026-12-11T17:16:51+00:00"
+},
+{
+"date": "2026-12-12",
+"type": "video",
+"tag": "Talks",
+"id": "zuZvZBu6YiA",
+"title": "Would it really be that bad if AI replaced us? - Ege Erdil",
+"channel": "Dwarkesh Patel",
+"short": true,
+"published": "2026-12-11T16:30:35+00:00"
+},
+{
+"date": "2026-12-12",
+"type": "video",
+"tag": "Talks",
+"id": "7O6r9JS04FI",
+"title": "Jensen Huang said in a 2024 interview with 60 Minutes that he wasn't easy to work for #shorts",
+"channel": "60 Minutes",
+"short": true
+},
+{
+"date": "2026-12-12",
+"type": "video",
+"tag": "Talks",
+"id": "ncEVnCAjzDA",
+"title": "Nvidia’s Jensen Huang: China Is 'Not Our Enemy,' US Chip Policy a 'Mistake'",
+"channel": "Bloomberg Originals",
+"short": true,
+"body": "Worth hearing his own case on export controls, given this week's hearing."
+},
+{
+"date": "2026-12-12",
+"type": "video",
+"tag": "Talks",
+"id": "C_VeD0TCGjA",
+"title": "AMD CEO Lisa Su on new AI chips",
+"channel": "CNBC Television",
+"short": true
+},
+{
+"date": "2026-12-12",
+"type": "video",
+"tag": "Talks",
+"id": "qm2qlBTXcWI",
+"title": "AMD CEO Lisa Su: We're in the \"early innings\" of unlocking AI",
+"channel": "Bloomberg Television",
+"short": true
+},
+{
+"date": "2026-12-12",
+"type": "video",
+"tag": "Talks",
+"id": "9VYevlOV8HY",
+"title": "AMD CEO: AI is “nowhere near its peak capability”",
+"channel": "Bloomberg Television",
+"short": true
+},
+{
+"date": "2026-12-12",
+"type": "video",
+"tag": "Tech & AI",
+"id": "nT5O8flkkyg",
+"title": "The Real Reason Anthropic's CEO Walked Away From Sam Altman",
+"channel": "Bloomberg Originals",
+"short": true
+},
+{
+"date": "2026-12-12",
+"type": "video",
+"tag": "Tech & AI",
+"id": "s9YvSH4dkxk",
+"title": "Sam Altman vs Dario Amodei",
+"channel": "The Information",
+"short": true
+},
+{
+"date": "2026-12-12",
+"type": "video",
+"tag": "Tech & AI",
+"id": "gWGJh4OiaUQ",
+"title": "The Most Important Company on Earth",
+"channel": "Newsthink",
+"short": true
+},
+{
+"date": "2026-12-12",
+"type": "video",
+"tag": "Science",
+"id": "BvoDuNZ9gLA",
+"title": "An Insect Under a 360° Drone Microscope!",
+"channel": "Steve Mould",
+"short": true
+},
+{
+"date": "2026-12-12",
+"type": "video",
+"tag": "Science",
+"id": "y-dSi-DMols",
+"title": "How Can it Be Both Simultaneously? #shorts",
+"channel": "Steve Mould",
+"short": true
+},
+{
+"date": "2026-12-12",
+"type": "video",
+"tag": "Science",
+"id": "IghLvzboN7c",
+"title": "I Was Wrong About Kettles! #shorts",
+"channel": "Steve Mould",
+"short": true
+},
+{
+"date": "2026-12-12",
+"type": "video",
+"tag": "Science",
+"id": "hvmIZAvt3jE",
+"title": "How to Cut a Sandwich Perfectly – With Science",
+"channel": "Kurzgesagt – In a Nutshell",
+"short": true
+},
+{
+"date": "2026-12-12",
+"type": "video",
+"tag": "Science",
+"id": "_z7DkeP5WNg",
+"title": "Our Brains Are Not Special. But Why Are We?",
+"channel": "Kurzgesagt – In a Nutshell",
+"short": true
+},
+{
+"date": "2026-12-12",
+"type": "video",
+"tag": "Science",
+"id": "UNunBadMlHQ",
+"title": "We Won’t Explore the Galaxy...",
+"channel": "Kurzgesagt – In a Nutshell",
+"short": true
+},
+{
+"date": "2026-12-12",
+"type": "video",
+"tag": "Design",
+"id": "3GUpquh6ctc",
+"title": "Name That Infrastructure (Ep. 16) #shorts",
+"channel": "Practical Engineering",
+"short": true
+},
+{
+"date": "2026-12-12",
+"type": "video",
+"tag": "Science",
+"id": "vDwLVl_A_Sk",
+"title": "How do AI Processors Work?",
+"channel": "Branch Education",
+"short": false,
+"published": "2026-12-11T13:21:12+00:00",
+"body": "Branch Education's 3D animation, applied to the chips this whole feed is about."
+},
+{
+"date": "2026-12-12",
+"type": "video",
+"tag": "Science",
+"id": "tDrGZPt4qIY",
+"title": "The Worst Possible Swing Technique",
+"channel": "Steve Mould",
+"short": false,
+"published": "2026-11-20T22:51:34+00:00"
+},
+{
+"date": "2026-12-12",
+"type": "news",
+"tag": "World",
+"title": "Explosions at a Serbian munitions factory injure about 700",
+"key": "~700 injured",
+"body": "A chain of blasts tore through an explosives factory in Baric, about 20-30 km from Belgrade, at around 03:30 on Saturday. Several people died, including a firefighter; the full death toll is not yet known. Nearby Obrenovac was told not to drink tap water. (Reported by AP, Al Jazeera and NOS.)",
+"url": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700"
+},
+{
+"date": "2026-12-12",
+"type": "news",
+"tag": "World",
+"title": "US Congress averts a shutdown hours before the deadline",
+"key": "82-14",
+"body": "The Senate passed a three-month stopgap 82-14, after the House approved it earlier in the week. Funding now runs to 19 March. Republicans wanted a broader bill including Iran-war costs; Democrats blocked it. (Reported by BBC, AP and NOS.)",
+"url": "https://nos.nl/artikel/2643450-congres-vs-weet-ternauwernood-sluiting-van-overheid-te-voorkomen"
+},
+{
+"date": "2026-12-12",
+"type": "news",
+"tag": "World",
+"title": "Trump announces three short holiday ceasefires in Ukraine",
+"key": "3,404 prisoners",
+"body": "Trump says Russia and Ukraine agreed to pauses on 24-26 December, 31 December-2 January and 6-8 January. A swap of 3,404 prisoners is due on 15 or 16 December. Whether the pauses will hold is unclear. (Reported by BBC, AP and NOS.)",
+"url": "https://nos.nl/artikel/2643434-trump-gevechtspauzes-afgesproken-rond-kerst-en-nieuwjaar-in-oekraine"
+},
+{
+"date": "2026-12-12",
+"type": "news",
+"tag": "World",
+"title": "Car bomb in Kyiv kills a Ukrainian brigadier general",
+"body": "A car blast in Kyiv killed a brigadier general and other officers; the BBC reports four dead. Russian voices called it an overdue response. On the same day, strikes on buses killed about 25 people, according to Reuters. (Reported by Reuters, AP and BBC.)",
+"url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko"
+},
+{
+"date": "2026-12-12",
+"type": "news",
+"tag": "World",
+"title": "Cabinet picks Terneuzen for the first two new Dutch nuclear plants",
+"key": "2 reactors",
+"body": "The cabinet chose the Paulinapolder near Terneuzen in Zeeland for two large new reactors. Eemshaven is dropped for now. Borssele stays the only running plant; the state already bought 70% of its shares.",
+"url": "https://www.dutchnews.nl/2026/12/cabinet-confirms-two-major-nuclear-plants-for-zeeland/"
+},
+{
+"date": "2026-12-12",
+"type": "news",
+"tag": "World",
+"title": "Substation fire leaves 3,000 Raalte homes without power for over a day",
+"key": "3,000 homes",
+"body": "A fire at a high-voltage substation cut power to about 22,000 addresses. A day later 3,000 households were still dark. Enexis says the temporary unit may stay for months; police see no sign it was deliberate. (Reported by NL Times and NOS.)",
+"url": "https://nltimes.nl/2026/12/12/3000-still-without-power-raalte-24-hours-substation-fire"
+},
+{
+"date": "2026-12-12",
+"type": "news",
+"tag": "World",
+"title": "600+ confidential files on Dutch flood defences found online",
+"key": "600+ files",
+"body": "A Pointer (KRO-NCRV) investigation found sensitive documents on the TenderNed procurement site, including files on the Afsluitdijk, the Eastern Scheldt barrier and the Amstel Aqueduct. Rijkswaterstaat and Noord-Holland had uploaded them. More than 600 have now been removed.",
+"url": "https://nltimes.nl/2026/12/12/600-confidential-documents-key-dutch-water-infrastructure-available-online"
+},
+{
+"date": "2026-12-12",
+"type": "news",
+"tag": "Field",
+"title": "Electroninks launches a particle-free gold ink for ceramics",
+"key": "8-11 µΩ·cm",
+"body": "RAD16-0002 is a metal-organic decomposition gold ink for spray coating alumina. Cured at 700°C it gives ~2 µm films at 8-11 µΩ·cm and passes ASTM D3359 adhesion at 5B; it also cures at 300°C.",
+"url": "https://3dprintingindustry.com/news/electroninks-launches-spray-coatable-gold-ink-for-aerospace-ceramics-290239/"
+},
+{
+"date": "2026-12-12",
+"type": "news",
+"tag": "Field",
+"title": "Kolon sells its chip-packaging materials business to IMM PE",
+"key": "₩220.8B",
+"body": "Kolon Industries will sell its electronic materials unit, which makes semiconductor packaging and display materials, to IMM Private Equity for 220.8 billion won. Closing is expected in the first half of 2027. Kolon keeps its mPPO resin for AI-server boards. (Covered by 2 independent sources.)",
+"url": "https://www.thelec.net/news/articleView.html?idxno=16373"
+},
+{
+"date": "2026-12-12",
+"type": "news",
+"tag": "Field",
+"title": "Rapidus teams up with Nvidia to cut time-to-market",
+"body": "Japan's 2 nm foundry Rapidus is working with Nvidia on a digital twin to shorten the time to bring chips to market. Its pitch is speed rather than TSMC-scale volume.",
+"url": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume"
+},
+{
+"date": "2026-12-12",
+"type": "news",
+"tag": "Field",
+"title": "China's AI-chip bottleneck is now manufacturing and packaging, not design",
+"body": "A research report cited by DIGITIMES says China's main barrier to AI-chip self-sufficiency is producing and packaging at volume. Design is no longer the limit. System-level tricks may narrow the gap.",
+"url": "https://www.digitimes.com/news/a20261211VL220/self-sufficiency-design-ai-chip-manufacturing-production.html"
+},
+{
+"date": "2026-12-12",
+"type": "news",
+"tag": "Field",
+"title": "Teradyne sues Dobot over cobot patents in Europe's new patent court",
+"key": "100,000+ arms",
+"body": "Teradyne Robotics (Universal Robots' parent) sued Shenzhen Dobot and Dobot Europe at the Unified Patent Court in Copenhagen, citing two European patents. Universal Robots has sold more than 100,000 cobot arms since 2005.",
+"url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/"
+},
+{
+"date": "2026-12-12",
+"type": "news",
+"tag": "Field",
+"title": "Metal Powder Works raises A$7.5M for eight more powder units",
+"key": "A$7.5M",
+"body": "The ASX-listed Pittsburgh firm will spend A$6.1M on eight NextGen units for its DirectPowder process, which makes metal AM powder directly from bar stock.",
+"url": "https://www.voxelmatters.com/metal-powder-works-raises-7-5-million-to-add-eight-nextgen-powder-units/"
+},
+{
+"date": "2026-12-12",
+"type": "news",
+"tag": "Field",
+"title": "GlobalFoundries finalises a $300M US award for photonics and packaging",
+"key": "$300M",
+"body": "GlobalFoundries and the US Commerce Department finalised a $300M R&D award for silicon photonics and advanced packaging, including 3D hybrid bonding.",
+"url": "https://www.globenewswire.com/news-release/2026/12/09/3418209/0/en/globalfoundries-and-u-s-department-of-commerce-finalize-300-million-r-d-award-to-advance-american-silicon-photonics-leadership.html"
+},
+{
+"date": "2026-12-12",
+"type": "news",
+"tag": "Business",
+"title": "IBM targets $30B a year in quantum revenue within a decade",
+"key": "$30B",
+"body": "At an investor event IBM projected nearly $5B in quantum book of business by 2030 and $30B in annual revenue potential within ten years. Its quantum foundry Anderon got $1B under the CHIPS Act, matched by $1B from IBM.",
+"url": "https://www.eenewseurope.com/en/ibm-targets-30-billion-quantum-revenue-within-a-decade/"
+},
+{
+"date": "2026-12-12",
+"type": "news",
+"tag": "Business",
+"title": "Is the US running out of electricians to build datacenters?",
+"key": "269 GW",
+"body": "SemiAnalysis projects about 510,000 craft workers needed on US datacenter sites by December 2028, including some 160,000 electricians. US critical IT capacity grows from 39 GW (end 2025) to 269 GW (2030) in its model.",
+"url": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to"
+},
+{
+"date": "2026-12-12",
+"type": "news",
+"tag": "Business",
+"title": "US to require export licenses for quantum-related technology",
+"body": "Reuters reports the US will require export licenses for quantum-related technology, citing fears that it could break encryption. Details of the rule were not available to check.",
+"url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNFp6WHRQUVpHU0Fxb3p5NmtnbWFIZzV4amUwZmVZWWxHa0g0dE51ZEhjT1gyamdwazNtT1Z1dmJTOWR1emxRa3FBczB2cU15bEFsaG43ZEltX2ZualU3Y2NZUTVjNmtmQlRyQ0ZVWmxYSTl0M2RUR01PMXpacXh6TDE0dDlUX2pQRkZLUzFJVEF4RWlfbHlqTlh1ME9FeTgyMUNXSm9BZFlQRGJzdWlrdG4tNFhQLTdSeXljWFYwbWE?oc=5"
+},
+{
+"date": "2026-12-12",
+"type": "news",
+"tag": "Business",
+"title": "Nvidia moves from selling chips to renting them",
+"body": "Reuters reports Nvidia is shifting part of its business from chip sales to rentals, taking on the risk of aging hardware. This follows its pledge to the House to 'retain ownership' of AI systems in some regions.",
+"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcjlSZmNGa2F2eG5iY2NNUVBiNkh4R0pCV3hFbDloVlRfeTU5VktnazBnZi1WRnVhLWNGV2k4UDRGaWgzcG45RlZJTjdoQlZqOFJLN0hZVS1GeVNIWU5peEY2bGJwaXgweGpua2cwOE1OdjNMeHNvQ2hOeWh0NTJMbDlibl9TbExIM1pYRGFGX3I4bUJWWGViekJHelZabDB2VGFyN0xleDB3b2h5?oc=5"
+},
+{
+"date": "2026-12-12",
+"type": "news",
+"tag": "Tech & AI",
+"title": "OpenAI releases GPT-6.3 Astra",
+"key": "3× limits",
+"body": "OpenAI says the model beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at a tenth of Fable's cost per task (self-reported). ChatGPT paid usage limits rise 3× versus GPT-6.2, and API speed 25%. (Covered by 3 independent sources.)",
+"url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+},
+{
+"date": "2026-12-12",
+"type": "news",
+"tag": "Tech & AI",
+"title": "Cryptographers ask AI labs for model access",
+"body": "An open letter from academic and industry cryptographers asks Anthropic and OpenAI to give the cryptography community access to frontier models under narrow safeguards. It responds to new restrictions on using models to probe cryptography.",
+"url": "https://cryptography-letter.ai/"
+},
+{
+"date": "2026-12-12",
+"type": "news",
+"tag": "Tech & AI",
+"title": "OpenAI sets up its first mainland China subsidiary",
+"body": "Reuters reports OpenAI has created its first subsidiary in mainland China, where its products have not been available. Its purpose was not stated in the headline report.",
+"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0JPblJjX09SX1NXRnVsdDNiY00xSTFUV0owdElWQWl0TzdMU3A0S0JsSEpET1ZlbFFGX2taQXlINGtTazdxRmZMTjJmY1FDa3c0M3BRVUJsWElCU2dVaG5aLVRyVnRSdW5OM1JWeUpPRTVFZFJaWnAxTEFDenE2cUZCbVF6RUZwcERHa2RueEhSU1ViR18wZkNB?oc=5"
+},
+{
+"date": "2026-12-12",
+"type": "news",
+"tag": "Tech & AI",
+"title": "Anthropic and OpenAI answer EU questions",
+"body": "A European Commission spokesperson said Anthropic and OpenAI have filed replies to the Commission's questions. The questions follow the EU's scrutiny of frontier AI under its rules.",
+"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVzBCYlhMNC1fUzFJYmdfS093cW5QWXhGLUpITEhXMkx2OUttUlQxLW9yd2lfUlhJN1pJeFFCMXZoME5sM21Ib3RHWTN1SFZfOF83T0d2UkNLNHpHMy1scFE1SlRyQTZuQmRzSnpyTzlLcVdfcmU0b3VuQV8zQjV3TTJCa0NKY2RiTGVZMV9sR0k0LU43NUVrSkw2MTZmNFZPTV9NejBfSTRaTU9TYjZnZkhMYkIyQWpmUk95aw?oc=5"
+},
+{
+"date": "2026-12-12",
+"type": "prediction",
+"tag": "Business",
+"title": "The US publishes a formal quantum export-license rule in the Federal Register by 31 March 2027",
+"body": "Reuters reports licences are coming for quantum-related tech. BIS usually follows such reports with an interim final rule within weeks to months, and the shutdown deal keeps agencies funded to 19 March.",
+"confidence": 70,
+"check_by": "31 March 2027",
+"wrong_if": "No new Federal Register rule adding license requirements for quantum items appears by 31 March 2027."
+},
+{
+"date": "2026-12-12",
+"type": "prediction",
+"tag": "World",
+"title": "The 24-26 December Ukraine ceasefire holds without a major strike on Kyiv",
+"body": "Both sides signalled support and a 3,404-prisoner swap is scheduled, but the Kyiv car bomb on the same day shows how fragile it is. Earlier short truces broke down quickly.",
+"confidence": 35,
+"check_by": "27 December 2026",
+"wrong_if": "A Russian missile or drone strike on Kyiv with casualties is reported between 24 and 26 December."
+},
+{
+"date": "2026-12-12",
+"type": "prediction",
+"tag": "Field",
+"title": "Kolon's sale of its electronic-materials unit to IMM PE closes by 30 June 2027",
+"body": "The board approved it on 10 December and closing is guided for H1 2027. Domestic Korean PE deals rarely face antitrust trouble.",
+"confidence": 80,
+"check_by": "30 June 2027",
+"wrong_if": "By 30 June 2027 the deal hasn't closed or is called off."
+},
+{
+"date": "2026-12-12",
+"type": "prediction",
+"tag": "World",
+"title": "The Netherlands picks a reactor vendor for Terneuzen before the end of 2027",
+"body": "The site is now fixed, but vendor choice (Westinghouse, EDF or KHNP were the earlier candidates) has slipped before. A new cabinet or cost fights could delay it again.",
+"confidence": 40,
+"check_by": "31 December 2027",
+"wrong_if": "No reactor supplier is formally chosen for the Terneuzen plants by 31 December 2027."
 }
 ]
