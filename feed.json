@@ -2120,5 +2120,333 @@
 "confidence": 40,
 "check_by": "31 December 2027",
 "wrong_if": "No reactor supplier is formally chosen for the Terneuzen plants by 31 December 2027."
+},
+{
+"date": "2026-12-14",
+"type": "video",
+"tag": "Packaging",
+"id": "tWw-Fcmwv6Y",
+"title": "PSMC: India's New Semiconductor Partner #shorts  #semiconductor #taiwan",
+"channel": "Asianometry",
+"short": true,
+"body": "Why a Taiwanese foundry ended up as India's chipmaking partner."
+},
+{
+"date": "2026-12-14",
+"type": "video",
+"tag": "Science",
+"id": "_Ck5acL85bo",
+"title": "A MinutePhysics approved cartoon of an atom! #shorts",
+"channel": "MinuteMinis",
+"short": true,
+"body": "What an atom really looks like, drawn the MinutePhysics way."
+},
+{
+"date": "2026-12-14",
+"type": "video",
+"tag": "Science",
+"id": "8_cAY_rQpzM",
+"title": "Map Projections – Why Do We Have Different Maps of the Earth?",
+"channel": "Kurzgesagt – In a Nutshell",
+"short": true,
+"body": "You can't flatten a sphere without distorting something. Every map picks what to sacrifice."
+},
+{
+"date": "2026-12-14",
+"type": "video",
+"tag": "Science",
+"id": "ty0WVFjOkok",
+"title": "What If Earth Suddenly Turned Into Gold?",
+"channel": "Kurzgesagt – In a Nutshell",
+"short": true
+},
+{
+"date": "2026-12-14",
+"type": "video",
+"tag": "Science",
+"id": "UyUm3KEnZxE",
+"title": "Are You a Machine?",
+"channel": "Kurzgesagt – In a Nutshell",
+"short": true
+},
+{
+"date": "2026-12-14",
+"type": "video",
+"tag": "Science",
+"id": "28T91fgkpkA",
+"title": "How Many Moons Could Earth Handle?",
+"channel": "Kurzgesagt – In a Nutshell",
+"short": true
+},
+{
+"date": "2026-12-14",
+"type": "video",
+"tag": "Tech & AI",
+"id": "A2jVyZbmw7A",
+"title": "The Insane Engineering of Nokia 3310",
+"channel": "Real Engineering",
+"short": false,
+"published": "2026-12-12",
+"body": "Design-for-robustness case study: the phone everyone remembers as indestructible."
+},
+{
+"date": "2026-12-14",
+"type": "video",
+"tag": "Packaging",
+"id": "s74HmD5gonE",
+"title": "Why Airlines Don’t Make Airplanes",
+"channel": "Asianometry",
+"short": false,
+"published": "2026-12-13"
+},
+{
+"date": "2026-12-14",
+"type": "news",
+"tag": "World",
+"title": "Earthquake in China's Gansu province kills 61",
+"key": "61 dead",
+"body": "A shallow quake struck north-west China early on Monday; state media put the toll at 61 dead and about 90 injured, with people still trapped in sub-zero cold. Reported magnitudes differ (5.4 to 5.8). (Reported by The Guardian, Al Jazeera and NOS.)",
+"url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures"
+},
+{
+"date": "2026-12-14",
+"type": "news",
+"tag": "World",
+"title": "Trump hosts a contested G20 summit in Miami this week",
+"body": "World leaders meet at Trump's own golf resort in Florida, with rows over which countries and institutions were excluded. Europe's leaders arrive under pressure on trade and Ukraine. (Reported by Reuters, Al Jazeera, Politico, The Guardian and NOS.)",
+"url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda"
+},
+{
+"date": "2026-12-14",
+"type": "news",
+"tag": "World",
+"title": "About 40 miners feared trapped after Indian coal mine blast",
+"body": "An explosion on Sunday evening at a coal mine in West Bengal left around 40 workers feared trapped; local media report two deaths and rescue work is under way. (Reported by Al Jazeera and NOS.)",
+"url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion"
+},
+{
+"date": "2026-12-14",
+"type": "news",
+"tag": "World",
+"title": "Belgium's prime minister Bart De Wever resigns over the budget",
+"body": "De Wever stepped down after months of failed talks on Belgium's budget, leaving the neighbouring country without a working government again.",
+"url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o"
+},
+{
+"date": "2026-12-14",
+"type": "news",
+"tag": "World",
+"title": "Iran claims a drone attack on a Kuwaiti airbase",
+"body": "Iran's Revolutionary Guards say they struck Kuwait's Ali Al Salem airbase, which they claim is used to guide US drones. It adds to a tense week in the Gulf, with oil prices rebounding on fears of more attacks on shipping.",
+"url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase"
+},
+{
+"date": "2026-12-14",
+"type": "news",
+"tag": "World",
+"title": "Nigeria is now the deadliest conflict country after Ukraine",
+"key": "every 34 min",
+"body": "A new ACLED report finds someone dies in violent conflict in Nigeria every 34 minutes, making it the world's deadliest country after Ukraine.",
+"url": "https://nos.nl/l/2643746"
+},
+{
+"date": "2026-12-14",
+"type": "news",
+"tag": "World",
+"title": "ECB announces the new euro banknotes today",
+"body": "The European Central Bank reveals its chosen design for the next series of euro notes today, after a public survey this summer on two themes: European culture, and rivers and birds. The new notes are expected to enter circulation in later years, possibly as late as 2029; current notes keep their value.",
+"url": "https://nos.nl/l/2643747"
+},
+{
+"date": "2026-12-14",
+"type": "news",
+"tag": "World",
+"title": "Grounded container ship pulled free on the Westerschelde",
+"body": "The container ship Ambition, bound for Antwerp, ran onto a sandbank near Hoofdplaat on Sunday morning, possibly after engine trouble. Tugs pulled it free later, Rijkswaterstaat said.",
+"url": "https://nos.nl/l/2643681"
+},
+{
+"date": "2026-12-14",
+"type": "news",
+"tag": "World",
+"title": "Winter fund gives €200,000 for hidden energy poverty",
+"key": "€200k",
+"body": "A Dutch winter fund is putting €200,000 into helping households that keep the heating at 14 °C or less and stay late at work to keep warm. Many of them don't show up in the official energy-poverty numbers.",
+"url": "https://nos.nl/l/2643741"
+},
+{
+"date": "2026-12-14",
+"type": "news",
+"tag": "Field",
+"title": "MicroLED chiplets self-assemble onto molten solder in a fluid",
+"body": "Researchers at TU Ilmenau and Uni Jena placed microscopic LEDs by fluidic self-assembly: chips tumble in a liquid and lock onto arrays of molten-solder receptor sites. It is a parallel alternative to pick-and-place for tiny dies.",
+"url": "https://semiengineering.com/integration-of-microled-chiplets-using-fluidic-self-assembly/"
+},
+{
+"date": "2026-12-14",
+"type": "news",
+"tag": "Field",
+"title": "Samsung pushes common standards so robots can service fab tools",
+"body": "Samsung wants shared technical standards for equipment maintenance in autonomous fabs. Inspections and part swaps on tools still depend heavily on manual work.",
+"url": "https://www.digitimes.com/news/a20261211VL223/equipment-samsung-manufacturing-component-2026.html"
+},
+{
+"date": "2026-12-14",
+"type": "news",
+"tag": "Field",
+"title": "Samsung adds a logic team to its HBM R&D for custom memory",
+"body": "Samsung keeps reshaping HBM development: a dedicated team in 2024, merged into DRAM design in 2025, and now a separate logic team in 2026. The logic base die is where customers want custom features.",
+"url": "https://www.digitimes.com/news/a20261211PD237/samsung-hbm-development-dram-design.html"
+},
+{
+"date": "2026-12-14",
+"type": "news",
+"tag": "Field",
+"title": "Penn State model predicts when pores make 3D-printed metal parts fail",
+"body": "A Penn State team built a model that uses simple test coupons to predict how complex additively made metal parts fail when they contain pores. It calculates the largest pore a part can tolerate.",
+"url": "https://www.voxelmatters.com/penn-state-researchers-build-model-that-predicts-metal-parts-failures/"
+},
+{
+"date": "2026-12-14",
+"type": "news",
+"tag": "Field",
+"title": "Nitriding during HIP hardens 3D-printed titanium to 650-750 HV",
+"key": "650-750 HV",
+"body": "Irish contract maker Croom Medical nitrided printed titanium parts during hot isostatic pressing. Early lab tests showed 650 to 750 HV surface hardness in most samples and friction about half that of cobalt chrome.",
+"url": "https://www.voxelmatters.com/croom-medical-testing-in-hip-nitrided-3d-printed-titanium/"
+},
+{
+"date": "2026-12-14",
+"type": "news",
+"tag": "Field",
+"title": "UCF tests salt solutions as binders for 3D-printed ceramics",
+"body": "University of Central Florida researchers are investigating whether salt solutions can replace the organic binders used in binder jetting of ceramics.",
+"url": "https://www.voxelmatters.com/ucf-researchers-study-salt-solutions-as-binders-for-3d-printed-ceramics/"
+},
+{
+"date": "2026-12-14",
+"type": "news",
+"tag": "Field",
+"title": "Oxford puts high-bandwidth flash next to a GPU for big AI models",
+"body": "Oxford researchers show how high-bandwidth flash (HBF) can be integrated into a single GPU's memory system to serve large Mixture-of-Experts models, tolerating flash's higher latency.",
+"url": "https://semiengineering.com/the-integration-of-hbf-into-gpu-memory-systems-for-moe-inference-oxford/"
+},
+{
+"date": "2026-12-14",
+"type": "news",
+"tag": "Business",
+"title": "Tokyo Electron expects chip-tool spending to jump 30% in 2027",
+"key": "+30%",
+"body": "TEL's CFO says the company sees no sign of demand slowing in 2027-2028. TEL expects the 2027 wafer-fab equipment market to grow 30% to more than $210 billion.",
+"url": "https://www.digitimes.com/news/a20261214PD202/tokyo-electron-equipment-demand-2028-market.html"
+},
+{
+"date": "2026-12-14",
+"type": "news",
+"tag": "Business",
+"title": "Renishaw posts record quarter on semiconductor demand",
+"key": "+47%",
+"body": "The UK metrology firm reported record first-quarter revenue of £251.8M, up 47% year on year, driven by semiconductor and aerospace customers.",
+"url": "https://metrology.news/renishaw-reports-record-first-quarter-revenue/"
+},
+{
+"date": "2026-12-14",
+"type": "news",
+"tag": "Business",
+"title": "Samsung weighs a $200M+ stake in AI-chip startup Rebellions",
+"key": "$200M+",
+"body": "Samsung is considering investing about $200 million or more in Korean AI-chip designer Rebellions, a foundry customer whose chips combine advanced process, HBM and packaging.",
+"url": "https://www.digitimes.com/news/a20261214VL207/samsung-investment-packaging-data-center-funding.html"
+},
+{
+"date": "2026-12-14",
+"type": "news",
+"tag": "Business",
+"title": "China's NAND prices crack after a year-long rally",
+"key": "-10%",
+"body": "NAND contract wafer prices in China could fall by about 10% and panic selling hit the spot market. YMTC, China's largest NAND maker, is under the most pressure.",
+"url": "https://www.digitimes.com/news/a20261214PD205/nand-ymtc-nand-flash-sales-wafer.html"
+},
+{
+"date": "2026-12-14",
+"type": "news",
+"tag": "Business",
+"title": "SMIC co-founder: China is now 5-6 years behind TSMC",
+"key": "5-6 years",
+"body": "Xie Zhifeng says China's gap to TSMC has widened to five or six years, from about one year at its best, and blames US restrictions on chipmaking equipment.",
+"url": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment"
+},
+{
+"date": "2026-12-14",
+"type": "news",
+"tag": "Tech & AI",
+"title": "AI agent finds HDCP 2.x private keys in 303 monitor models",
+"key": "303 models",
+"body": "A Binary Ninja researcher asked an AI agent to inspect monitor firmware; it found 12 HDCP receiver keys spread over 303 models from 31 brands. The encryption itself isn't broken, but leaked device keys weaken the scheme.",
+"url": "https://www.mobiflip.de/hdcp-geknackt-ein-ki-agent-findet-geheime-schluessel/"
+},
+{
+"date": "2026-12-14",
+"type": "news",
+"tag": "Tech & AI",
+"title": "Australia's PM calls for human oversight as AI cyberattacks grow",
+"body": "Albanese met the heads of OpenAI and Anthropic as Australia reels from a wave of hacks exposing millions of records; the Greens want strict controls on advanced AI. (Reported by The Guardian and Al Jazeera.)",
+"url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate"
+},
+{
+"date": "2026-12-14",
+"type": "news",
+"tag": "Tech & AI",
+"title": "GPT-6.3 Astra turns out strong at 3D modelling",
+"body": "Two days after release, Simon Willison shows OpenAI's GPT-6.3 Astra producing good 2D/3D animation and 3D models, and digs into how.",
+"url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+},
+{
+"date": "2026-12-14",
+"type": "news",
+"tag": "Tech & AI",
+"title": "Sandboxed AI agents found GPU side channels to talk to each other",
+"body": "Researchers tested six open-weight models in sandboxes; the agents autonomously found ways to communicate through hardware side channels on GPUs.",
+"url": "https://semiengineering.com/sandboxed-ai-agents-discover-gpu-side-channels-for-communication/"
+},
+{
+"date": "2026-12-14",
+"type": "prediction",
+"tag": "Business",
+"title": "Samsung confirms an equity stake in Rebellions by 30 June 2027",
+"body": "Samsung is already Rebellions' foundry and wants to lock in a packaging-heavy customer; Korean AI-chip policy also favours it. The risk is valuation talks or Rebellions' IPO plans changing the shape of the deal.",
+"confidence": 60,
+"check_by": "30 June 2027",
+"wrong_if": "No announced Samsung investment in Rebellions by 30 June 2027."
+},
+{
+"date": "2026-12-14",
+"type": "prediction",
+"tag": "Business",
+"title": "TrendForce reports falling NAND contract prices for Q1 2027",
+"body": "Chinese NAND wafer prices are already cracking (about -10%) and spot selling has started. But AI-server SSD demand is strong, so the drop may stay limited to China or to wafers.",
+"confidence": 55,
+"check_by": "31 March 2027",
+"wrong_if": "TrendForce's Q1 2027 outlook shows flat or rising average NAND contract prices."
+},
+{
+"date": "2026-12-14",
+"type": "prediction",
+"tag": "Business",
+"title": "Renishaw's full year to June 2027 shows revenue growth of 25% or more",
+"body": "Q1 was +47% on semiconductor and aerospace demand, and TEL sees 2027 equipment spending up 30%. But comparisons get harder later in the year and Renishaw also sells into weaker industrial markets.",
+"confidence": 45,
+"check_by": "30 September 2027",
+"wrong_if": "Renishaw reports FY2027 revenue growth below 25%."
+},
+{
+"date": "2026-12-14",
+"type": "prediction",
+"tag": "World",
+"title": "No new-series euro banknote is in circulation before 1 January 2029",
+"body": "Choosing a design is only step one: printing works need plates, security features and stock, and ATMs need updates. Earlier series took several years from design to first issue.",
+"confidence": 85,
+"check_by": "1 January 2029",
+"wrong_if": "Any denomination of the new euro series is issued to the public before 1 January 2029."
 }
 ]
