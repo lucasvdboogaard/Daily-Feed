@@ -2448,5 +2448,439 @@
 "confidence": 85,
 "check_by": "1 January 2029",
 "wrong_if": "Any denomination of the new euro series is issued to the public before 1 January 2029."
+},
+{
+"date": "2026-12-15",
+"type": "prediction",
+"tag": "Field",
+"title": "Samsung announces volume production of a co-packaged optics engine by 31 December 2027",
+"body": "Samsung showed a 4 nm thermocompression-bonded CPO engine at IEDM and has a public roadmap: product in 2027, hybrid bonding in 2028. TSMC's COUPE is already in production, so Samsung is under pressure to ship, but foundry roadmaps often slip.",
+"confidence": 55,
+"check_by": "31 December 2027",
+"wrong_if": "No Samsung announcement of mass or volume production of a CPO optical engine by 31 December 2027."
+},
+{
+"date": "2026-12-15",
+"type": "prediction",
+"tag": "Field",
+"title": "Intel holds the official opening of its Penang PG18 packaging plant by 31 January 2027",
+"body": "The plant already runs and TrendForce reports a January opening. The risk is only a date slip.",
+"confidence": 80,
+"check_by": "31 January 2027",
+"wrong_if": "No official opening event for PG18 reported by 31 January 2027."
+},
+{
+"date": "2026-12-15",
+"type": "prediction",
+"tag": "World",
+"title": "A new UN Secretary-General is appointed by the General Assembly before 31 January 2027",
+"body": "Guterres leaves at the end of December and no successor is chosen. The Security Council has to agree first, and with US-China-Russia tensions that can drag on.",
+"confidence": 35,
+"check_by": "31 January 2027",
+"wrong_if": "The General Assembly appoints a new Secretary-General on or before 31 January 2027."
+},
+{
+"date": "2026-12-15",
+"type": "prediction",
+"tag": "Business",
+"title": "USTR publishes the text or a detailed fact sheet of the US-India trade deal by 31 March 2027",
+"body": "The deal was signed at the G20, but details are thin. The 2025 Vietnam framework got a USTR fact sheet within weeks, so a similar document for India is likely.",
+"confidence": 65,
+"check_by": "31 March 2027",
+"wrong_if": "No USTR text or fact sheet on the US-India agreement by 31 March 2027."
+},
+{
+"date": "2026-12-15",
+"type": "video",
+"tag": "Design",
+"id": "JhS-2kHnIgs",
+"title": "The Faster-Than-Light Copier",
+"channel": "Mechanical Stan",
+"short": true,
+"published": "2026-12-15T01:00:13+00:00",
+"body": "Why a perfect quantum copier would break the speed of light."
+},
+{
+"date": "2026-12-15",
+"type": "video",
+"tag": "Design",
+"id": "hXFQ0ov9KCo",
+"title": "Move the hum 0.4 Hz and the spectrum smears",
+"channel": "Mechanical Stan",
+"short": true,
+"published": "2026-12-14T23:00:08+00:00",
+"body": "A tiny frequency shift that wrecks an FFT: useful the next time you analyse rig vibrations."
+},
+{
+"date": "2026-12-15",
+"type": "video",
+"tag": "Design",
+"id": "ODf3s5V5fN0",
+"title": "Can We Copy a Quantum State?",
+"channel": "Mechanical Stan",
+"short": true,
+"published": "2026-12-14T16:00:05+00:00",
+"body": "The no-cloning theorem in under a minute."
+},
+{
+"date": "2026-12-15",
+"type": "video",
+"tag": "Talks",
+"id": "-8I-Vfmd66Q",
+"title": "What will AI actually look like next year?",
+"channel": "Dwarkesh Patel",
+"short": true,
+"published": "2026-12-14T18:18:44+00:00",
+"body": "Dwarkesh's short take on where AI is heading in 2027."
+},
+{
+"date": "2026-12-15",
+"type": "video",
+"tag": "Talks",
+"id": "HcaejOboGlk",
+"title": "AI labs shouldn’t get to keep the best AI for themselves",
+"channel": "Dwarkesh Patel",
+"short": true,
+"published": "2026-12-12T20:00:22+00:00",
+"body": "Should frontier labs be allowed to keep their best models internal?"
+},
+{
+"date": "2026-12-15",
+"type": "video",
+"tag": "Tech & AI",
+"id": "9v3cD8wzax8",
+"title": "How emoji stickers helped Taiwan make semiconductors",
+"channel": "CONNECTED on TaiwanPlus",
+"short": true,
+"body": "A small piece of TSMC history: sticker labels on fab machines."
+},
+{
+"date": "2026-12-15",
+"type": "video",
+"tag": "Talks",
+"id": "1iTAVjzVt0U",
+"title": "AMD CEO Lisa Su: AI utility is increasing at a faster pace than we anticipated six months ago",
+"channel": "CNBC Television",
+"short": true,
+"body": "Lisa Su on AI demand moving faster than AMD expected."
+},
+{
+"date": "2026-12-15",
+"type": "video",
+"tag": "Talks",
+"id": "JAb_1g2j59o",
+"title": "'Isaac Asimov was right' - Demis Hassabis #ai #history #technology #science",
+"channel": "The Royal Society",
+"short": true,
+"body": "Hassabis on the alignment problem, at the Royal Society."
+},
+{
+"date": "2026-12-15",
+"type": "video",
+"tag": "Talks",
+"id": "h1lTDLpajhM",
+"title": "Is AI the 'ultimate tool' for science | Demis Hassabis #ai #gemini #google #science",
+"channel": "The Royal Society",
+"short": true,
+"body": "Can AI be the ultimate tool for science? Hassabis makes the case."
+},
+{
+"date": "2026-12-15",
+"type": "video",
+"tag": "Talks",
+"id": "3jXfnwtbk_Y",
+"title": "Drug discovery from 10 years to days | Demis Hassabis, Google DeepMind",
+"channel": "Sequoia Capital",
+"short": true,
+"body": "From AlphaFold to drug discovery in days, not years."
+},
+{
+"date": "2026-12-15",
+"type": "video",
+"tag": "Talks",
+"id": "D_rH_eS3UzE",
+"title": "\"Step 1: Solve intelligence. Step 2: Everything else.\" | Demis Hassabis of Google DeepMind",
+"channel": "Sequoia Capital",
+"short": true,
+"body": "DeepMind's mission in two lines."
+},
+{
+"date": "2026-12-15",
+"type": "video",
+"tag": "Talks",
+"id": "Em91EJdvoRA",
+"title": "Is information more fundamental than energy or matter? Demis Hassabis, Google DeepMind",
+"channel": "Sequoia Capital",
+"short": true,
+"body": "Hassabis's bet that information is the most basic quantity in physics."
+},
+{
+"date": "2026-12-15",
+"type": "video",
+"tag": "Talks",
+"id": "5vup7NsLsGA",
+"title": "Why Demis Hassabis Sold DeepMind to Google",
+"channel": "WSJ. Style",
+"short": true,
+"body": "The founder explains the biggest decision in DeepMind's history."
+},
+{
+"date": "2026-12-15",
+"type": "video",
+"tag": "Talks",
+"id": "yPLrbFQyaxo",
+"title": "ASML CEO Christophe Fouquet on export controls and China",
+"channel": "Semafor",
+"short": true,
+"body": "ASML's CEO on export controls and the generation gap with China."
+},
+{
+"date": "2026-12-15",
+"type": "video",
+"tag": "Talks",
+"id": "lleTbORs32U",
+"title": "ASML CEO Christophe Fouquet on why Moore's law is dead",
+"channel": "Semafor",
+"short": true,
+"body": "The man who sells EUV machines on what's left of Moore's law."
+},
+{
+"date": "2026-12-15",
+"type": "video",
+"tag": "Talks",
+"id": "hm0n2aa0xG8",
+"title": "#ASML CEO explians the next evolution of #AI #chips",
+"channel": "Bloomberg Tech",
+"short": true,
+"body": "Fouquet on where AI chips go next."
+},
+{
+"date": "2026-12-15",
+"type": "video",
+"tag": "Talks",
+"id": "W-HjR4zdeY0",
+"title": "#ASML CEO: #China won't accept being cut off from #AI #chips",
+"channel": "Bloomberg Television",
+"short": true,
+"body": "Why ASML thinks China won't accept being cut off from AI chips."
+},
+{
+"date": "2026-12-15",
+"type": "video",
+"tag": "Design",
+"id": "S9UMXvp5F7k",
+"title": "Why You Can’t Copy a Quantum State | The No-Cloning Theorem",
+"channel": "Mechanical Stan",
+"short": false,
+"published": "2026-12-14T04:15:23+00:00",
+"body": "The full version of today's quantum Shorts, if one minute wasn't enough."
+},
+{
+"date": "2026-12-15",
+"type": "news",
+"tag": "World",
+"title": "US signs trade deals with Vietnam and India at the Miami G20",
+"body": "Trump signed trade agreements with Vietnam and India at the G20 summit at his Doral resort in Miami. He says they lower tariffs on US exports and help US agriculture, defence and aerospace. Few details of the texts are public yet.",
+"url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o"
+},
+{
+"date": "2026-12-15",
+"type": "news",
+"tag": "World",
+"title": "The ECB reveals the first big redesign of the euro banknotes",
+"key": "10M votes",
+"body": "The new notes feature birds and rivers, plus European buildings. The ECB says they could be in circulation in the early 2030s; the shortlist drew about 10 million public votes. (Reported by BBC and NL Times.)",
+"url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o"
+},
+{
+"date": "2026-12-15",
+"type": "news",
+"tag": "World",
+"title": "Russia confirms the Christmas and New Year ceasefires in Ukraine",
+"key": "6 days",
+"body": "Moscow confirmed holiday ceasefires agreed with Washington. If the December and January pauses are all observed, Ukraine gets six days of respite in total. Past truces have often been broken.",
+"url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o"
+},
+{
+"date": "2026-12-15",
+"type": "news",
+"tag": "World",
+"title": "Israel's new cabinet approves an inquiry into the 7 October attack",
+"body": "The cabinet of new prime minister Eisenkot approved an inquiry into the failures that made the 2023 Hamas-led attack possible. It is the first time Israel will formally investigate the authorities' role.",
+"url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o"
+},
+{
+"date": "2026-12-15",
+"type": "news",
+"tag": "World",
+"title": "Guterres says farewell to the UN with no successor chosen",
+"body": "Secretary-General António Guterres used his farewell to lament deepening conflict and division. He leaves at the end of this month, and there is still no successor.",
+"url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo"
+},
+{
+"date": "2026-12-15",
+"type": "news",
+"tag": "World",
+"title": "At least 13 killed in an armed attack in Colombia",
+"key": "13 dead",
+"body": "Colombia's president said at least 13 people were killed in a shooting. No group has claimed it; it is the latest in a wave of separate attacks across the country.",
+"url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do"
+},
+{
+"date": "2026-12-15",
+"type": "news",
+"tag": "World",
+"title": "Suspected sabotage on the new Coevorden-Bad Bentheim train line",
+"key": "3 sites",
+"body": "German police are investigating after technical equipment was removed at three places on the German side of the new cross-border line between Thursday and Saturday. Damaged radio systems caused long delays; the operator's director called sabotage \"highly likely\".",
+"url": "https://www.dutchnews.nl/2026/12/new-dutch-german-train-line-hit-by-suspected-sabotage/"
+},
+{
+"date": "2026-12-15",
+"type": "news",
+"tag": "World",
+"title": "Cyberattacks hit Tilburg council and epilepsy clinic SEIN",
+"key": "13,000 patients",
+"body": "Tilburg cancelled all in-person appointments for at least two days after a cyberattack; there are no signs yet that citizens' data was stolen. At SEIN, which treats over 13,000 patients a year, hackers took medication lists, diagnoses and admission dates.",
+"url": "https://www.dutchnews.nl/2026/12/medical-data-stolen-in-cyberattack-on-epilepsy-clinic-sein/"
+},
+{
+"date": "2026-12-15",
+"type": "news",
+"tag": "World",
+"title": "GoVolta starts a €19 Amsterdam-Paris train",
+"key": "€19",
+"body": "Dutch operator GoVolta launched a direct Amsterdam-Paris service on Monday. It is cheaper than Eurostar but slower, with more stops along the route.",
+"url": "https://nltimes.nl/2026/12/14/govolta-launches-eur19-amsterdam-paris-train-cheaper-longer-trips-eurostar"
+},
+{
+"date": "2026-12-15",
+"type": "news",
+"tag": "Field",
+"title": "IEDM: Intel shows germanium nanoribbon PMOS with 0.64 nm EOT",
+"key": "0.64 nm",
+"body": "Intel's paper 33.1 reports Ge nanoribbon p-type transistors with an effective hole mobility of about 230 cm²/Vs, roughly 3x a silicon reference, at an equivalent oxide thickness of 0.64 nm versus 1.00 nm for silicon. NBTI degradation was about 40% lower.",
+"url": "https://www.blog.baldengineering.com/2026/12/iedm-2026-intel-demonstrates-germanium.html"
+},
+{
+"date": "2026-12-15",
+"type": "news",
+"tag": "Field",
+"title": "IEDM: imec, TSMC and ASML test 2D WSe₂ transistors on 300 mm",
+"key": "300 mm",
+"body": "imec's paper 41.2 is the first study of bias-temperature instability in monolayer WSe₂ p-FETs made on 300 mm wafers, patterned with EUV at a 50 nm contacted gate pitch. Channel lengths in the programme go down to 28 nm.",
+"url": "https://www.blog.baldengineering.com/2026/12/iedm-2026-imec-advances-300-mm.html"
+},
+{
+"date": "2026-12-15",
+"type": "news",
+"tag": "Field",
+"title": "Samsung presents a 4 nm co-packaged optics engine at IEDM",
+"key": "3.85 pJ/bit",
+"body": "Samsung thermocompression-bonded a 300 mm silicon-photonics chip to a 4 nm FinFET electronic chip. Reports give 224 Gb/s total bandwidth at 3.85 pJ/bit. Samsung plans a TC-bonded product in 2027 and a move to hybrid copper bonding in 2028.",
+"url": "https://www.sammobile.com/news/samsung-develops-4nm-optical-engine-ai-data-centers-faster-efficient"
+},
+{
+"date": "2026-12-15",
+"type": "news",
+"tag": "Field",
+"title": "GaN radio transistor claims a 59.8 W/mm record at 10 GHz",
+"key": "59.8 W/mm",
+"body": "A team from Xidian University, Dynax and the University of Hong Kong reports 59.8 W/mm output power with 50.7% peak efficiency for a GaN-on-SiC HEMT, to be shown at IEDM. A thicker AlN buffer (350 instead of 200 nm) cut current collapse to 9.6% at 80 V.",
+"url": "https://interestingengineering.com/energy/china-gallium-nitride-transistor-59-8w-mm-power-record"
+},
+{
+"date": "2026-12-15",
+"type": "news",
+"tag": "Field",
+"title": "Intel's Penang packaging plant opens officially in January",
+"key": "Jan 2027",
+"body": "Intel's first packaging plant at the Penang site, PG18, started operating this year and gets its official opening in January 2027. Intel also says it finished its first EMIB-T customer tape-out, with volume production ramping in 2027.",
+"url": "https://www.trendforce.com/news/2026/12/11/news-intel-sets-january-opening-for-penang-plant-inside-its-global-advanced-packaging-push/"
+},
+{
+"date": "2026-12-15",
+"type": "news",
+"tag": "Field",
+"title": "China lifts sanctions on a German firm in ASML's supply chain",
+"body": "China's commerce ministry removed Sindlhauser Materials, a small German supplier to ASML, from its export-control list. Beijing had added it in July along with 13 other European companies.",
+"url": "https://www.bloomberg.com/news/articles/2026-12-14/china-lifts-sanctions-german-company-sindlhauser-materials-asml-supply-chain"
+},
+{
+"date": "2026-12-15",
+"type": "news",
+"tag": "Field",
+"title": "SpaceX moves its next Starship flight up with booster-catch tweaks",
+"key": "1 s",
+"body": "SpaceX set its next Starship flight for Sunday. The booster will shut down its main engines one second earlier so it lands with very little propellant left.",
+"url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/"
+},
+{
+"date": "2026-12-15",
+"type": "news",
+"tag": "Business",
+"title": "Up to 303 million Anthropic shares unlock today",
+"key": "303M shares",
+"body": "Anthropic's first big IPO lock-up ends on 15 December: up to 174 million Class A and 129 million Class N shares can be sold. Shares fell about 2.7% in overnight trading ahead of the unlock and a new OpenAI model launch.",
+"url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model"
+},
+{
+"date": "2026-12-15",
+"type": "news",
+"tag": "Business",
+"title": "Rabobank: 9 of 10 Dutch sectors grow in 2027 and 2028",
+"key": "+2.5%",
+"body": "Rabobank expects Dutch growth of 1.8% this year to slow to 1.4% and 1.3%. Information and communication grows fastest, partly thanks to AI. Manufacturing grows 2.5% in 2027; only agriculture shrinks.",
+"url": "https://nltimes.nl/2026/12/15/9-10-sectors-dutch-economy-expected-grow-2027-2028-except-agriculture"
+},
+{
+"date": "2026-12-15",
+"type": "news",
+"tag": "Business",
+"title": "US charges a Chinese CEO over $2.5B of Nvidia servers sent to China",
+"key": "$2.5B",
+"body": "Prosecutors in New York charged Shuwei Shao, who allegedly financed Nvidia server purchases for Singapore-based Megaspeed and shipped them to China. He is believed to be in China. Neither Megaspeed nor Supermicro is charged, and Megaspeed denies diverting chips. (Reported by Euronews, The Next Web and others.)",
+"url": "https://www.euronews.com/2026/12/08/ceo-linked-to-megaspeed-charged-with-conspiring-to-divert-nvidia-chips-to-china"
+},
+{
+"date": "2026-12-15",
+"type": "news",
+"tag": "Business",
+"title": "Apple's Russia-sanctions compliance hits developers who left the country",
+"body": "Apple ignores developers' citizenship and asks them to remove apps before it reinstates their accounts, even when they have left Russia.",
+"url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/"
+},
+{
+"date": "2026-12-15",
+"type": "news",
+"tag": "Tech & AI",
+"title": "An 11-hour Azure outage grounds over 200 IndiGo flights",
+"key": "11 hours",
+"body": "A month after declaring \"Code Red\" on reliability, Microsoft had another long cloud outage; tooling and permission problems delayed automated recovery. India's biggest airline, IndiGo, cancelled more than 200 flights before its systems were restored. (Reported by Ars Technica and BBC.)",
+"url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/"
+},
+{
+"date": "2026-12-15",
+"type": "news",
+"tag": "Tech & AI",
+"title": "Google makes its Gemini Agent free for consumers",
+"body": "Google is rolling out the agent in the free Gemini app, first in the US, Canada, Australia and South Korea. It lives in one continuous chat across mobile, web, macOS and Windows.",
+"url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
+},
+{
+"date": "2026-12-15",
+"type": "news",
+"tag": "Tech & AI",
+"title": "Monkeys solve the knapsack problem like an algorithm",
+"body": "A study finds monkeys tackle the classic knapsack optimisation problem with strategies resembling algorithms. The evidence suggests they estimate an upper bound on the best possible result.",
+"url": "https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/"
+},
+{
+"date": "2026-12-15",
+"type": "news",
+"tag": "Tech & AI",
+"title": "Two of NASA's next three private astronaut missions have no ride",
+"body": "Only Vast Space has secured transportation for its ISS mission. The shortage of crew transport to orbit is now real.",
+"url": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/"
 }
 ]
