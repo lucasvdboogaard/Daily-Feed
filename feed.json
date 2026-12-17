@@ -1,5 +1,503 @@
 [
 {
+"date": "2026-12-17",
+"type": "video",
+"tag": "Talks",
+"id": "CLvemZ1GMH8",
+"title": "How One AI Lab Could Outpower Every Nation",
+"channel": "Dwarkesh Patel",
+"short": true,
+"published": "2026-12-17T01:03:16+00:00"
+},
+{
+"date": "2026-12-17",
+"type": "video",
+"tag": "Design",
+"id": "QRf4bOguBQQ",
+"title": "Why Can’t We Tell Every Qubit Apart?",
+"channel": "Mechanical Stan",
+"short": true,
+"published": "2026-12-17T01:00:02+00:00"
+},
+{
+"date": "2026-12-17",
+"type": "video",
+"tag": "Design",
+"id": "VvKV-4F_og4",
+"title": "A peak is not the hum",
+"channel": "Mechanical Stan",
+"short": true,
+"published": "2026-12-16T23:00:20+00:00"
+},
+{
+"date": "2026-12-17",
+"type": "video",
+"tag": "Design",
+"id": "UIFprmT3Kf8",
+"title": "What Makes a Qubit More Than a Coin Flip?",
+"channel": "Mechanical Stan",
+"short": true,
+"published": "2026-12-16T16:00:35+00:00"
+},
+{
+"date": "2026-12-17",
+"type": "video",
+"tag": "Science",
+"id": "j2OwxOGwadU",
+"title": "This solution defies* expectations",
+"channel": "3Blue1Brown",
+"short": false,
+"published": "2026-12-16T22:51:55+00:00",
+"body": "New 3Blue1Brown: a puzzle whose answer breaks your intuition. Worth a coffee break."
+},
+{
+"date": "2026-12-17",
+"type": "video",
+"tag": "Science",
+"id": "zMNElD2TuQQ",
+"title": "I built a 2D Pythagoras Cup to figure out what is going on inside.",
+"channel": "Steve Mould",
+"short": true,
+"body": "A siphon you can see inside: Steve Mould builds a flat version to show how it drains."
+},
+{
+"date": "2026-12-17",
+"type": "video",
+"tag": "Science",
+"id": "GuVmHCG4Odw",
+"title": "Shocking Collab with  @The Slow Mo Guys  #shorts",
+"channel": "ElectroBOOM",
+"short": true
+},
+{
+"date": "2026-12-17",
+"type": "video",
+"tag": "Science",
+"id": "jY4xi5hyNNE",
+"title": "Which electrocutes? Voltage or Current? #electricity #funny #ElectroBOOM",
+"channel": "ElectroBOOM",
+"short": true,
+"body": "Pairs with today's HV-safety card: is it the volts or the amps that hurt you?"
+},
+{
+"date": "2026-12-17",
+"type": "video",
+"tag": "Science",
+"id": "pO3-8gYK4Fw",
+"title": "Be Careful with High Voltage Capacitors…#electronics #shocking #funny #electroboom #highvoltage",
+"channel": "ElectroBOOM",
+"short": true,
+"body": "Why a switched-off HV supply can still bite: charged capacitors."
+},
+{
+"date": "2026-12-17",
+"type": "video",
+"tag": "Science",
+"id": "mKg-KWaleu0",
+"title": "Beware of Static Discharge #experiment #electricity",
+"channel": "ElectroBOOM",
+"short": true
+},
+{
+"date": "2026-12-17",
+"type": "video",
+"tag": "Tech & AI",
+"id": "IW2VGxDya2Q",
+"title": "Will AI ever actually be conscious? Demis Hassabis, Google DeepMind",
+"channel": "Sequoia Capital",
+"short": true
+},
+{
+"date": "2026-12-17",
+"type": "video",
+"tag": "Tech & AI",
+"id": "R95PiIXrPKU",
+"title": "Andrej Karpathy: Software 3.0 is prompting, not coding",
+"channel": "Sequoia Capital",
+"short": true
+},
+{
+"date": "2026-12-17",
+"type": "video",
+"tag": "Tech & AI",
+"id": "dbg39yrHT9s",
+"title": "Andrej Karpathy on one of AI's weirdest flaws: the car wash problem",
+"channel": "Sequoia Capital",
+"short": true
+},
+{
+"date": "2026-12-17",
+"type": "video",
+"tag": "Talks",
+"id": "StVzTRwyfGc",
+"title": "AMD CEO Lisa Su on the case for open source AI #shorts #amd #lisasu #opensourceai #ai",
+"channel": "Bloomberg Television",
+"short": true
+},
+{
+"date": "2026-12-17",
+"type": "video",
+"tag": "Talks",
+"id": "bbrV41YdcTM",
+"title": "AMD CEO on data center business 'growing well over 100% as we go into 2027'",
+"channel": "CNBC Television",
+"short": true
+},
+{
+"date": "2026-12-17",
+"type": "video",
+"tag": "Talks",
+"id": "zn0dsniNM8Q",
+"title": "Micron CEO: 'We cannot fulfill' demand for memory chips",
+"channel": "CNBC Television",
+"short": true,
+"body": "Sanjay Mehrotra on why memory is the AI choke point. Pairs with today's Micron-Apple news."
+},
+{
+"date": "2026-12-17",
+"type": "video",
+"tag": "Talks",
+"id": "gJK2H-Kv2Go",
+"title": "Sequoia Capital partner on the return on AI investment",
+"channel": "CNBC Television",
+"short": true
+},
+{
+"date": "2026-12-17",
+"type": "video",
+"tag": "Talks",
+"id": "z5og6CDY-qU",
+"title": "Bill Gates on cyber & bio attack AI safeguards | #artificialintelligence",
+"channel": "FT Live",
+"short": true
+},
+{
+"date": "2026-12-17",
+"type": "video",
+"tag": "Talks",
+"id": "7W5n82MJx3k",
+"title": "Bill Gates challenges comparisons between AI and the internet",
+"channel": "Axios Live",
+"short": true
+},
+{
+"date": "2026-12-17",
+"type": "video",
+"tag": "Talks",
+"id": "egh9B2yO7vI",
+"title": "Bill Gates on AI: “This Time Is Different”",
+"channel": "The Atlantic",
+"short": true
+},
+{
+"date": "2026-12-17",
+"type": "video",
+"tag": "Talks",
+"id": "4arwI3vyjyM",
+"title": "Bill Gates: \"I would definitely slow things down\" | The Economist",
+"channel": "The Economist",
+"short": true
+},
+{
+"date": "2026-12-17",
+"type": "video",
+"tag": "Talks",
+"id": "cHRCt8YCYPM",
+"title": "Bill Gates says we must decide which jobs to reserve for humans",
+"channel": "CNN",
+"short": true
+},
+{
+"date": "2026-12-17",
+"type": "news",
+"tag": "World",
+"title": "Trump vetoes the Epstein files bill minutes before the deadline",
+"body": "President Trump vetoed a bill that would have forced the release of more Jeffrey Epstein documents, just before the deadline to act. Congress can still make it law with a two-thirds override vote in both chambers. (Reported by BBC, Al Jazeera and NOS.)",
+"url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o"
+},
+{
+"date": "2026-12-17",
+"type": "news",
+"tag": "World",
+"title": "Philippine Senate convicts VP Sara Duterte, ending her 2028 bid",
+"body": "Senators found Vice President Sara Duterte guilty of accumulating unexplained wealth. That removes her from office and bars her from the 2028 presidential race. Thousands of riot police were deployed as rival groups of supporters gathered. (Reported by The Guardian, AP, Al Jazeera and NOS.)",
+"url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid"
+},
+{
+"date": "2026-12-17",
+"type": "news",
+"tag": "World",
+"title": "Israeli artillery kills four Nepalese UN peacekeepers in the Golan Heights",
+"key": "4 killed",
+"body": "Four peacekeepers from Nepal were killed when Israeli artillery fire hit a UN position in southern Syria. The Israeli military says the hit was 'inadvertent'; Nepal is demanding an investigation. (Reported by BBC, Reuters and Al Jazeera.)",
+"url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no"
+},
+{
+"date": "2026-12-17",
+"type": "news",
+"tag": "World",
+"title": "India and the EU sign their trade deal",
+"body": "India and the EU signed their landmark free trade agreement, which the BBC calls the 'mother of all deals'. It opens markets on both sides as Trump's tariffs reshape trade. This follows yesterday's news that India is opening up to free trade with rich countries.",
+"url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do"
+},
+{
+"date": "2026-12-17",
+"type": "news",
+"tag": "World",
+"title": "US Senate grills Commerce Secretary Lutnick over Nvidia chip exports",
+"body": "Howard Lutnick was called before the Senate Banking Committee today over how his department handled AI chip exports to China. Lawmakers say warnings that chips were routed via third countries were not acted on, and that Nvidia licences were not paused in March as asked. Separately, Reuters reports New York's attorney general is probing what Nvidia's board knew about the Huang affairs.",
+"url": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports"
+},
+{
+"date": "2026-12-17",
+"type": "news",
+"tag": "World",
+"title": "Reuters: US Justice Department breached in the AI-powered hacking wave",
+"body": "Reuters reports that the US Justice Department is among the victims of the wave of AI-driven cyberattacks hitting governments and companies. It adds to breaches across the US, Australia and New Zealand this month. Officials have not publicly confirmed who is behind it.",
+"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdTViOXJyaUdoaDhEN0tyYms1SXBKLVJVZldlWTBkM05TdkhrWURnVFJ3Z0YtWXRyWERQVmxyY1lyZFItaXo2N2tyODRZRWthNURMWF94WW4ySTVIMkE3NEhiWnk3Zk15M0VsdnQ4Qi1KeEZxMVBaZjJKelFaUTBkWlFHRUI2eXZGNkhjRmN0WEZJU051UnBxUGt2YXlCeFVSbXJMR3hfSWl2UklPX0xPZw?oc=5"
+},
+{
+"date": "2026-12-17",
+"type": "news",
+"tag": "World",
+"title": "NL: over 500 data breaches from cyberattacks in one week",
+"key": "500+ in a week",
+"body": "The Dutch Data Protection Authority counted more than 500 breaches from cyberattacks in a single week, against 2,500 in all of last year. It sees signs that criminals use AI agents to attack faster and at scale. Last month one attack stole data of almost 3 million people.",
+"url": "https://nos.nl/l/2644306"
+},
+{
+"date": "2026-12-17",
+"type": "news",
+"tag": "World",
+"title": "NL: Groningen and Gelderland in the frame for small nuclear reactors",
+"key": "by 2040",
+"body": "The cabinet is looking at Groningen and Gelderland for small modular reactors running by 2040, NOS reports; a letter goes to the cabinet tomorrow. Two preferred sites should be named this spring, with a final choice in 2028. Last week Terneuzen was picked for two large plants.",
+"url": "https://nos.nl/l/2644299"
+},
+{
+"date": "2026-12-17",
+"type": "news",
+"tag": "Field",
+"title": "SK hynix joins TSMC and ASML's push for 6×12-inch EUV masks",
+"key": "+45%",
+"body": "SK hynix joined the Large Size Mask Consortium, led by TSMC and ASML, which wants to double photomasks from 6×6 to 6×12 inches for High-NA EUV. Samsung, Intel and reportedly Micron are already in. The plan is mask blanks by 2030, a pilot line by 2031 and volume use from 2033; ASML says one 12-inch mask raises EXE:5600 output by about 45%, from ~4,000 to ~5,800 wafers a day. (Reported by TheElec and DIGITIMES.)",
+"url": "https://www.thelec.net/news/articleView.html?idxno=16504"
+},
+{
+"date": "2026-12-17",
+"type": "news",
+"tag": "Field",
+"title": "Why High-NA EUV needs those bigger masks: half-field stitching",
+"key": "0.55 NA",
+"body": "High-NA optics shrink 8× in one direction and 4× in the other, so a standard 6-inch mask only fills half a field (26×16.5 mm). Big dies must be printed in two exposures and stitched together, which costs throughput and needs special design rules. Synopsys and imec propose layout fixes; the 6×12-inch mask would remove stitching altogether.",
+"url": "https://semiengineering.com/high-na-euv-up-in-stitches/"
+},
+{
+"date": "2026-12-17",
+"type": "news",
+"tag": "Field",
+"title": "SEMI: assembly and packaging tool sales to reach $10B by 2028",
+"key": "$10B",
+"body": "At SEMICON Europa's packaging conference, SEMI forecast assembly and packaging equipment rising from $6.1B (2025) to $10B (2028), and test equipment from $11.7B to $23.5B. Silicon Box says panel-level packaging gives six to eight times more devices from 5.1 times the area. Infineon expects rack power to climb from 18 kW today to 1 MW in 2028.",
+"url": "https://semiengineering.com/advanced-packaging-conference-how-power-and-interconnects-are-driving-ai-system-performance/"
+},
+{
+"date": "2026-12-17",
+"type": "news",
+"tag": "Field",
+"title": "STMicroelectronics launches ST Lumiere photonics and buys laser tech",
+"body": "ST is buying laser technology and capacity from French firm Almae Technologies and launched ST Lumiere, which combines indium phosphide lasers with silicon photonics. Volume laser production is planned in Tours, France. ST also signed a second multibillion-dollar deal with AWS.",
+"url": "https://ioplus.nl/en/posts/stmicroelectronics-bets-on-light-to-speed-up-ai-data-centers"
+},
+{
+"date": "2026-12-17",
+"type": "news",
+"tag": "Field",
+"title": "Amkor: link every chip's test result to its wafer and panel position",
+"body": "Amkor proposes a 2D ID on every device that ties its final test results back to its die X,Y on the wafer and X,Y on the substrate panel. You can then see margin maps instead of pass/fail. One example is qualifying a new glass-core substrate by its effect on margin.",
+"url": "https://semiengineering.com/the-digital-genealogy-of-a-semiconductor-from-wafer-xy-to-substrate-panel-xy/"
+},
+{
+"date": "2026-12-17",
+"type": "news",
+"tag": "Field",
+"title": "GE Aerospace puts ~$350M into an Ohio site built around metal 3D printing",
+"key": "$350M",
+"body": "GE Aerospace will build a near-$350M site in Washington Court House, Ohio, to support advanced military engine production with metal additive manufacturing. It includes more test-cell capacity and about 250 jobs, with operations from the early 2030s.",
+"url": "https://www.tctmagazine.com/new-350m-ge-aerospace-site-to-utilise-metal-3d-printing-in-support-of-advanced-engine-production/"
+},
+{
+"date": "2026-12-17",
+"type": "news",
+"tag": "Field",
+"title": "Aviation AM Centre opens its first US site at EOS in Texas",
+"key": "5,000+ parts",
+"body": "The EASA-approved Aviation AM Centre, which has certified over 5,000 flying 3D-printed parts, opened a site at EOS in Pflugerville, Texas. Together they qualified an AMCM M 290-2 1 kW metal system (EOS technology) under EASA Part-21/G for aluminium, titanium, stainless steel and copper parts.",
+"url": "https://www.tctmagazine.com/the-aviation-am-centre-establishes-first-us-location-at-eos-facility/"
+},
+{
+"date": "2026-12-17",
+"type": "news",
+"tag": "Business",
+"title": "Samsung raises its Texas chip plan to as much as $133B",
+"key": "$133B",
+"body": "Samsung plans to raise its Texas investment to as much as $133B and build three more fabs in Taylor for advanced logic, including base dies for HBM. (Reported by DIGITIMES and Reuters.)",
+"url": "https://www.digitimes.com/news/a20261217VL208/samsung-investment-texas-hbm-austin.html"
+},
+{
+"date": "2026-12-17",
+"type": "news",
+"tag": "Business",
+"title": "TSMC will build a $22.6B fab in Texas",
+"key": "$22.6B",
+"body": "TSMC plans a $22.6B fab in Brazos County, Texas, its first big step beyond Arizona. CEO C.C. Wei confirmed the commitment but TSMC gave no other details. Texas now has Samsung's Taylor complex and SpaceX's Terafab too.",
+"url": "https://www.eetimes.com/tsmc-to-build-22-6b-fab-in-texas/"
+},
+{
+"date": "2026-12-17",
+"type": "news",
+"tag": "Business",
+"title": "Apple commits ~$8.5B to US-made Micron memory",
+"key": "$8.5B",
+"body": "Apple will buy about $8.5B of memory from Micron's plant in Manassas, Virginia, for its in-house 5G modems: the first US production of LPDDR5X. Micron puts over $1B into the plant, and production should start in 2028.",
+"url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+},
+{
+"date": "2026-12-17",
+"type": "news",
+"tag": "Business",
+"title": "MATCH Act heads for the defence bill; NL seeks an ASML repair exemption",
+"key": "90% odds",
+"body": "Congress plans to put the MATCH Act into the annual defence bill (NDAA). It would further limit ASML's DUV sales and servicing in China, and DIGITIMES puts its odds of passing at 90%. The Netherlands is asking for an exemption for repairs; Politico says Europe has won a reprieve but may lack the clout to stop the law. (Reported by DIGITIMES and Politico.)",
+"url": "https://www.digitimes.com/news/a20261217PD205/asml-netherlands-equipment-duv-chips.html"
+},
+{
+"date": "2026-12-17",
+"type": "news",
+"tag": "Business",
+"title": "Inspur-linked firms reportedly sold $4B of servers to ByteDance in Southeast Asia",
+"key": "$4B",
+"body": "Companies tied to Inspur, a Chinese server maker on the US blacklist, have reportedly shipped at least $4B of computing equipment to ByteDance in Southeast Asia since the export curbs began.",
+"url": "https://www.digitimes.com/news/a20261217VL214/bytedance-asia-equipment-inspur-chips.html"
+},
+{
+"date": "2026-12-17",
+"type": "news",
+"tag": "Business",
+"title": "Belgian tech investment doubles to a record €1.13B",
+"key": "€1.13B",
+"body": "Belgian tech raised €1.13B in 149 rounds in 2026, twice last year, with AI companies taking 67%. Odoo became Belgium's first €10B company and four new unicorns brought the total to nine.",
+"url": "https://tech.eu/2026/12/17/belgian-tech-investment-doubles-to-1-13b/"
+},
+{
+"date": "2026-12-17",
+"type": "news",
+"tag": "Tech & AI",
+"title": "Google's Gemini Titanium finds 140 unknown bugs in Chrome",
+"key": "140 bugs",
+"body": "Google launched Gemini Titanium, a frontier model for cyber defence, for approved partners only. In Chrome testing it found 140 previously unknown vulnerabilities; five researchers using it for 48 hours found over 100 zero-days. It costs $6 per million input tokens and $30 per million output tokens.",
+"url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+},
+{
+"date": "2026-12-17",
+"type": "news",
+"tag": "Tech & AI",
+"title": "'Dirty Wrap': root on every Linux kernel since 2018",
+"body": "A kTLS flaw (CVE-2026-145930) lets an unprivileged user become root by overwriting the cached copy of files they can only read. It affects kernels from v4.20 (2018) up to 7.4-rc6. Fixes landed on 14 December in all stable branches.",
+"url": "https://seclists.org/oss-sec/2026/q4/1214"
+},
+{
+"date": "2026-12-17",
+"type": "news",
+"tag": "Tech & AI",
+"title": "Redis breached through stolen GitHub tokens",
+"key": "208 repos",
+"body": "On 14 December an attacker used compromised GitHub tokens to add malicious workflows to Redis repositories and took 8.4 MB of backups from 26 databases. Redis switched off GitHub Actions in 208 repos and replaced its package-signing keys. No tampered packages have been found so far.",
+"url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+},
+{
+"date": "2026-12-17",
+"type": "news",
+"tag": "Tech & AI",
+"title": "Google pays $1B and lets schools turn off its AI features",
+"key": "$1B",
+"body": "In a settlement with the US FTC, Google will let school administrators switch off AI Overviews and other AI features in its education products, reversing its earlier policy. Ars Technica puts the cost at $1B. (Reported by The Verge, Ars Technica and AP.)",
+"url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+},
+{
+"date": "2026-12-17",
+"type": "news",
+"tag": "Tech & AI",
+"title": "MIT Technology Review: 2026 in AI, in 10 charts",
+"key": "5× per year",
+"body": "Training compute for frontier models has grown about fivefold a year since 2020. Nvidia peaked at $5.8 trillion in October. 72% of Americans say AI is moving too fast, and US local governments passed nearly five times as many data-centre moratoriums in the first seven months of 2026 as in all of 2025.",
+"url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
+},
+{
+"date": "2026-12-17",
+"type": "prediction",
+"tag": "Business",
+"title": "The MATCH Act is in the final FY2027 NDAA text by 31 March 2027",
+"body": "Today's report that Congress is folding the MATCH Act into the defence bill, with 90% odds, contradicts our 16 December call (that it would not become law by 31 March 2027) and supports the 11 December one. An NDAA is hard to vote down, but the Dutch repair-exemption push could water it down.",
+"confidence": 60,
+"check_by": "31 March 2027",
+"wrong_if": "No enacted NDAA for FY2027 contains MATCH Act provisions by 31 March 2027."
+},
+{
+"date": "2026-12-17",
+"type": "prediction",
+"tag": "Field",
+"title": "The Large Size Mask Consortium names a pilot-line site or mask-blank supplier by 31 December 2027",
+"body": "With TSMC, ASML, Samsung, Intel and SK hynix on board, the next step is choosing where 6×12-inch blanks are made. But the roadmap puts blanks in 2030, so a public name within a year is not certain.",
+"confidence": 40,
+"check_by": "31 December 2027",
+"wrong_if": "No consortium member publicly names a 6×12-inch mask-blank supplier or pilot-line location by 31 December 2027."
+},
+{
+"date": "2026-12-17",
+"type": "prediction",
+"tag": "Business",
+"title": "Samsung starts construction of a third Taylor, Texas fab by 30 September 2027",
+"body": "Samsung raised its Texas plan to $133B with three more fabs, and TSMC is coming to Texas too. Building permits and HBM demand push it forward; Samsung's history of delaying Taylor holds it back.",
+"confidence": 35,
+"check_by": "30 September 2027",
+"wrong_if": "No credible report or Samsung statement of construction start on a third Taylor fab by 30 September 2027."
+},
+{
+"date": "2026-12-17",
+"type": "prediction",
+"tag": "World",
+"title": "The Dutch cabinet names two preferred SMR sites by 30 June 2027",
+"body": "The cabinet says it wants two preferred SMR locations 'this spring', with Groningen and Gelderland in view. Dutch nuclear planning often slips, but Terneuzen was picked on time last week, which fits our 12 December reactor-vendor prediction.",
+"confidence": 55,
+"check_by": "30 June 2027",
+"wrong_if": "No official government letter naming two preferred SMR sites appears by 30 June 2027."
+},
+{
+"date": "2026-12-17",
+"type": "concept",
+"tag": "Learn",
+"title": "Measuring printed features: microscopy and profilometry",
+"rule": "Measure width with an optical microscope and height with a profilometer or white-light interferometer, and compute the cross-section from both. A width alone tells you nothing about resistance.",
+"body": "An optical microscope resolves about λ/(2·NA), roughly 0.5 µm at 50×, but it can't see height. A stylus profilometer gives nm-level height, but its 2-12 µm tip rounds off narrow features and can scratch soft ink. White-light interferometry (CSI) is contact-free with sub-nm height resolution, but loses signal on slopes steeper than about arcsin(NA).",
+"example": "Silver line, 20 µm wide, 2 µm high, dome-shaped: A ≈ ⅔·w·h = ⅔·20·2 ≈ 26.7 µm². With 1.6 Ω over 2 mm: ρ = R·A/L = 1.6 × 26.7e-12 / 2e-3 ≈ 2.1e-8 Ω·m, about 1.3× bulk silver (1.59e-8). If you had assumed a rectangle (40 µm²), you would have got 3.2e-8, 50% too high.",
+"check": "ISO 25178-604 (coherence scanning interferometry) and ISO 21920 / ISO 4287 (profile methods); Bruker and Zygo application notes; Keyence/Olympus objective NA tables."
+},
+{
+"date": "2026-12-17",
+"type": "quiz",
+"tag": "Learn",
+"title": "A printed line is 20 µm wide and 2 µm high with a dome-shaped (parabolic) cross-section. What is its area?",
+"body": "Tap an answer.",
+"options": [
+"40 µm²",
+"about 27 µm²",
+"20 µm²"
+],
+"answer": 1,
+"explain": "A parabolic cap has area ⅔·w·h = ⅔ × 20 × 2 ≈ 26.7 µm². Treat it as a rectangle and you overestimate the area, and the resistivity, by 50%."
+},
+{
 "date": "2026-12-10",
 "type": "video",
 "tag": "Tech & AI",
