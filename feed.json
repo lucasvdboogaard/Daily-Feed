@@ -3865,5 +3865,331 @@
 ],
 "answer": 1,
 "explain": "For a spherical cap of fixed volume, the base diameter goes from about 34 µm at 90° to about 57 µm at 30°, roughly 1.7×. The volume stays the same, so the dot spreads wider and gets flatter."
+},
+{
+"date": "2026-12-20",
+"type": "video",
+"tag": "Design",
+"id": "I7fmUtkdBss",
+"title": "Why Can We Copy a Classical Bit?",
+"channel": "Mechanical Stan",
+"short": true,
+"published": "2026-12-20T16:00:36+00:00"
+},
+{
+"date": "2026-12-20",
+"type": "video",
+"tag": "Design",
+"id": "yCpCr6CuZVw",
+"title": "The One Equation a Quantum Copier Must Obey",
+"channel": "Mechanical Stan",
+"short": true,
+"published": "2026-12-20T01:00:07+00:00"
+},
+{
+"date": "2026-12-20",
+"type": "video",
+"tag": "Design",
+"id": "ajOCBor3rRQ",
+"title": "Can You Read a Qubit Without Changing It?",
+"channel": "Mechanical Stan",
+"short": true,
+"published": "2026-12-19T16:00:28+00:00"
+},
+{
+"date": "2026-12-20",
+"type": "video",
+"tag": "Tech & AI",
+"id": "aKznO1RwMVE",
+"title": "Cold War Ghosts in Earth Orbit",
+"channel": "Real Engineering",
+"short": true,
+"published": "2026-12-20T14:20:31+00:00"
+},
+{
+"date": "2026-12-20",
+"type": "video",
+"tag": "Science",
+"id": "TDgLwjbBj2w",
+"title": "The Easiest Science Experiment Ever",
+"channel": "Physics Girl",
+"short": true,
+"published": "2026-12-20T14:00:05+00:00"
+},
+{
+"date": "2026-12-20",
+"type": "video",
+"tag": "Talks",
+"id": "_ZH7srJVw20",
+"title": "Controlling a Computer With Just Your Thoughts?",
+"channel": "Y Combinator",
+"short": true,
+"published": "2026-12-18T20:16:41+00:00"
+},
+{
+"date": "2026-12-20",
+"type": "video",
+"tag": "Talks",
+"id": "wbRudJPOFG4",
+"title": "How powerful is the AI we can’t use?",
+"channel": "Dwarkesh Patel",
+"short": true,
+"published": "2026-12-18T20:08:27+00:00"
+},
+{
+"date": "2026-12-20",
+"type": "video",
+"tag": "Packaging",
+"id": "pxkCeRGgvqM",
+"title": "The Missing Piece Between SRAM and HBM",
+"channel": "Asianometry",
+"short": false,
+"published": "2026-12-17T23:00:21+00:00"
+},
+{
+"date": "2026-12-20",
+"type": "video",
+"tag": "Tech & AI",
+"id": "3edb4xqo-k4",
+"title": "Why Solar Won't Work on the Moon",
+"channel": "Real Engineering",
+"short": false,
+"published": "2026-12-19T15:00:10+00:00"
+},
+{
+"date": "2026-12-20",
+"type": "video",
+"tag": "Design",
+"id": "rZwuDOaWbCc",
+"title": "I made a chip. I also made mistakes.",
+"channel": "Breaking Taps",
+"short": false,
+"published": "2026-12-17T22:37:19+00:00"
+},
+{
+"date": "2026-12-20",
+"type": "news",
+"tag": "Field",
+"title": "Yield-aware pad placement can lift hybrid-bonded chiplet yield by up to 19.9 points",
+"body": "UCLA and imec researchers modelled hybrid-bonding failures from ESD risk, die-edge defects and mechanical stress, and showed that failures depend on where a pad sits. Their I/O planning framework steers pin assignment away from risky regions. On an example system, yield improved by up to 19.9 percentage points versus random bump assignment.",
+"url": "https://semiengineering.com/yield-aware-i-o-placement-optimization-for-hybrid-bonded-chiplets-ucla-imec/",
+"key": "+19.9 pts"
+},
+{
+"date": "2026-12-20",
+"type": "news",
+"tag": "Field",
+"title": "TNO printer brings 3D-printed tablets into routine hospital care in Rotterdam",
+"body": "A TNO-developed printer at Maasstad Ziekenhuis now prints a separate hydrocortisone tablet for each scheduled dose of the first Dutch patient. It grew out of two consortium projects (3D3M and 3D3M-2C) with Erasmus MC. TNO expects many pharmacies and hospitals to have their own printer by 2030.",
+"url": "https://www.voxelmatters.com/3d-medicine-printer-arrives-at-a-rotterdam-hospital/"
+},
+{
+"date": "2026-12-20",
+"type": "news",
+"tag": "Field",
+"title": "Boston Dynamics aims to make Atlas twice as fast after its pilot",
+"body": "Boston Dynamics is targeting a 2x speed improvement for Atlas following the humanoid's pilot deployment, according to The Robot Report.",
+"url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/"
+},
+{
+"date": "2026-12-20",
+"type": "news",
+"tag": "Business",
+"title": "Tesla's R&D 'Terafab' chip fab estimate jumps 167% to $8 billion",
+"body": "A report says Tesla's semiconductor R&D facility will be larger than the Albany NanoTech research complex and now costs $8 billion, up 167% in under eight months. These are report figures, not a Tesla announcement.",
+"url": "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex",
+"key": "$8B"
+},
+{
+"date": "2026-12-20",
+"type": "news",
+"tag": "Business",
+"title": "US export blocklist reaches into Taiwan's AI server trade",
+"body": "Washington's latest export blocklist names two companies whose executives were indicted in Taiwan this year over Nvidia-based servers illegally shipped to China, per DIGITIMES (paywalled; only the teaser was readable).",
+"url": "https://www.digitimes.com/news/a20261219VL201/taiwan-supermicro-2026-nvidia.html"
+},
+{
+"date": "2026-12-20",
+"type": "news",
+"tag": "Business",
+"title": "Japanese materials suppliers expand capacity for AI packaging",
+"body": "Japanese makers of wafer-processing tapes and insulating materials are adding production as complex AI chips drive demand for advanced packaging. Extra capacity arrives in 2027 and 2028.",
+"url": "https://www.digitimes.com/news/a20261218VL230/materials-packaging-capacity-production-manufacturing.html"
+},
+{
+"date": "2026-12-20",
+"type": "news",
+"tag": "Business",
+"title": "Spain now creates one semiconductor company a month",
+"body": "More than 1,000 people attended CHIPNATION 2026, which highlighted four years of fast growth and scaling challenges in Spain's chip ecosystem.",
+"url": "https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month/"
+},
+{
+"date": "2026-12-20",
+"type": "news",
+"tag": "Business",
+"title": "University of Twente sets up an Advanced Manufacturing Centre",
+"body": "The centre combines expertise from several UT faculties with manufacturing facilities and technical know-how.",
+"url": "https://ioplus.nl/en/posts/university-of-twente-establishes-advanced-manufacturing-centre"
+},
+{
+"date": "2026-12-20",
+"type": "news",
+"tag": "Tech & AI",
+"title": "FTC and DOJ: reverse acquihires must face antitrust review",
+"body": "The two US agencies say deals where a big company hires a startup's team and licenses its tech, instead of buying it, need to go through antitrust review.",
+"url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+},
+{
+"date": "2026-12-20",
+"type": "news",
+"tag": "Tech & AI",
+"title": "Chemists turn CO2 from air into recyclable plastic",
+"body": "Ars Technica reports a chemistry route that captures carbon dioxide from the air and converts it into a recyclable plastic.",
+"url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/"
+},
+{
+"date": "2026-12-20",
+"type": "news",
+"tag": "Tech & AI",
+"title": "Always Be Curious #335: High NA EUV prints curved metal layouts at 18 nm pitch in one exposure",
+"body": "The issue's headline result: High-NA EUV printing curvilinear metal layouts at 18 nm pitch in a single exposure. Only the issue's summary was readable (rest is behind a subscribe wall). Via Always Be Curious #335.",
+"url": "https://alwaysbecurious.substack.com/p/always-be-curious-335-high-na-euv"
+},
+{
+"date": "2026-12-20",
+"type": "news",
+"tag": "Tech & AI",
+"title": "Harvard Business Review interviews TSMC's Morris Chang",
+"body": "Always Be Curious #335 points to an HBR interview with TSMC founder Morris Chang. Details were not readable. Via Always Be Curious #335.",
+"url": "https://alwaysbecurious.substack.com/p/always-be-curious-335-high-na-euv"
+},
+{
+"date": "2026-12-20",
+"type": "news",
+"tag": "World",
+"title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+"body": "Several Australian organisations have been hit by a string of cyber-attacks in recent weeks, now including the Home Affairs department. (Reported by BBC, The Guardian and one more outlet.)",
+"url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
+},
+{
+"date": "2026-12-20",
+"type": "news",
+"tag": "World",
+"title": "Serbia asks for international help after factory explosion",
+"body": "Serbia says it is not ruling out any cause for the blast that killed 16 people; reports say US officials link it to Russian intelligence. (Reported by BBC and Reuters.)",
+"url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+},
+{
+"date": "2026-12-20",
+"type": "news",
+"tag": "World",
+"title": "Romania accuses Russia of drone attacks on three ships in its Black Sea waters",
+"body": "The Romanian president blames Russia for drone attacks on three cargo ships off the coast of a Nato country. (Reported by BBC, AP and Politico.)",
+"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbU1ldGJCSEctbDRfaUo2VEIwcFVpRUFMMVNha0p4ZnhWaU9HRElpdWZoWVN6cDEzaVVYdDhtQzFXektYRmIwUm9TZDdWSXBZNlQ2LW5MZWpiLWlfaFNKQUlIUHFjeFVsdS1lSFVDQWYydmMwdVRTOHhNTHJ5MUxUUWFRN0xTMW5sOG9KNzRtRFNxdmlkSFY3Wm4yU2M0XzlG?oc=5"
+},
+{
+"date": "2026-12-20",
+"type": "news",
+"tag": "World",
+"title": "Ukraine hits Russia's Kerch Bridge again, halting rail traffic",
+"body": "Ukraine says fresh strikes on the Crimean bridge stopped rail traffic; Russian attacks killed at least four in Ukraine. (Reported by AP, BBC, The Guardian and NOS.)",
+"url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
+},
+{
+"date": "2026-12-20",
+"type": "news",
+"tag": "World",
+"title": "India coal mine blast death toll rises to 50",
+"body": "Grief and anger grow as the death toll reaches 50, and a review of private mining contracts and safety audits has been announced. (Reported by Reuters twice.)",
+"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZEJ2c2lldlVzYTNDamREbjJfUnBYel9pNnQzS3IwdEVpRHptNjhrbjBtTEF6ZVJ4Y21uWXRNTmRFTW96cUdERDh5VzZ3RkdwMkpGQTNEWTdZb3NKT2tlaXY2LVpfQ1NUYXBBUHp4a2FFbUo4Ym5vUF9EWlRwTjlnN0RZVVpBTEN0bHBZdG0xMDB4QU9HT0w4bXF0YW9mVjREQzBFWWlNT2xWeThxOGZxSlp2NkxVbXF2OWx5UVZVc0RWMUE?oc=5"
+},
+{
+"date": "2026-12-20",
+"type": "news",
+"tag": "World NL",
+"title": "Hundreds march by lantern light against new nuclear plants near Biervliet",
+"body": "Hundreds of demonstrators walked in protest against planned nuclear power plants in Biervliet, reports NOS (Dutch).",
+"url": "https://nos.nl/l/2644755"
+},
+{
+"date": "2026-12-20",
+"type": "news",
+"tag": "World NL",
+"title": "Bird flu hits another turkey farm in Moergestel",
+"body": "Thousands of turkeys were culled after avian flu was found again at a Moergestel farm, NOS reports (Dutch).",
+"url": "https://nos.nl/l/2644759"
+},
+{
+"date": "2026-12-20",
+"type": "news",
+"tag": "World NL",
+"title": "German bunkers hold piles of illegal fireworks meant for Dutch buyers",
+"body": "NOS reports on stockpiles of illegal fireworks in Germany destined for Dutch customers ahead of New Year.",
+"url": "https://nos.nl/l/2644766"
+},
+{
+"date": "2026-12-20",
+"type": "prediction",
+"tag": "Business",
+"title": "More US export-control entity listings aimed at AI-server trade by 31 March 2027",
+"body": "The latest blocklist already reaches Taiwanese AI-server players; enforcement tends to follow with more rounds.",
+"confidence": 70,
+"check_by": "31 March 2027",
+"wrong_if": "No new entities related to AI servers or chips are added by then."
+},
+{
+"date": "2026-12-20",
+"type": "prediction",
+"tag": "Business",
+"title": "A further report puts Tesla's Terafab R&D fab above $10 billion by 30 September 2027",
+"body": "Cost rose 167% in under eight months, but estimates often settle once the design is fixed.",
+"confidence": 30,
+"check_by": "30 September 2027",
+"wrong_if": "No report exceeds $10B, or Tesla confirms a lower figure."
+},
+{
+"date": "2026-12-20",
+"type": "prediction",
+"tag": "World",
+"title": "Ukraine-Russia ceasefire in effect by 30 June 2027",
+"body": "Strikes on the Kerch Bridge and Black Sea shipping show escalation, not talks.",
+"confidence": 12,
+"check_by": "30 June 2027",
+"wrong_if": "A ceasefire is in force on that date."
+},
+{
+"date": "2026-12-20",
+"type": "prediction",
+"tag": "Field",
+"title": "A second Dutch hospital offers 3D-printed tablets in routine care by 31 December 2027",
+"body": "TNO expects broad uptake by 2030, and the Rotterdam case proves the process works in routine care.",
+"confidence": 45,
+"check_by": "31 December 2027",
+"wrong_if": "Only Maasstad still offers it."
+},
+{
+"date": "2026-12-20",
+"type": "concept",
+"tag": "Learn",
+"title": "Reading a technical drawing: the ISO basics",
+"rule": "In Europe use first-angle projection, ISO line types, one dimension once, and a title block per ISO 7200.",
+"body": "Projection method is set in ISO 5456-2, dimensioning in ISO 129-1, line types in ISO 128. Each dimension goes in one place only, on the view that shows the feature best. Sheet sizes (ISO 5457) are A-series: each size is half the area of the previous one.",
+"example": "A0 is 841×1189 mm, about 1 m². A3 is A0 halved three times: 297×420 mm, 0.125 m². An A3 sheet at 1:2 shows a 400 mm part at 200 mm.",
+"check": "ISO 128, ISO 129-1, ISO 5456-2, ISO 5457, ISO 7200"
+},
+{
+"date": "2026-12-20",
+"type": "quiz",
+"tag": "Learn",
+"title": "Which size is 297×420 mm?",
+"body": "Tap an answer.",
+"options": [
+"A4",
+"A3",
+"A2"
+],
+"answer": 1,
+"explain": "A4 is 210×297 mm; doubling the area gives A3 at 297×420 mm."
 }
 ]
