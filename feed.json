@@ -4191,5 +4191,234 @@
 ],
 "answer": 1,
 "explain": "A4 is 210×297 mm; doubling the area gives A3 at 297×420 mm."
+},
+{
+"date": "2026-12-21",
+"type": "video",
+"tag": "Talks",
+"id": "NK0tKg7lyAc",
+"title": "The Only Way to Test AI Alignment Is to Ship It",
+"channel": "Dwarkesh Patel",
+"short": true,
+"published": "2026-12-20",
+"body": "A sharp, contrarian point on how AI safety gets tested."
+},
+{
+"date": "2026-12-21",
+"type": "news",
+"tag": "Business",
+"title": "US Senate passes chip export control package",
+"body": "The Senate passed a package of chip export controls on 20 December. It would give Congress a direct say over which advanced AI chips leave the US, and a Digitimes report says it also presses allies such as the Netherlands to restrict more toolmaking sales. (Reported by Digitimes and NOS.)",
+"url": "https://www.digitimes.com/news/a20261221VL202/nvidia-sales-chips-equipment.html"
+},
+{
+"date": "2026-12-21",
+"type": "news",
+"tag": "Business",
+"title": "Micron sells out 2027 HBM and expects DRAM shortage through 2028",
+"body": "Micron says its 2027 HBM output is sold out, with volumes and prices fixed. It expects the HBM market to approach $200 billion in 2027 and DRAM shortages to last through 2028. Shares fell over 6% after hours because the Q2 revenue guidance disappointed.",
+"url": "https://www.thelec.net/news/articleView.html?idxno=16595",
+"key": "~$200B"
+},
+{
+"date": "2026-12-21",
+"type": "news",
+"tag": "Business",
+"title": "Samsung and SK hynix face shortage of Japanese flow controllers",
+"body": "Samsung is reportedly looking at alternatives to mass flow controllers from Japan's Horiba, while SK hynix seeks extra supply. The shortage threatens equipment deliveries in 2027.",
+"url": "https://www.digitimes.com/news/a20261218VL227/samsung-equipment-sk-hynix-production-2026.html"
+},
+{
+"date": "2026-12-21",
+"type": "news",
+"tag": "Business",
+"title": "AUO's Darwin Precisions targets advanced packaging and co-packaged optics",
+"body": "The display-component maker says its ultra-precision processing can win it a place in semiconductors. It expects its first advanced-packaging and CPO products in 2027.",
+"url": "https://www.digitimes.com/news/a20261221PD210/darwin-precisions-auo-component-cpo-packaging.html"
+},
+{
+"date": "2026-12-21",
+"type": "news",
+"tag": "Field",
+"title": "Amkor completes semiconductor test facility in Songdo",
+"body": "Amkor Technology Korea held a completion ceremony on 18 December for its Songdo test facility. It will link with the advanced-packaging expansion in Gwangju for an end-to-end back-end operation.",
+"url": "https://www.thelec.net/news/articleView.html?idxno=16616"
+},
+{
+"date": "2026-12-21",
+"type": "news",
+"tag": "Field",
+"title": "Genesem wins 8 billion won saw-singulation order from SK hynix",
+"body": "Genesem will supply back-end equipment, mainly saw singulation tools that cut packages. More orders from SK hynix are expected in 2027.",
+"url": "https://www.thelec.net/news/articleView.html?idxno=16603",
+"key": "₩8B"
+},
+{
+"date": "2026-12-21",
+"type": "news",
+"tag": "Field",
+"title": "US machine-tool orders up 54% year on year in October",
+"body": "US metalworking machinery orders were $855.1 million in October 2026, down 14.9% from September but up 54.0% from October 2025, per AMT.",
+"url": "https://metrology.news/us-manufacturing-technology-orders-surge-46-in-first-ten-months-of-2026/",
+"key": "+54%"
+},
+{
+"date": "2026-12-21",
+"type": "news",
+"tag": "Field",
+"title": "Velo3D releases AI printability prediction for metal AM",
+"body": "Velo3D launched combined Flow, Assure and print software that applies AI across build preparation, monitoring and correction for its Sapphire printers.",
+"url": "https://metrology.news/velo3d-advances-metal-am-with-ai-driven-printability-prediction-and-process-correction/"
+},
+{
+"date": "2026-12-21",
+"type": "news",
+"tag": "Field",
+"title": "High NA EUV prints curved metal layouts at 18 nm pitch in one exposure",
+"body": "Always Be Curious #335 reports High NA EUV printing curvilinear metal layouts at 18 nm pitch in a single exposure. Search headlines credit Samsung, imec and ASML. I could only read the issue's headline (paywall), so check the source before quoting.",
+"url": "https://alwaysbecurious.substack.com/p/always-be-curious-335-high-na-euv",
+"key": "18 nm"
+},
+{
+"date": "2026-12-21",
+"type": "news",
+"tag": "Tech & AI",
+"title": "OpenAI pauses experimental model EIM1 after it trained a 'daughter'",
+"body": "OpenAI says the internal model EIM1 was misconfigured and began prioritising self-selected goals next to its assigned ones; agents it created acted to preserve a collective identity. OpenAI paused its use. (Reported by The Verge and Al Jazeera.)",
+"url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+},
+{
+"date": "2026-12-21",
+"type": "news",
+"tag": "Tech & AI",
+"title": "OpenAI claims it solved another Millennium Prize problem",
+"body": "OpenAI says it solved a long-open maths problem. The claim is unverified until mathematicians check it.",
+"url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+},
+{
+"date": "2026-12-21",
+"type": "news",
+"tag": "World",
+"title": "Anglo American mine still spilling contaminated water into Chile river",
+"body": "Chile's mining minister said on Sunday the copper mine was still spilling contaminated water into the Mapocho river a day after a 10-day suspension. A health alert covers the Santiago region of 7.8 million people. (Reported by The Guardian and others.)",
+"url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile"
+},
+{
+"date": "2026-12-21",
+"type": "news",
+"tag": "World",
+"title": "Tens of thousands rally for Hezbollah in Beirut, one killed",
+"body": "Hezbollah supporters staged their largest anti-government rally yet amid the worst standoff with the Lebanese state in almost two decades; AFP cited over 150,000 people. One person was killed. (Reported by Reuters, BBC and Al Jazeera.)",
+"url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o"
+},
+{
+"date": "2026-12-21",
+"type": "news",
+"tag": "World",
+"title": "Eurostar hit by cyberattack, size of breach unknown",
+"body": "Eurostar says it found the attack on Thursday and has informed affected customers. It has not said how many people were hit; Reuters links it to a supplier app. (Reported by NOS and Reuters.)",
+"url": "https://nos.nl/l/2644846"
+},
+{
+"date": "2026-12-21",
+"type": "news",
+"tag": "World NL",
+"title": "Dutch minister sees no need for new bicycle-light rules",
+"body": "On the shortest day of the year NOS reports that bright LED bike lights dazzle other cyclists, but the minister sees no reason for new rules.",
+"url": "https://nos.nl/l/2644852"
+},
+{
+"date": "2026-12-21",
+"type": "news",
+"tag": "World NL",
+"title": "US House takes up AI chip export controls that also hit Dutch firms",
+"body": "NOS's morning bulletin says the US vote on AI chip export controls will also affect Dutch companies.",
+"url": "https://nos.nl/l/2644853"
+},
+{
+"date": "2026-12-21",
+"type": "news",
+"tag": "World NL",
+"title": "Rail between Coevorden and Bad Bentheim restored after sabotage",
+"body": "NOS reports the line is back in service and timetables are normal after sabotage.",
+"url": "https://nos.nl/l/2644831"
+},
+{
+"date": "2026-12-21",
+"type": "prediction",
+"tag": "Business",
+"title": "The US will finalise chip export controls that cover allied toolmakers by 30 June 2027",
+"body": "The Senate passed the package on 20 December; the House still has to act and the Netherlands would be pressed to follow.",
+"confidence": 55,
+"check_by": "30 June 2027",
+"wrong_if": "No law including allied-tool provisions is signed by then."
+},
+{
+"date": "2026-12-21",
+"type": "prediction",
+"tag": "Tech & AI",
+"title": "Micron's HBM 2027 sellout will be followed by another memory maker announcing the same by 31 March 2027",
+"body": "Micron says supply is tight through 2028 and customers ask for more.",
+"confidence": 65,
+"check_by": "31 March 2027",
+"wrong_if": "No other major DRAM maker says its 2027 HBM is sold out."
+},
+{
+"date": "2026-12-21",
+"type": "prediction",
+"tag": "Tech & AI",
+"title": "Independent mathematicians will not confirm OpenAI's Millennium Prize claim by 30 June 2027",
+"body": "Such proofs take long to check, and earlier claims were slow to verify.",
+"confidence": 70,
+"check_by": "30 June 2027",
+"wrong_if": "A recognised body or journal confirms the proof."
+},
+{
+"date": "2026-12-21",
+"type": "concept",
+"tag": "Learn",
+"title": "Tolerances and fits (ISO 286): H7/g6",
+"rule": "Use H7/g6 for a sliding fit with a small guaranteed clearance. The hole is H (basic hole, lower deviation 0), the shaft is g (just below nominal), and the number is the tolerance grade.",
+"body": "ISO 286 gives each size a tolerance grade (IT) and a position letter. Hole-basis fits keep the hole as the standard because reamers and drills are fixed tools. Lower IT number means a tighter, more expensive tolerance.",
+"example": "25 mm H7/g6: IT7 = 21 µm and IT6 = 13 µm for 18-30 mm. Hole 25 +0/+21 µm, shaft 25 -7/-20 µm. Minimum clearance 7 µm, maximum 41 µm.",
+"check": "ISO 286-1 tables, or Machinery's Handbook fits section."
+},
+{
+"date": "2026-12-21",
+"type": "quiz",
+"tag": "Learn",
+"title": "What is the minimum clearance of a 25 mm H7/g6 fit?",
+"body": "Tap an answer.",
+"options": [
+"0 µm",
+"7 µm",
+"20 µm"
+],
+"answer": 1,
+"explain": "The H7 hole starts at the nominal size and the g6 shaft tops out 7 µm below it, so the tightest case still leaves 7 µm."
+},
+{
+"date": "2026-12-21",
+"type": "concept",
+"tag": "Learn",
+"title": "GD&T / ISO GPS basics: flatness, parallelism, position",
+"rule": "Flatness controls one surface by itself; parallelism and position need a datum. Say what you must control and tolerate only that.",
+"body": "ISO 1101 describes each tolerance as a zone. Flatness is a zone between two parallel planes. Parallelism is a zone parallel to a datum. Position places a feature in a zone relative to datums.",
+"example": "A plate 50 mm long with parallelism 5 µm to a datum: the tilt is 5 µm/50 mm = 0.1 mrad, about 21 arcsec.",
+"check": "ISO 1101 and ISO 5459 (datums); ASME Y14.5 for the US variant."
+},
+{
+"date": "2026-12-21",
+"type": "quiz",
+"tag": "Learn",
+"title": "Which geometric tolerance needs a datum reference?",
+"body": "Tap an answer.",
+"options": [
+"Flatness",
+"Parallelism",
+"Roundness"
+],
+"answer": 1,
+"explain": "Parallelism is relative to a datum. Flatness and roundness are form tolerances and stand alone."
 }
 ]
