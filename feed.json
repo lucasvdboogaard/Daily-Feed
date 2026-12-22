@@ -4420,5 +4420,336 @@
 ],
 "answer": 1,
 "explain": "Parallelism is relative to a datum. Flatness and roundness are form tolerances and stand alone."
+},
+{
+"date": "2026-12-22",
+"type": "video",
+"tag": "Talks",
+"id": "3nAJje4NWtI",
+"title": "A 2018 Warning About AI That Came True",
+"channel": "Dwarkesh Patel",
+"short": true,
+"published": "2026-12-22"
+},
+{
+"date": "2026-12-22",
+"type": "video",
+"tag": "Design",
+"id": "RAGtVZFqOHI",
+"title": "The Paper That Helped Prove No-Cloning",
+"channel": "Mechanical Stan",
+"short": true,
+"published": "2026-12-22"
+},
+{
+"date": "2026-12-22",
+"type": "video",
+"tag": "Design",
+"id": "YM9yP53iV9c",
+"title": "Which Shape Wins?",
+"channel": "Mechanical Stan",
+"short": true,
+"published": "2026-12-21"
+},
+{
+"date": "2026-12-22",
+"type": "video",
+"tag": "Design",
+"id": "y32zDisbkLo",
+"title": "When the hum and the bass share 60 Hz",
+"channel": "Mechanical Stan",
+"short": true,
+"published": "2026-12-21"
+},
+{
+"date": "2026-12-22",
+"type": "video",
+"tag": "Design",
+"id": "0I0Yw5lHCUc",
+"title": "Could a Laser Copy a Photon?",
+"channel": "Mechanical Stan",
+"short": true,
+"published": "2026-12-21"
+},
+{
+"date": "2026-12-22",
+"type": "video",
+"tag": "Design",
+"id": "wWpWECWvf1Y",
+"title": "The Clock That Cancels",
+"channel": "Mechanical Stan",
+"short": true,
+"published": "2026-12-21"
+},
+{
+"date": "2026-12-22",
+"type": "news",
+"tag": "Business",
+"title": "US Congress passes the MATCH Act on chip-equipment exports to China",
+"body": "Congress has approved the MATCH Act, tightening export rules for chipmaking equipment going to China; it now awaits the president's signature. The Dutch prime minister Rob Jetten condemned it, and ASML says it stays concerned about the consequences. Advanced thermocompression and hybrid bonders for HBM are among the tools targeted. (Reported by NOS, DutchNews and TheElec.)",
+"url": "https://www.dutchnews.nl/2026/12/jetten-slams-us-chip-bill-as-congress-backs-asml-curbs/"
+},
+{
+"date": "2026-12-22",
+"type": "news",
+"tag": "Business",
+"title": "ASML keeps plan to grow DUV immersion capacity 30% in 2027",
+"body": "ASML says it sticks to its plan to expand production capacity for DUV immersion systems by 30 percent in 2027, despite the MATCH Act.",
+"url": "https://ioplus.nl/en/posts/asml-sticks-to-production-plans-despite-the-match-act",
+"key": "+30%"
+},
+{
+"date": "2026-12-22",
+"type": "news",
+"tag": "Business",
+"title": "Samsung and SK Hynix licences for China fabs expire on 31 December",
+"body": "US licences that let Samsung and SK Hynix ship chipmaking equipment to their Chinese factories expire on 31 December. Their plans to upgrade memory production in China are in doubt, even though the passed legislation includes a proposed exemption.",
+"url": "https://www.digitimes.com/news/a20261222VL226/sk-hynix-samsung-nand-equipment-plant.html"
+},
+{
+"date": "2026-12-22",
+"type": "news",
+"tag": "Business",
+"title": "Quantum Systems reaches $11bn valuation with fresh funding",
+"body": "European drone maker Quantum Systems has raised new funding at a valuation of $11 billion. (Reported by Sifted and one other source.)",
+"url": "https://sifted.eu/articles/quantum-systems-hits-11bn-valuation-with-fresh-funding/",
+"key": "$11bn"
+},
+{
+"date": "2026-12-22",
+"type": "news",
+"tag": "Business",
+"title": "GlobalWafers has nearly sold out its 2027 wafer capacity",
+"body": "GlobalWafers' chair said on 21 December that demand for silicon wafers exceeds earlier expectations and almost all 2027 capacity across wafer sizes is sold. Micron is investing US$500 million.",
+"url": "https://www.digitimes.com/news/a20261222PD200/globalwafers-capacity-micron-demand-2027.html"
+},
+{
+"date": "2026-12-22",
+"type": "news",
+"tag": "Field",
+"title": "Samsung forecast to lead HBM shipments with 40% share in 2027",
+"body": "Counterpoint Research projects Samsung will overtake SK hynix as the largest HBM supplier by shipments next year, as its sixth-generation HBM4 ramps up.",
+"url": "https://www.thelec.net/news/articleView.html?idxno=16650",
+"key": "40%"
+},
+{
+"date": "2026-12-22",
+"type": "news",
+"tag": "Field",
+"title": "Samsung unveils its own optical engine for co-packaged optics",
+"body": "Samsung has shown an in-house optical engine for co-packaged optics (CPO), a move to compete with TSMC in silicon photonics for AI data centres.",
+"url": "https://www.digitimes.com/news/a20261222VL217/samsung-tsmc-photonics-data-silicon.html"
+},
+{
+"date": "2026-12-22",
+"type": "news",
+"tag": "Field",
+"title": "Cubixel plans mass production of holographic inspection for advanced packaging",
+"body": "Korean maker Cubixel is moving to mass production of holographic inspection equipment, developed with Samsung, that can inspect stacked semiconductor structures in a single scan.",
+"url": "https://www.thelec.net/news/articleView.html?idxno=16644"
+},
+{
+"date": "2026-12-22",
+"type": "news",
+"tag": "Field",
+"title": "Nearfield Instruments and IBM team up on metrology for 3D nanostack transistors",
+"body": "Dutch metrology company Nearfield Instruments signed a joint development agreement with IBM to develop non-destructive in-line metrology for IBM's nanostack, described as the first known 3D transistor design.",
+"url": "https://metrology.news/nearfield-instruments-and-ibm-target-metrology-challenges-of-3d-nanostack-technology/"
+},
+{
+"date": "2026-12-22",
+"type": "news",
+"tag": "Field",
+"title": "Metal 3D printing could put different magnetic zones in one part",
+"body": "A Nature Perspective by researchers from Monash and Cambridge argues that metal additive manufacturing could give different regions of one part different properties, instead of uniform properties end to end.",
+"url": "https://3dprintingindustry.com/news/metal-3d-printing-could-put-magnetic-zones-in-one-part-290612/"
+},
+{
+"date": "2026-12-22",
+"type": "news",
+"tag": "Tech & AI",
+"title": "Anthropic launches Claude 5.6 Sonnet and Opus with tighter safeguards",
+"body": "Anthropic released Claude Sonnet 5.6 and Opus 5.6 at unchanged prices, with major capability gains and stricter safeguards, which some users report block certain research tasks. (Reported by Reuters and Simon Willison.)",
+"url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+},
+{
+"date": "2026-12-22",
+"type": "news",
+"tag": "Tech & AI",
+"title": "FT: Anthropic expects self-improving AI by next summer",
+"body": "Reuters, citing the Financial Times, reports Anthropic expects self-improving AI to arrive by next summer. I could not open the full article, so treat details as unverified.",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWUk2My1xWGlLUG1Pdmc5d3VpcjhKc25WZ1padk12dGhPS3dRczFoWXVFYlVJd18ycVdkbnE1cW95WFY3b3NjaGpRbzdPaWxFTFdFMHFObGk3eTc1SXpveldLUUItTFZNQ2c0enNPakxQdFdiVFRRYmo0MVA1cU5jazFwMWdES2ZZVFBuWFRhOEVmVVVLSGZ4dXFKOGpyQ3A4RE5PdjdueXZTckVWWmpBSldtOHF6UQ?oc=5"
+},
+{
+"date": "2026-12-22",
+"type": "news",
+"tag": "Tech & AI",
+"title": "Google admits AI search is sending 'far fewer people' to websites",
+"body": "A now-deleted Google Cloud blog post from 15 December acknowledged that AI search features reduce traffic to the websites they draw from.",
+"url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+},
+{
+"date": "2026-12-22",
+"type": "news",
+"tag": "Tech & AI",
+"title": "Robots install 600 solar panels per day in US solar farms",
+"body": "Ars Technica reports that one robot can install 600 solar panels per day working with a human coworker, as US solar growth faces a labour shortage.",
+"url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+"key": "600/day"
+},
+{
+"date": "2026-12-22",
+"type": "news",
+"tag": "World NL",
+"title": "Philips settles US sleep apnoea case for $335 million",
+"body": "Philips reached a final agreement with US justice authorities over its faulty sleep apnoea devices; the settlement costs $335 million (about €288 million). Its US subsidiary was also criminally charged. (Reported by NOS and DutchNews.)",
+"url": "https://nos.nl/l/2644975",
+"key": "$335M"
+},
+{
+"date": "2026-12-22",
+"type": "news",
+"tag": "World NL",
+"title": "Dutch law firm NautaDutilh hit by cyberattack",
+"body": "Amsterdam law firm NautaDutilh was hit by a cyberattack on 14 December; an unauthorised party accessed part of its Microsoft 365 environment, and client data may be exposed. (Reported by NOS and NL Times.)",
+"url": "https://nltimes.nl/2026/12/22/dutch-law-firm-nautadutilh-hit-cyberattack-client-data-potentially-exposed"
+},
+{
+"date": "2026-12-22",
+"type": "news",
+"tag": "World NL",
+"title": "Consumer group tells Dutch users to avoid Meta's AI assistant in WhatsApp",
+"body": "The Consumentenbond warns people not to use Muse, the AI assistant integrated into WhatsApp this month.",
+"url": "https://www.dutchnews.nl/2026/12/dont-use-metas-new-ai-agent-in-whatsapp-consumer-group-warns/"
+},
+{
+"date": "2026-12-22",
+"type": "news",
+"tag": "World",
+"title": "Serbia blast death toll rises to 20",
+"body": "The death toll from the factory explosion in Serbia has reached 20. Authorities have not ruled out sabotage; the Kremlin calls accusations of Russian involvement baseless. (Reported by BBC and one other source.)",
+"url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o"
+},
+{
+"date": "2026-12-22",
+"type": "news",
+"tag": "World",
+"title": "Brussels completes €45bn payout to Ukraine",
+"body": "The EU has completed its €45 billion payout to Ukraine, and leaders are preparing another multibillion-euro loan for 2027.",
+"url": "https://www.politico.eu/article/brussels-completes-e45b-payout-to-cash-strapped-ukraine/",
+"key": "€45B"
+},
+{
+"date": "2026-12-22",
+"type": "news",
+"tag": "World",
+"title": "Ukraine hits first Russian target with homegrown ballistic missile",
+"body": "Zelensky says Ukraine's FP-7 ballistic missile has hit its first Russian target. Politico notes the ukrainian-made interceptor is relied upon by Europe's Freyja missile shield programme.",
+"url": "https://www.politico.eu/article/ukraine-hit-first-russian-target-with-homegrown-ballistic-missile-zelenskyy-says/"
+},
+{
+"date": "2026-12-22",
+"type": "news",
+"tag": "World",
+"title": "US FTC sues Roblox and its CEO over child-safety claims",
+"body": "The US Federal Trade Commission is suing Roblox and its CEO, accusing the platform of prioritising revenue over child safety.",
+"url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo"
+},
+{
+"date": "2026-12-22",
+"type": "news",
+"tag": "World",
+"title": "Senegal secures $2bn IMF rescue",
+"body": "Senegal has secured a $2 billion IMF programme, paving the way for debt restructuring.",
+"url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVE1hT01oa2hGMFlDRkhJWUkwaWNOX1lFZ1VnUmNVb3h3V3FhaDRqbkU0enJaRC1rMDFoS2NBSzFWQlhwYUJlYVBOblBiR0lXRVAtUjlPVHlNMExiSndPdjh5SDBsSjFKWktoUUdKU25tYUgwSEdUa3ZfZ0EzZkNQdUhPVmk2ZXlKckstRjViWTl1NjNEMWZQeGV1WE5Nek14LU52Wi1CVFFnWldMVFp0Vk5JSWxiTWNzRzVwbEdUM0JXVVNXT1E?oc=5",
+"key": "$2bn"
+},
+{
+"date": "2026-12-22",
+"type": "prediction",
+"tag": "Business",
+"title": "The MATCH Act becomes US law by 15 January 2027",
+"body": "Congress passed it and TheElec says it awaits the president's signature; presidents rarely veto bills with big bipartisan majorities.",
+"confidence": 85,
+"check_by": "15 January 2027",
+"wrong_if": "It is vetoed or still unsigned on that date."
+},
+{
+"date": "2026-12-22",
+"type": "prediction",
+"tag": "Business",
+"title": "Samsung and SK Hynix get their China-fab licences extended or replaced before 31 January 2027",
+"body": "Washington has so far kept these fabs supplied and the legislation includes a proposed exemption, but the 31 December deadline is close.",
+"confidence": 60,
+"check_by": "31 January 2027",
+"wrong_if": "Either company reports shipments halted for China fabs."
+},
+{
+"date": "2026-12-22",
+"type": "prediction",
+"tag": "Business",
+"title": "ASML repeats its +30% DUV immersion capacity plan for 2027 at Q4 results",
+"body": "It reaffirmed the plan after the MATCH Act; a reversal needs a new shock.",
+"confidence": 65,
+"check_by": "31 January 2027",
+"wrong_if": "ASML cuts or drops the 30% figure."
+},
+{
+"date": "2026-12-22",
+"type": "prediction",
+"tag": "Tech & AI",
+"title": "Anthropic publicly shows a model doing most of its own successor's research by 30 September 2027",
+"body": "The FT reportedly says Anthropic expects self-improving AI by next summer; such timelines usually slip and 'most' is a high bar.",
+"confidence": 20,
+"check_by": "30 September 2027",
+"wrong_if": "No such announcement or demonstration is made."
+},
+{
+"date": "2026-12-22",
+"type": "concept",
+"tag": "Learn",
+"title": "Design for milling and turning",
+"rule": "Pocket depth up to about 4x the cutter diameter, internal corner radius at least the cutter radius (draw it a bit bigger), and turned parts up to about 4x diameter long without extra support.",
+"body": "A round cutter cannot make a sharp internal corner, and a long thin cutter or workpiece bends away under the cutting force. So keep pockets shallow compared to the tool, give every internal corner a radius, and avoid deep narrow slots. Each extra tool change or setup costs money.",
+"example": "A 24 mm deep pocket needs a cutter of at least 6 mm (24/4). Its radius is 3 mm, so draw the internal corners at R3.5 or more. A 12 mm diameter shaft is easy to turn up to roughly 48 mm long unsupported.",
+"check": "Machinery's Handbook (milling and turning chapters); the machining design guidelines of your workshop or supplier."
+},
+{
+"date": "2026-12-22",
+"type": "quiz",
+"tag": "Learn",
+"title": "What internal corner radius works for a 30 mm deep pocket with a standard 4:1 cutter?",
+"body": "Tap an answer.",
+"options": [
+"R0.5",
+"R4 or larger",
+"Sharp corner, no radius"
+],
+"answer": 1,
+"explain": "At 4:1, 30 mm depth needs a cutter of at least 7.5 mm, so use an 8 mm cutter whose radius is 4 mm. A sharp internal corner is not possible with a rotating cutter."
+},
+{
+"date": "2026-12-22",
+"type": "concept",
+"tag": "Learn",
+"title": "Sheet metal and 3D-printed parts for prototypes",
+"rule": "Sheet metal: inner bend radius about equal to thickness, holes at least 2x thickness from edges and at least 2.5x thickness plus the radius from a bend line. FDM printing: walls at least 2 nozzle widths and clearance holes drawn 0.2-0.3 mm larger.",
+"body": "Sheet metal stretches at a bend and distorts holes near it. A 3D-printed part has layer lines and holes often print slightly small. Use sheet metal for flat brackets and covers, and 3D print for odd shapes you iterate weekly. These are typical values and they vary by material and machine.",
+"example": "2 mm aluminium sheet: inner radius about 2 mm, holes at least 4 mm from the edge, and at least 2.5x2 + 2 = 7 mm from the bend line. A 0.4 mm nozzle prints walls of at least 0.8 mm.",
+"check": "The design guides of your sheet-metal supplier and printer manufacturer; the Machinery's Handbook sheet-metal section."
+},
+{
+"date": "2026-12-22",
+"type": "quiz",
+"tag": "Learn",
+"title": "1.5 mm sheet, inner bend radius 1.5 mm: how far from the bend line should a hole be, using 2.5t + R?",
+"body": "Tap an answer.",
+"options": [
+"1.5 mm",
+"5.25 mm",
+"12 mm"
+],
+"answer": 1,
+"explain": "2.5 x 1.5 + 1.5 = 5.25 mm. Closer holes distort into ovals when the sheet is bent."
 }
 ]
