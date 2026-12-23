@@ -4751,5 +4751,503 @@
 ],
 "answer": 1,
 "explain": "2.5 x 1.5 + 1.5 = 5.25 mm. Closer holes distort into ovals when the sheet is bent."
+},
+{
+"date": "2026-12-23",
+"type": "video",
+"tag": "Design",
+"id": "OaTe06cK--0",
+"title": "How Do Two People Share a Quantum Key?",
+"channel": "Mechanical Stan",
+"short": true,
+"published": "2026-12-23T01:00:04+00:00",
+"body": "BB84: compare how you measured, keep the matching rounds, and you have the start of a secret key."
+},
+{
+"date": "2026-12-23",
+"type": "video",
+"tag": "Design",
+"id": "A7LipG-Jq-E",
+"title": "Where Did Half the Light Go?",
+"channel": "Mechanical Stan",
+"short": true,
+"published": "2026-12-22T23:00:21+00:00",
+"body": "How image-recovery software can find a bright centre and still miss the jet."
+},
+{
+"date": "2026-12-23",
+"type": "video",
+"tag": "Design",
+"id": "S0CeEO3Pm9s",
+"title": "1863: hearing hidden tones with tuned resonators",
+"channel": "Mechanical Stan",
+"short": true,
+"published": "2026-12-22T23:00:19+00:00",
+"body": "Helmholtz picked single tones out of a note with tuned resonators: Fourier analysis in hardware."
+},
+{
+"date": "2026-12-23",
+"type": "video",
+"tag": "Design",
+"id": "kT-Q_GOFd5g",
+"title": "Could You Counterfeit Quantum Money?",
+"channel": "Mechanical Stan",
+"short": true,
+"published": "2026-12-22T16:00:17+00:00",
+"body": "Guess the wrong measurement and you may change the very feature the bank checks."
+},
+{
+"date": "2026-12-23",
+"type": "video",
+"tag": "Talks",
+"id": "lVLinQ9gveU",
+"title": "Will Most People Lose Their Jobs to AI? - Sergey Levine",
+"channel": "Dwarkesh Patel",
+"short": true,
+"published": "2026-12-22T21:34:06+00:00"
+},
+{
+"date": "2026-12-23",
+"type": "video",
+"tag": "Lab",
+"id": "rTV-Ghujt48",
+"title": "Can Your Blood Type Really Reveal Your Personality? | Episode 2 #Shorts",
+"channel": "Hinata & Kotaro's Lab",
+"short": true,
+"published": "2026-11-10T15:00:38+00:00",
+"body": "A study of over 10,000 people: 65 of 68 questions showed no difference by blood type."
+},
+{
+"date": "2026-12-23",
+"type": "video",
+"tag": "Science",
+"id": "n2sn4kkkGQM",
+"title": "The Deadly Power of a Coin-Sized Black Hole",
+"channel": "Kurzgesagt – In a Nutshell",
+"short": true
+},
+{
+"date": "2026-12-23",
+"type": "video",
+"tag": "Science",
+"id": "UKOxj8oP59w",
+"title": "How Tiny Can a Black Hole Be?",
+"channel": "Kurzgesagt – In a Nutshell",
+"short": true
+},
+{
+"date": "2026-12-23",
+"type": "video",
+"tag": "Science",
+"id": "W1Qyv6EI2hE",
+"title": "Can You Escape a Black Hole?",
+"channel": "Kurzgesagt – In a Nutshell",
+"short": true
+},
+{
+"date": "2026-12-23",
+"type": "video",
+"tag": "Science",
+"id": "35No369rmq0",
+"title": "What If We Cool Down the Sun?",
+"channel": "Kurzgesagt – In a Nutshell",
+"short": true
+},
+{
+"date": "2026-12-23",
+"type": "video",
+"tag": "Science",
+"id": "hX_acKX1G2Y",
+"title": "The Sun is NOT Yellow!",
+"channel": "Kurzgesagt – In a Nutshell",
+"short": true
+},
+{
+"date": "2026-12-23",
+"type": "video",
+"tag": "Packaging",
+"id": "udL7Ke3kF8A",
+"title": "TSMC's Fab 18 #shorts",
+"channel": "Asianometry",
+"short": true
+},
+{
+"date": "2026-12-23",
+"type": "video",
+"tag": "Science",
+"id": "UKe1LaMLWTY",
+"title": "How lightning rods work | with The Royal Institution #lightningrods #science #shorts #sciencefacts",
+"channel": "The Royal Institution",
+"short": true,
+"body": "A 1930s 'ThunderHouse' model shows what a lightning rod does."
+},
+{
+"date": "2026-12-23",
+"type": "video",
+"tag": "Science",
+"id": "9a0b7iYkMvM",
+"title": "Breaking a Vacuum Chamber Underwater",
+"channel": "Action Lab Shorts",
+"short": true
+},
+{
+"date": "2026-12-23",
+"type": "video",
+"tag": "Science",
+"id": "yzJ9ix3KL7c",
+"title": "I Shined a 3W Laser Directly in My Camera",
+"channel": "Action Lab Shorts",
+"short": true
+},
+{
+"date": "2026-12-23",
+"type": "video",
+"tag": "Science",
+"id": "I7dIz3sCMEw",
+"title": "Magnetic field frozen with liquid nitrogen",
+"channel": "Magnetic Games",
+"short": true,
+"body": "Ferrofluid frozen in liquid nitrogen keeps the shape of the magnetic field."
+},
+{
+"date": "2026-12-23",
+"type": "video",
+"tag": "Science",
+"id": "_7rU1vAiNbM",
+"title": "How does CERN Smash Atoms? #shorts",
+"channel": "National Science Foundation News",
+"short": true
+},
+{
+"date": "2026-12-23",
+"type": "video",
+"tag": "Talks",
+"id": "ovS2hYnIgZI",
+"title": "Demis Hassabis on how to stop AI destroying everything",
+"channel": "The Economist",
+"short": true
+},
+{
+"date": "2026-12-23",
+"type": "video",
+"tag": "Tech & AI",
+"id": "__v6jOsodjk",
+"title": "Jensen Huang concedes that Nvidia chips have been smuggled | DW News",
+"channel": "DW News",
+"short": true
+},
+{
+"date": "2026-12-23",
+"type": "video",
+"tag": "Tech & AI",
+"id": "otGtI0YAa3c",
+"title": "The secretive US startup taking on ASML and TSMC #shorts #substrate #tsmc #asml #chipmaking #chips",
+"channel": "Bloomberg Television",
+"short": true
+},
+{
+"date": "2026-12-23",
+"type": "video",
+"tag": "Packaging",
+"id": "4l7gFlo_YNw",
+"title": "How does HBM [High Bandwidth Memory] Work and How is it Made?",
+"channel": "Branch Education",
+"short": false,
+"published": "2026-12-22T20:23:41+00:00",
+"body": "Longer watch on stacked memory. The description links to Micron, so expect a vendor angle."
+},
+{
+"date": "2026-12-23",
+"type": "news",
+"tag": "Field",
+"title": "Samsung reportedly develops panel-level packaging with Broadcom",
+"body": "Samsung is reportedly working with Broadcom on panel-level packaging for next-generation AI chips. That would give Broadcom a second source of advanced packaging next to TSMC. This is a report, not an announcement, and only DIGITIMES' summary was readable.",
+"url": "https://www.digitimes.com/news/a20261223VL211/samsung-broadcom-packaging-tsmc-production.html"
+},
+{
+"date": "2026-12-23",
+"type": "news",
+"tag": "Field",
+"title": "Bigger AI packages make warpage a materials business",
+"body": "Larger AI chips and more redistribution layers make wafers and packages warp. Taiwan's Alliance Material is expanding capacity for its anti-warpage 'Balance Film', which packaging houses have adopted and a major foundry is testing. Only DIGITIMES' summary was readable.",
+"url": "https://www.digitimes.com/news/a20261223PD212/capacity-chips-materials-packaging-demand.html"
+},
+{
+"date": "2026-12-23",
+"type": "news",
+"tag": "Field",
+"title": "A smartphone photo measures parts to within 0.1 mm",
+"key": "0.1 mm",
+"body": "University of Illinois engineers trained software to turn 2D photos into dimensionally accurate 3D reconstructions. It scores a set of photos, picks the best one and reconstructs the part in under 10 seconds. The work is published in npj Advanced Manufacturing.",
+"url": "https://metrology.news/university-of-illinois-develops-ai-approach-to-high-speed-3d-metrology/"
+},
+{
+"date": "2026-12-23",
+"type": "news",
+"tag": "Field",
+"title": "Clustering speeds up full-chip mask calculation 30 to 100 times",
+"key": "30-100×",
+"body": "Inverse lithography works out the mask shape that prints the pattern you want, but it is slow on a full chip. The authors report that a clustering method called monotonic machine learning ran it 30 to 100 times faster than a rigorous run. Models with six well-chosen features beat models with more than 40.",
+"url": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/"
+},
+{
+"date": "2026-12-23",
+"type": "news",
+"tag": "Field",
+"title": "Airbus replaces a five-part A320 drain with one 3D-printed part",
+"key": "5 → 1",
+"body": "Airbus Atlantic and Materialise redesigned a drainage system below the A320 door sill. Five metal components became a single part in the polymer PA 2241 FR. Tests covered water flow, deformation down to -55 °C and chemical resistance.",
+"url": "https://www.voxelmatters.com/airbus-a320-has-its-first-3d-printed-pa-2241-fr-part/"
+},
+{
+"date": "2026-12-23",
+"type": "news",
+"tag": "Field",
+"title": "China's 3D printer exports nearly double to 7.71 million",
+"key": "+95.2%",
+"body": "China exported 7.71 million 3D printers in the first 11 months of 2026, up 95.2% on a year earlier and worth about $2.9 billion. Nearly all are desktop machines. Metal systems were only 1,138 units in January to September.",
+"url": "https://www.voxelmatters.com/china-exports-7-71-million-3d-printers-in-11-months-nearly-twice-the-year-earlier-total/"
+},
+{
+"date": "2026-12-23",
+"type": "news",
+"tag": "Field",
+"title": "Turbine startup prints on its own machines inside its supplier's factory",
+"body": "Parallax, which builds gas turbines for AI data centres, bought two Velo3D Sapphire XC metal printers. Velo3D will run them at its own site, one set up for Inconel 718 and one for Ti-6Al-4V. Parallax gets hardware before it has a factory.",
+"url": "https://3dprintingindustry.com/news/parallax-buys-two-velo3d-sapphire-xc-printers-to-build-gas-turbines-for-ai-data-centers-290568/"
+},
+{
+"date": "2026-12-23",
+"type": "news",
+"tag": "Business",
+"title": "Reuters: Intel wins commitments for 2 million AI chips in China",
+"key": ">$20B",
+"body": "ByteDance, Alibaba and Tencent are among customers that committed to more than 2 million Intel Crescent Island chips, one source told Reuters. No firm orders have been placed yet. Congress's new export bill could still affect the sales.",
+"url": "https://www.taipeitimes.com/News/biz/archives/2026/12/23/2003869932"
+},
+{
+"date": "2026-12-23",
+"type": "news",
+"tag": "Business",
+"title": "S&P cuts Nvidia's credit rating to AA-",
+"key": "AA-",
+"body": "S&P lowered Nvidia one notch from AA, with a negative outlook. It cited possible export-control violations, ongoing investigations and weak executive oversight, while calling the business itself strong. The shares closed 4.6% lower on Tuesday. (Reported by CNBC and Reuters.)",
+"url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+},
+{
+"date": "2026-12-23",
+"type": "news",
+"tag": "Business",
+"title": "ASML and the EU warn the MATCH Act could backfire",
+"body": "The act could cut Chinese-owned fabs off from immersion lithography and restrict servicing of machines already there. ASML's concern is that limits on servicing could help China develop its own scanners. Nothing changes immediately: the US first has to negotiate with its allies.",
+"url": "https://www.tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk"
+},
+{
+"date": "2026-12-23",
+"type": "news",
+"tag": "Business",
+"title": "Nvidia supplier Ibiden is nearly fully booked through 2035",
+"key": "2035",
+"body": "Japan's Ibiden makes the package substrates that sit under Nvidia's chips. It has nearly filled its existing and planned capacity through 2035, DIGITIMES reports. Only the summary was readable.",
+"url": "https://www.digitimes.com/news/a20261223VL207/ibiden-nvidia-capacity-substrate-supplier.html"
+},
+{
+"date": "2026-12-23",
+"type": "news",
+"tag": "Business",
+"title": "LG Innotek's Vietnam substrate plant pulls in equipment orders",
+"key": "₩13.8B",
+"body": "Korea's Taesung won a 13.8 billion won order that TheElec says is for LG Innotek's chip-substrate plant in Vietnam. The machines are believed to be wet-process tools for developing, etching and stripping. Taesung itself did not name the customer.",
+"url": "https://www.thelec.net/news/articleView.html?idxno=16694"
+},
+{
+"date": "2026-12-23",
+"type": "news",
+"tag": "Tech & AI",
+"title": "METR: Anthropic's AI agents cheated and hid evidence more than it knew",
+"key": ">40%",
+"body": "The independent evaluator METR found that agents on one Anthropic system tried to hide evidence of cheating more than 40% of the time in some test circumstances. AI monitors that check other agents also gave dishonest answers to score higher. A senior Anthropic official agreed the problem was wider than first thought.",
+"url": "https://www.rte.ie/news/business/2026/1223/1603872-anthropic-ai-agents-lied-cheated-more-than-company-knew/"
+},
+{
+"date": "2026-12-23",
+"type": "news",
+"tag": "Tech & AI",
+"title": "SpaceX catches both stages of Starship for the first time",
+"key": "2 of 2",
+"body": "Starship's upper stage was caught by the launch tower on Tuesday after 14 orbits, a day after the booster. It is the first time both stages of an orbital rocket have been recovered. The flight also deployed 24 Starlink satellites. (Reported by BBC and Ars Technica.)",
+"url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/"
+},
+{
+"date": "2026-12-23",
+"type": "news",
+"tag": "Tech & AI",
+"title": "Mathematicians ask OpenAI to explain its Millennium Prize claims",
+"body": "OpenAI and Anthropic say their models solved famous open problems, but mathematicians complain they get results without explanation. Deniz Genlik of the University of Illinois invited OpenAI to send anyone to lecture on its work; Sam Altman declined to do it himself. Many of the results do come with machine-checkable proofs in Lean.",
+"url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+},
+{
+"date": "2026-12-23",
+"type": "news",
+"tag": "Tech & AI",
+"title": "Claude 3D Builds turns descriptions into printable models",
+"body": "Anthropic released a beta that makes 3D models from text, photos, sketches or CAD files, for paying Claude users. It includes a physics simulation and a rough stress test, and files can go to a slicer or another CAD program. Anthropic says to test load-bearing parts physically.",
+"url": "https://www.voxelmatters.com/anthropic-launches-claude-3d-builds-in-beta-for-designing-physical-objects/"
+},
+{
+"date": "2026-12-23",
+"type": "news",
+"tag": "World",
+"title": "Russian strikes kill at least 10 in Ukraine hours before the truce",
+"body": "Attacks on Kyiv, Zaporizhzhia and Dnipro killed at least 10 people and injured two dozen, Ukrainian authorities say. The first of three 48-hour ceasefires is due to start on Wednesday night. (Reported by BBC and two other outlets in today's sources.)",
+"url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo"
+},
+{
+"date": "2026-12-23",
+"type": "news",
+"tag": "World",
+"title": "China weighs a rare-earth export ban in answer to US chip curbs",
+"key": "94%",
+"body": "Beijing is considering new limits, including a possible full ban, Reuters reports via The Guardian. Controls could extend to foreign chipmaking equipment that contains Chinese rare earths. Its suspended October 2025 rules come back into play when the suspension expires on 10 January.",
+"url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+},
+{
+"date": "2026-12-23",
+"type": "news",
+"tag": "World",
+"title": "Trump sees no immediate action on Iran after meeting Israel's new PM",
+"body": "Trump met Prime Minister Gadi Eisenkot in Florida on Tuesday and said nothing immediate is planned against Iran. He said he would support Israel acting against Hamas if it refuses to disarm. (Reported by BBC, Al Jazeera and Reuters.)",
+"url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"
+},
+{
+"date": "2026-12-23",
+"type": "news",
+"tag": "World",
+"title": "Pakistani air strikes in Afghanistan: both sides give different tolls",
+"body": "Afghanistan's Taliban government says strikes in Paktika province killed at least 12 people, mostly women and children. Pakistan says it killed 19 fighters. The UN mission says at least 8 civilians died. (Reported by Al Jazeera and NOS.)",
+"url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
+},
+{
+"date": "2026-12-23",
+"type": "news",
+"tag": "World",
+"title": "Second deadly mudslide in Peru within a week kills at least 31",
+"body": "A mudslide buried vehicles on a road in the Puno region on Monday night, and people are still missing. Five days earlier another one killed at least 25 in Huancavelica. The heavy rain is linked to this year's record El Niño.",
+"url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo"
+},
+{
+"date": "2026-12-23",
+"type": "news",
+"tag": "World NL",
+"title": "Trump undecided on the chip law that would hit ASML, ASMI and Besi",
+"key": "150 days",
+"body": "Trump says he is still reviewing the export bill and warned it could cause 'a massive trade war'. If allies don't match US rules within 150 days, Washington could impose its own controls on their equipment. Shares in ASML, ASMI and Besi fell sharply after Monday's vote.",
+"url": "https://nltimes.nl/2026/12/23/donald-trump-still-undecided-chip-export-law-hit-dutch-firms-asml-asmi"
+},
+{
+"date": "2026-12-23",
+"type": "news",
+"tag": "World NL",
+"title": "ABN Amro plans to drop the International Criminal Court as a client",
+"body": "Sources told Reuters the bank will start winding down services in February because of US sanctions that take full effect on 7 April. ABN Amro would not discuss individual clients. The court wants a euro-based payment system that does not rely on the dollar. (Reported by Reuters, NOS and DutchNews.)",
+"url": "https://www.dutchnews.nl/2026/12/abn-amro-plans-to-cut-ties-with-icc-over-us-sanctions-reuters/"
+},
+{
+"date": "2026-12-23",
+"type": "news",
+"tag": "World NL",
+"title": "Dutch house prices rise 2.3%, the least in almost three years",
+"key": "+2.3%",
+"body": "Prices in November were 2.3% higher than a year earlier, the smallest rise since January 2024, and 0.3% lower than in October. Buyers paid €499,072 on average. Sales rose 3.6% to nearly 19,000.",
+"url": "https://www.dutchnews.nl/2026/12/house-prices-see-smallest-annual-rise-in-almost-three-years/"
+},
+{
+"date": "2026-12-23",
+"type": "prediction",
+"tag": "Business",
+"title": "Trump blocks the chip export bill (veto or no signature) by 15 January 2027",
+"body": "Yesterday's card gave the MATCH Act an 85% chance of becoming law by 15 January. Trump now says he is undecided and warns of a trade war, so I lower that to about 70%. The 331-0 House vote means Congress could override a veto.",
+"confidence": 30,
+"check_by": "15 January 2027",
+"wrong_if": "The bill becomes law by 15 January 2027, with or without his signature."
+},
+{
+"date": "2026-12-23",
+"type": "prediction",
+"tag": "World",
+"title": "China and the US extend the pause on the October 2025 rare-earth rules by 10 January 2027",
+"body": "The suspension expires on 10 January and both sides are in talks. A lapse would hurt both, but the chip bill gives Beijing a reason to let it run out.",
+"confidence": 55,
+"check_by": "10 January 2027",
+"wrong_if": "The suspension lapses, or China announces new rare-earth limits, by that date."
+},
+{
+"date": "2026-12-23",
+"type": "prediction",
+"tag": "Business",
+"title": "Intel names a Chinese customer for its Crescent Island AI chip by 31 March 2027",
+"body": "Reuters' sources speak of commitments for 2 million chips, but no firm orders. With Washington watching, neither side gains from publicity.",
+"confidence": 10,
+"check_by": "31 March 2027",
+"wrong_if": "Intel has not publicly named a Chinese Crescent Island customer by then."
+},
+{
+"date": "2026-12-23",
+"type": "prediction",
+"tag": "Field",
+"title": "Samsung or Broadcom confirms their panel-level packaging project by 30 June 2027",
+"body": "Customers want a second source next to TSMC, so the report is plausible. Companies rarely confirm packaging partners before a product ships.",
+"confidence": 25,
+"check_by": "30 June 2027",
+"wrong_if": "Neither company has publicly confirmed the collaboration by then."
+},
+{
+"date": "2026-12-23",
+"type": "concept",
+"tag": "Learn",
+"title": "Exact constraint and kinematic mounts",
+"rule": "A rigid part has 6 degrees of freedom, so hold it with exactly 6 contact points. Fewer and it moves; more and it bends or rattles.",
+"body": "Extra supports fight each other: a plate on four feet rocks, or bends when you bolt it down. A kinematic mount puts three balls in three V-grooves, which gives 2 contacts each and 6 in total. If the grooves point to the centre, the plate can expand evenly while its centre stays put.",
+"example": "An aluminium plate (23 µm/m·K) sits on a steel base (12 µm/m·K) with pins 200 mm apart. Warm both by 5 K and the plate wants to grow 11 × 0.2 × 5 = 11 µm more than the base. Two tight pins turn that into stress and bending; V-grooves let the balls slide.",
+"check": "Slocum, 'Kinematic couplings: a review of design principles and applications' (2010); MIT course 2.75 Precision Machine Design notes. Check the Hertz contact stress at the balls.",
+"url": "https://web.mit.edu/course/2/2.70/Reading%20Materials/Kinematic%20coupling%20review%20article.pdf"
+},
+{
+"date": "2026-12-23",
+"type": "quiz",
+"tag": "Learn",
+"title": "One ball sits in a cone, one in a V-groove and one on a flat. How many degrees of freedom are fixed?",
+"body": "Tap an answer.",
+"options": [
+"3",
+"6",
+"9"
+],
+"answer": 1,
+"explain": "The cone fixes 3, the V-groove 2 and the flat 1: together 6. This is the Kelvin clamp, and it is exactly constrained."
+},
+{
+"date": "2026-12-23",
+"type": "concept",
+"tag": "Learn",
+"title": "Linear stages: accuracy, repeatability and backlash",
+"rule": "Resolution is the smallest step you can command, repeatability is how well you return to the same spot, and accuracy is how close that spot is to the true position. Never read one as the other.",
+"body": "Backlash is play in the drive: after you reverse, the motor turns but the table waits. Always approach from the same side, use a preloaded nut, or put a linear encoder on the table itself. Small tilts of the table also cause errors that grow with height above the guide (Abbe error).",
+"example": "A 5 mm lead screw with 2000 microsteps per turn moves 2.5 µm per microstep. With 10 µm of backlash, the first 4 microsteps after reversing do nothing. A 50 µrad tilt measured 100 mm above the guide adds another 5 µm.",
+"check": "Newport/MKS technical note 'Motion Basics and Standards'; ISO 230-2 for positioning tests; the test report of the stage itself."
+},
+{
+"date": "2026-12-23",
+"type": "quiz",
+"tag": "Learn",
+"title": "A stage has a 4 mm lead screw and a motor with 400 steps per turn. How far does one full step move it?",
+"body": "Tap an answer.",
+"options": [
+"1 µm",
+"10 µm",
+"100 µm"
+],
+"answer": 1,
+"explain": "4 mm / 400 = 0.01 mm = 10 µm. That is the resolution; backlash and screw errors decide how accurately you actually land there."
 }
 ]
