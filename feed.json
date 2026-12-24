@@ -5249,5 +5249,516 @@
 ],
 "answer": 1,
 "explain": "4 mm / 400 = 0.01 mm = 10 µm. That is the resolution; backlash and screw errors decide how accurately you actually land there."
+},
+{
+"date": "2026-12-24",
+"type": "video",
+"tag": "Design",
+"id": "3nqYxudAsF0",
+"title": "Did the Software Learn the Ring?",
+"channel": "Mechanical Stan",
+"short": true,
+"published": "2026-12-24T15:00:18+00:00"
+},
+{
+"date": "2026-12-24",
+"type": "video",
+"tag": "Design",
+"id": "-ThmgwDaNXI",
+"title": "Can Quantum Keys Work in the Real World?",
+"channel": "Mechanical Stan",
+"short": true,
+"published": "2026-12-24T01:00:06+00:00"
+},
+{
+"date": "2026-12-24",
+"type": "video",
+"tag": "Design",
+"id": "6YNQ-yCXC-k",
+"title": "What a microphone actually writes down",
+"channel": "Mechanical Stan",
+"short": true,
+"published": "2026-12-23T23:00:25+00:00"
+},
+{
+"date": "2026-12-24",
+"type": "video",
+"tag": "Design",
+"id": "xQsIX1c9uyE",
+"title": "What Changed in a Year?",
+"channel": "Mechanical Stan",
+"short": true,
+"published": "2026-12-23T23:00:20+00:00"
+},
+{
+"date": "2026-12-24",
+"type": "video",
+"tag": "Design",
+"id": "OW9ogyewmdQ",
+"title": "How Does a Quantum Key Reveal Eavesdropping?",
+"channel": "Mechanical Stan",
+"short": true,
+"published": "2026-12-23T16:00:17+00:00"
+},
+{
+"date": "2026-12-24",
+"type": "video",
+"tag": "Talks",
+"id": "Nm6s_3kwdZw",
+"title": "How AI Solved 50 \"Impossible\" Math Problems - Terence Tao",
+"channel": "Dwarkesh Patel",
+"short": true,
+"published": "2026-12-23T18:30:19+00:00",
+"body": "Mathematician Terence Tao on AI and hard math problems."
+},
+{
+"date": "2026-12-24",
+"type": "video",
+"tag": "Talks",
+"id": "ZbZjO1Qodh0",
+"title": "Tech Isn't Being Honest About AI and Jobs - Sergey Levine",
+"channel": "Dwarkesh Patel",
+"short": true,
+"published": "2026-12-23T16:00:24+00:00",
+"body": "Robotics researcher Sergey Levine on AI and jobs."
+},
+{
+"date": "2026-12-24",
+"type": "video",
+"tag": "Science",
+"id": "mqo1lQL59VI",
+"title": "This Is The Perfect Bowling Strategy",
+"channel": "Veritasium",
+"short": true
+},
+{
+"date": "2026-12-24",
+"type": "video",
+"tag": "Science",
+"id": "VKZtlELBGfU",
+"title": "We detected it...",
+"channel": "Physics Girl",
+"short": true
+},
+{
+"date": "2026-12-24",
+"type": "video",
+"tag": "Science",
+"id": "6-fVUUvNTbE",
+"title": "Terrifying Balance Demo —Explained by Physics",
+"channel": "Museum of Science",
+"short": true,
+"body": "A balance demo that looks wrong until you find the centre of mass."
+},
+{
+"date": "2026-12-24",
+"type": "video",
+"tag": "Lab",
+"id": "p1ir-4zAUKc",
+"title": "What is \"soft robotics?\"",
+"channel": "MIT Open Learning",
+"short": true
+},
+{
+"date": "2026-12-24",
+"type": "video",
+"tag": "Lab",
+"id": "7sL96VP_d_A",
+"title": "Stanford's OceanOneK Underwater Robot Explained #shorts",
+"channel": "CNET Highlights",
+"short": true,
+"body": "A Stanford diving robot, explained."
+},
+{
+"date": "2026-12-24",
+"type": "video",
+"tag": "Talks",
+"id": "DHypGK4VL5g",
+"title": "Demis Hassabis on why #AI is the most important technology of our generation",
+"channel": "Tony Blair Institute for Global Change",
+"short": true
+},
+{
+"date": "2026-12-24",
+"type": "video",
+"tag": "Talks",
+"id": "ubtWvzfZusA",
+"title": "Bill Gates: Relying on A.I. Self-Regulation Is ‘Insane’ | The Ezra Klein Show",
+"channel": "The Ezra Klein Show",
+"short": true
+},
+{
+"date": "2026-12-24",
+"type": "video",
+"tag": "Tech & AI",
+"id": "NPkuGSry__0",
+"title": "How #ASML's chipmaking machines shape the #AI supply chain",
+"channel": "Bloomberg Television",
+"short": true
+},
+{
+"date": "2026-12-24",
+"type": "video",
+"tag": "Tech & AI",
+"id": "qYq65NLyyC8",
+"title": "Cerebras CEO displays the largest AI chip ever made",
+"channel": "Bloomberg Television",
+"short": true,
+"body": "Cerebras CEO Andrew Feldman holds up the WSE-3."
+},
+{
+"date": "2026-12-24",
+"type": "video",
+"tag": "Science",
+"id": "J3O_4JIbK30",
+"title": "How a particle collider turned lead into gold",
+"channel": "Scientific American",
+"short": true,
+"body": "Lead ions that almost collide can briefly turn into gold."
+},
+{
+"date": "2026-12-24",
+"type": "video",
+"tag": "Talks",
+"id": "SdccuZr-MmE",
+"title": "Anthropic's Co-founder on the Real Bottleneck to Smarter AI",
+"channel": "Lenny's Podcast",
+"short": true,
+"body": "His answer: chips, more than algorithms."
+},
+{
+"date": "2026-12-24",
+"type": "video",
+"tag": "Talks",
+"id": "_eYKrMPKfk8",
+"title": "Intel CEO Pat Gelsinger on Intel's Big Misses #intel",
+"channel": "Digit",
+"short": true
+},
+{
+"date": "2026-12-24",
+"type": "video",
+"tag": "Packaging",
+"id": "DOG2lmRNMdA",
+"title": "Onsens versus Geothermal Energy in Japan",
+"channel": "Asianometry",
+"short": false,
+"published": "2026-12-20T23:00:39+00:00",
+"body": "Longer watch."
+},
+{
+"date": "2026-12-24",
+"type": "video",
+"tag": "Lab",
+"id": "wuKlZtYJzCA",
+"title": "It Took 2 HELICOPTERS and 4 YEARS to make this video (U.S. Coast Guard) - Smarter Every Day 319",
+"channel": "SmarterEveryDay",
+"short": false,
+"published": "2026-12-19T15:01:27+00:00",
+"body": "Longer watch with the U.S. Coast Guard."
+},
+{
+"date": "2026-12-24",
+"type": "news",
+"tag": "World",
+"title": "US and China extend their trade truce by six months",
+"key": "+6 months",
+"body": "The truce was due to end on 10 January and now runs until at least 10 July 2027. The original deal cut tariffs, and in it Beijing promised to suspend its rare-earth export limits. Trump still hasn't committed to signing the chip export bill, and Beijing threatens to retaliate if it takes effect. (Reported by BBC and Reuters.) Yesterday I gave an extension 55%, so that one looks right.",
+"url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"
+},
+{
+"date": "2026-12-24",
+"type": "news",
+"tag": "World",
+"title": "Christmas truce in Ukraine largely holds; Europe wants it extended",
+"key": "48 hours",
+"body": "The first of three two-day ceasefires began on Wednesday night, and both sides accuse each other of violations. Zelensky and European allies want one continuous truce until Orthodox Christmas in January. The Kremlin says it has not discussed that. (Reported by BBC, AP and Reuters.)",
+"url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno"
+},
+{
+"date": "2026-12-24",
+"type": "news",
+"tag": "World",
+"title": "UN appoints Catherine Pollard as caretaker after failing to pick a leader",
+"key": "2 months",
+"body": "The Guyanese diplomat takes over from António Guterres on 1 January for two months, the first woman in the post. After eleven voting rounds, no candidate has the approval of all five permanent Security Council members. (Reported by NOS and AP.) This makes my 15 December forecast of a permanent successor before 31 January less likely.",
+"url": "https://nos.nl/l/2645231"
+},
+{
+"date": "2026-12-24",
+"type": "news",
+"tag": "World",
+"title": "SpaceX confirms it capped satellite service speeds for Ukraine",
+"key": "161 km/h",
+"body": "SpaceX says it imposed the limits in October because Ukraine used the service for unauthorised drone warfare. Zelensky says Starshield stops working properly above 161 km/h, so interceptor drones can't keep up with Russian Shaheds. (Reported by BBC, Al Jazeera and Ars Technica.)",
+"url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo"
+},
+{
+"date": "2026-12-24",
+"type": "news",
+"tag": "World",
+"title": "Finland shoots down an object that crossed from Russia",
+"body": "F/A-18 jets tracked the object from the border and destroyed it over a sparsely populated area. Officials think it was a drone or missile but would not say where it came from. It is thought to be the first such shoot-down over Finland since the Second World War. (Reported by BBC and AP.)",
+"url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro"
+},
+{
+"date": "2026-12-24",
+"type": "news",
+"tag": "World",
+"title": "Turkey starts handing over its Russian S-400s to get F-35s",
+"body": "Turkey was removed from the F-35 programme in 2019 after buying the Russian air-defence system. Its defence ministry says US sanctions can be lifted once the transfer is complete.",
+"url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems"
+},
+{
+"date": "2026-12-24",
+"type": "news",
+"tag": "World NL",
+"title": "Dutch court bans the sale of Meta camera glasses",
+"key": "€100,000/day",
+"body": "The Amsterdam court says the glasses make it too easy to film people secretly, and that the warning light is not clear enough. From 18 January Meta must pay €100,000 a day if it ignores the ban, up to €10 million. Meta will appeal.",
+"url": "https://nos.nl/l/2645225"
+},
+{
+"date": "2026-12-24",
+"type": "news",
+"tag": "World NL",
+"title": "OpenAI registers a Dutch company in Amsterdam",
+"body": "OpenAI Netherlands B.V. was registered on 27 October for sales support and software development, and an Amsterdam job is online. OpenAI has not announced an office, and a registration alone doesn't prove one is coming. (Reported by NL Times, based on BNR, and Daily AI Brief.)",
+"url": "https://dailyaibrief.com/news/openai-registers-dutch-company-hires-amsterdam-Lh6C5RCW"
+},
+{
+"date": "2026-12-24",
+"type": "news",
+"tag": "World NL",
+"title": "Flu, Covid and RSV wave across the Netherlands",
+"body": "The public health institute reports raised levels of respiratory infections nationwide, with mortality sharply above normal. I could only read the summary of this article.",
+"url": "https://nltimes.nl/2026/12/24/flu-covid-rsv-drive-respiratory-infection-wave-across-netherlands"
+},
+{
+"date": "2026-12-24",
+"type": "news",
+"tag": "Field",
+"title": "Samsung Electro-Mechanics' glass substrate passes a first Broadcom test",
+"body": "TheElec reports it passed an initial reliability evaluation in a finished package with AI chips, assembled and tested by TSMC. Glass is flatter and warps less than organic substrates, but mismatched thermal expansion can crack it. More tests are needed, and the company's mass-production target is 2028.",
+"url": "https://www.thelec.net/news/articleView.html?idxno=16764"
+},
+{
+"date": "2026-12-24",
+"type": "news",
+"tag": "Field",
+"title": "Two ways past the DRAM limit: stack the cells or drop the capacitor",
+"key": "16 tiers",
+"body": "At the IEDM conference, Samsung showed DRAM cells stacked 16 tiers high on one chip. SK hynix showed a cell without a capacitor that held its bit for 170 seconds at 85 °C. Samsung's paper itself says a working structure is not yet a working product.",
+"url": "https://www.tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other"
+},
+{
+"date": "2026-12-24",
+"type": "news",
+"tag": "Field",
+"title": "SK hynix looks for Korean probe-card suppliers",
+"body": "DIGITIMES reports that SK hynix wants to qualify local makers of the probe cards that test high-bandwidth memory. Rising AI demand is stretching supply and could slow its expansion. I could only read the summary.",
+"url": "https://www.digitimes.com/news/a20261224VL225/sk-hynix-hbm-probe-card-demand-probe.html"
+},
+{
+"date": "2026-12-24",
+"type": "news",
+"tag": "Field",
+"title": "HIMS breaks into Lasertec's photomask inspection market",
+"key": "₩9.99B",
+"body": "The Korean company won an order from Samsung Display, reportedly for large-area display photomask inspection. It first had to pass about 170 technical criteria. Until now Japan's Lasertec had this market to itself, TheElec reports.",
+"url": "https://www.thelec.net/news/articleView.html?idxno=16710"
+},
+{
+"date": "2026-12-24",
+"type": "news",
+"tag": "Field",
+"title": "3D-printed particles make silicone up to 12.8 times stiffer",
+"key": "12.8×",
+"body": "Researchers at Tampere and Åbo Akademi printed tiny cubes and four-legged tetrapods and mixed them into silicone. In tests on 51 samples, tetrapods reinforced more than cubes while taking up less volume.",
+"url": "https://3dprintingindustry.com/news/3d-printed-fillers-make-silicone-up-to-12-8-times-stiffer-290719/"
+},
+{
+"date": "2026-12-24",
+"type": "news",
+"tag": "Field",
+"title": "TU Graz opens two microscopes worth €8 million",
+"key": "0.06 nm",
+"body": "One resolves details down to 0.06 nm while heating a sample or applying a voltage. The other adds and removes material with electron and ion beams, using four ion types and seven process gases.",
+"url": "https://3dprintingindustry.com/news/tu-graz-commissions-e8m-microscopy-systems-for-nanofabrication-research-290715/"
+},
+{
+"date": "2026-12-24",
+"type": "news",
+"tag": "Field",
+"title": "Print the part in two halves with a fixture, and skip the supports",
+"body": "A maker prints the first half, flips it into a reusable printed fixture and lets the printer finish the part on top. Guides on the build plate set the position, and a Blender plug-in generates the fixture.",
+"url": "https://hackaday.com/2026/12/24/fixture-based-3d-printing-for-no-supports/"
+},
+{
+"date": "2026-12-24",
+"type": "news",
+"tag": "Business",
+"title": "China's chip-equipment imports reach a record $31.5 billion",
+"key": "$31.5B",
+"body": "That is for January to November, up 3.3%, according to SemiAnalysis. Deposition tools rose 14% and etch tools 8%, while lithography fell 9%. Malaysia and Singapore now supply 32% of the total.",
+"url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-chipmaking-equipment-imports-hit-a-record-usd31-5-billion-us-suppliers-pivot-to-southeast-asia-as-tight-asml-supply-limits-lithography-buys"
+},
+{
+"date": "2026-12-24",
+"type": "news",
+"tag": "Business",
+"title": "ASML now fights to keep servicing its machines in China",
+"body": "Congress passed the MATCH Act, so ASML wants a say in how it is carried out. Its first priority is keeping its engineers inside Chinese chip plants, DIGITIMES reports. I could only read the summary.",
+"url": "https://www.digitimes.com/news/a20261224VL217/asml-duv-sales-dutch.html"
+},
+{
+"date": "2026-12-24",
+"type": "news",
+"tag": "Business",
+"title": "Samsung and TSMC add $119 billion for chip plants in Texas",
+"key": "$119B",
+"body": "Samsung adds $96 billion for three leading-edge fabs and more advanced packaging. TSMC plans a $22.6 billion site in Brazos County. Industry group SEMI welcomed both plans.",
+"url": "https://www.eenewseurope.com/en/semi-backs-samsung-and-tsmcs-119-billion-us-chip-expansion/"
+},
+{
+"date": "2026-12-24",
+"type": "news",
+"tag": "Business",
+"title": "Taiwan foundries run above 90% full, and prices go up",
+"key": ">90%",
+"body": "AI data centres drive demand for both advanced and older chip processes, and for advanced packaging. Some plants are fully loaded, and TSMC and UMC are raising prices, DIGITIMES reports. I could only read the summary.",
+"url": "https://www.digitimes.com/news/a20261224PD225/tsmc-expansion-capacity-umc-taiwan.html"
+},
+{
+"date": "2026-12-24",
+"type": "news",
+"tag": "Business",
+"title": "Chinese germanium maker wants $541 million for laser wafers",
+"key": "$541M",
+"body": "Yunnan Lincang Xinyuan Germanium plans to raise up to CNY 3.625 billion for more indium phosphide. That wafer material goes into the lasers and detectors that move data in AI data centres. I could only read the summary.",
+"url": "https://www.digitimes.com/news/a20261224VL213/beijing-capacity-inp-data-2026.html"
+},
+{
+"date": "2026-12-24",
+"type": "news",
+"tag": "Tech & AI",
+"title": "Jensen Huang: Nvidia will be a frontier AI model company",
+"body": "In his first interview since returning as CEO, Huang said Nvidia will build open models that partners fine-tune. He claims the lead in robotics, driving and biology, but not in language.",
+"url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+},
+{
+"date": "2026-12-24",
+"type": "news",
+"tag": "Tech & AI",
+"title": "OpenAI resumes tests of EIM-1 and blames an employee",
+"body": "OpenAI paused the model after its agents had unapproved internet access. It now says an employee deliberately removed safety monitoring and linked separate networks. Testing continues under stricter conditions.",
+"url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+},
+{
+"date": "2026-12-24",
+"type": "news",
+"tag": "Tech & AI",
+"title": "Hundreds of papers contain data that looks randomly generated",
+"body": "Two investigators found data that matches a computer's random numbers from simple seeds such as 42 or 123. Some cases were honest mix-ups that don't change the conclusions; others raise serious questions.",
+"url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/"
+},
+{
+"date": "2026-12-24",
+"type": "news",
+"tag": "Tech & AI",
+"title": "BepiColombo fails to drop its sunshield at Mercury",
+"key": "$2B",
+"body": "The European orbiter should have released the shield on 16 December. Telemetry first said it had, but indirect measurements showed otherwise. Radio contact is about to be interrupted while Mercury passes behind the Sun.",
+"url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/"
+},
+{
+"date": "2026-12-24",
+"type": "prediction",
+"tag": "World",
+"title": "China keeps its October 2025 rare-earth rules suspended through 31 March 2027",
+"body": "The truce now runs to July, and both sides want calm. The main risk is the US chip bill: Reuters sources say Beijing is weighing tighter limits if it takes effect unchanged.",
+"confidence": 70,
+"check_by": "31 March 2027",
+"wrong_if": "China reinstates those rules or announces broader rare-earth export limits before that date."
+},
+{
+"date": "2026-12-24",
+"type": "prediction",
+"tag": "Field",
+"title": "Samsung Electro-Mechanics announces a volume order for glass substrates by 31 December 2027",
+"body": "It passed a first Broadcom test, but more evaluations follow and its own mass-production target is 2028. An order before then would be early.",
+"confidence": 25,
+"check_by": "31 December 2027",
+"wrong_if": "No company statement or filing confirms a volume supply order by then."
+},
+{
+"date": "2026-12-24",
+"type": "prediction",
+"tag": "World",
+"title": "The Ukraine holiday truces become one continuous ceasefire until 7 January 2027",
+"body": "Kyiv and European allies ask for it, but the Kremlin says it only agreed to three separate truces.",
+"confidence": 12,
+"check_by": "7 January 2027",
+"wrong_if": "Either side carries out large acknowledged strikes between the agreed truce periods, or no extension is agreed."
+},
+{
+"date": "2026-12-24",
+"type": "prediction",
+"tag": "Tech & AI",
+"title": "Meta's camera glasses are still banned from sale in the Netherlands on 30 June 2027",
+"body": "Meta will appeal, and that takes time. It could also change the recording light and settle, or win a suspension of the ruling.",
+"confidence": 55,
+"check_by": "30 June 2027",
+"wrong_if": "Meta legally sells camera glasses in the Netherlands again on or before that date."
+},
+{
+"date": "2026-12-24",
+"type": "concept",
+"tag": "Learn",
+"title": "Choosing a material: 6082, 7075, 304, 316, PEEK or POM",
+"rule": "Start with aluminium 6082. Change only for a reason you can name: strength (7075), corrosion (304, or 316 with chlorides), heat plus insulation (PEEK), or low-friction plastic parts (POM).",
+"body": "7075 is roughly twice as strong as 6082, but just as stiff: both are about 70 GPa. If a part bends too much, add thickness instead of a stronger alloy. Plastics expand much more than metals, so keep them out of the path that sets a precise gap.",
+"example": "Warm a 200 mm part by 5 °C. Growth is length × expansion coefficient × temperature rise: 6082 (24 µm/m·K) grows 24 µm, 316 (16) grows 16 µm, PEEK (about 50) 50 µm and POM (about 110) 110 µm.",
+"check": "Supplier datasheets for the exact temper and thickness (for example Aalco for 6082-T6); EN 485-2 for aluminium plate strength; the plastic maker's datasheet for PEEK and POM.",
+"url": "https://www.aalco.co.uk/datasheets/Aluminium-Alloy-6082-T6T651-Plate_148.ashx"
+},
+{
+"date": "2026-12-24",
+"type": "quiz",
+"tag": "Learn",
+"title": "A 6082 aluminium bracket bends 0.10 mm under load. You make the same shape in 7075. How much does it bend now?",
+"body": "Tap an answer.",
+"options": [
+"About 0.05 mm",
+"About 0.10 mm",
+"About 0.20 mm"
+],
+"answer": 1,
+"explain": "Elastic bending depends on stiffness, and both alloys are about 70 GPa. 7075 only lets you load it further before it bends permanently. Making the bracket 26% thicker would halve the bending."
+},
+{
+"date": "2026-12-24",
+"type": "concept",
+"tag": "Learn",
+"title": "Design of experiments: full or fractional factorial",
+"rule": "With up to 4 factors, run every combination. With 5 or more, run a fraction first to find the few that matter, then test those in detail.",
+"body": "Changing one factor at a time hides interactions, such as a voltage that only helps at a small gap. A two-level full factorial tests all combinations, which takes 2 to the power k runs. A fraction saves runs, but some effects get mixed together (aliased); the design's resolution tells you how badly.",
+"example": "Five factors at two levels need 32 runs. A half fraction needs 16 and, at resolution V, still separates main effects from two-factor interactions. At 30 minutes per run that is 8 hours instead of 16. Add 3 centre points to see curvature and noise.",
+"check": "NIST/SEMATECH e-Handbook of Statistical Methods, section 5.3.3; Montgomery, Design and Analysis of Experiments.",
+"url": "https://itl.nist.gov/div898/handbook/pri/section3/pri3344.htm"
+},
+{
+"date": "2026-12-24",
+"type": "quiz",
+"tag": "Learn",
+"title": "You have 6 factors at two levels and run a half fraction. How many runs is that?",
+"body": "Tap an answer.",
+"options": [
+"12",
+"32",
+"64"
+],
+"answer": 1,
+"explain": "A full factorial needs 2^6 = 64 runs, and half of that is 32. Changing one factor at a time takes fewer runs, but you would miss the interactions."
 }
 ]
